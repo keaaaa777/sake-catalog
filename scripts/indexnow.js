@@ -7,7 +7,7 @@
 const fs = require('fs')
 const path = require('path')
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://sake-catalog-japan.vercel.app').replace(/\/$/, '')
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://sake-catalog-japan.sake-select.workers.dev').replace(/\/$/, '')
 const ENDPOINT = 'https://api.indexnow.org/indexnow'
 
 function findKey() {

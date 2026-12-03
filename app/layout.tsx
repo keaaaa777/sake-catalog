@@ -31,7 +31,7 @@ const zenKaku = Zen_Kaku_Gothic_New({
   variable: '--font-body',
 })
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://sake-catalog-japan.vercel.app'
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://sake-catalog-japan.sake-select.workers.dev'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

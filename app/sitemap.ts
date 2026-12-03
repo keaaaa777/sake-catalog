@@ -18,7 +18,7 @@ import { GUIDE_SLUGS, getGuideArticleBySlug } from '@/lib/guides'
 import { getAllEnSakeSlugs, getAllEnGuideArticles } from '@/lib/i18n/en-content'
 import { SITEMAP_PHASE, isIndexableBrewery, isIndexableSake } from '@/lib/indexability'
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://sake-catalog-japan.vercel.app'
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://sake-catalog-japan.sake-select.workers.dev'
 const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL
 const TRUST_PAGES_UPDATED_AT = '2026-09-04'
 
