@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { getSakeBySlug } from '@/lib/data'
 import { buildAffiliateLinks } from '@/lib/affiliate'
-import { logAffiliateClick } from '@/lib/affiliateLog'
 import { getOffersForSake } from '@/lib/offers'
 import { isProductionEnvironment } from '@/lib/is-production-environment'
 
@@ -42,15 +41,7 @@ export async function GET(
     return NextResponse.redirect(new URL(`/sake/${params.slug}`, request.url), { status: 302, headers: REDIRECT_HEADERS })
   }
 
-  const sourceFlow = request.nextUrl.searchParams.get('source') || 'unknown'
-
-  await logAffiliateClick({
-    sakeId: sake.id,
-    sakeSlug: sake.slug,
-    mall: params.mall,
-    sourceFlow,
-  })
-
+  // クリック計測はクライアント側のGA4イベント(affiliate_click)に一本化している
   return NextResponse.redirect(targetUrl, {
     status: 302,
     headers: { 'Cache-Control': 'no-store' },

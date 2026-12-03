@@ -265,3 +265,59 @@ npx wrangler dev --local --ip 127.0.0.1 --port 8787
 2. ブラウザ操作が可能な環境で年齢確認後の検索UI（filter/sort/paging/URL復元/history）を確認する。browser操作ができない場合は未確認を維持する。
 3. Cloudflare Workers上のproduction build/runtime bindingと本番環境変数の反映は未確認。現時点では非本番公開の可否判断へ進まない。
 4. 2項目のログ/UI回帰を確認した後、別途、非本番Cloudflare環境を作る判断を行う。
+
+## 13. 2026-12-03 検索UIのブラウザ回帰確認
+
+### 条件
+
+- branch `cloudflare-next15-opennext-validation`（`2d92f7f`、作業ツリーclean）。Next.js 15.5.29 / React 19.3.1。
+- Supabase URL/anon key、楽天credential、GA4 IDを空、`SAKE_CATALOG_ENV=preview`にしてローカル(`127.0.0.1:3100`)で起動。外部送信なし。
+- Playwright(Chromium)で年齢確認に「20歳以上」と回答してから操作。最初にNext dev server、次に `next build`（2585/2585成功）+ `next start` の本番相当ビルドで確認。
+
+### 結果（本番相当ビルド基準）
+
+| 操作 | 結果 |
+|---|---|
+| 初期表示 | 997/997件、30件表示、「次の30件を表示」あり |
+| キーワード | `山田錦`/`やまだにしき` 86件、`獺祭`/`だっさい` 1件、`新潟` 77件。URLに`q`反映（250ms debounce、`router.replace`） |
+| 絞込み・並替 | 甘辛=辛口 + 辛口順で840件、URL `?taste=dry&sort=dry`。都道府県=新潟県の追加で72件 |
+| 30件ページング | 30→60→90件、URLに`page=2`→`page=3` |
+| URL直開き復元 | `?taste=dry&sort=dry&page=3` を直接開いて、select値と90件表示を復元 |
+| 詳細→戻る | 76件目の詳細へ遷移後Backで`page=3`・90件・条件を維持 |
+| 条件変更時 | `page`が外れ30件に戻る（意図通り） |
+| すべて解除 | URL `/search`、全select初期値、997件 |
+| console | error/warning 0件 |
+
+### 発見事項
+
+- **dev serverのみ:** 詳細→Back時、いったん`page=3`で戻った後`page`が消え30件に戻った。本番相当ビルドでは再現せず。`skipFilterReset` refの一回限りスキップがReact StrictModeのeffect二重実行で消費されるためと推定。本番影響はないが、前回値比較方式にすればdevでも安定する（任意）。
+- **スクロール位置:** Back後のscrollYは約700pxで、クリックした76件目付近には戻らない。データをAPIからfetch後に描画するため、ブラウザのスクロール復元時点でリストが空。移行起因ではない既存UX課題。
+- **データ偏り（移行起因ではない）:** search indexの`sweetDry`は997件中790件が`2`（`0`:102、`1`:44、`3`:50、負値計11件）。このため「辛口」絞込みは840件残り、辛口順もほぼ並ばない。`lightRich`は±1の2値のみ。
+- 特定名称の選択肢に「純米」と「純米酒」が別々に存在。表記統一の候補。
+- ローマ字（`junmai`等）は0件。searchTextにローマ字を含まないため。日本語サイトとしては許容。
+
+### 判定
+
+検索UI（filter/sort/paging/URL復元/history）はNext 15ビルドで回帰なし。§12残項目2を完了とする。残りはSupabase側ログ確認（§12-1）と、非本番Cloudflare previewを作るかの判断。
+
+## 14. 2026-12-03 Supabase誤送信の確認（§11インシデントの決着）
+
+- Supabase project `sake-catalog`（Free、Tokyo）はダッシュボード上で **paused** だった。ユーザーがResumeし、SQL Editorでread-onlyの集計クエリを実行。
+- `affiliate_clicks` の結果: `source_flow='validation'` **0件**、2026-11-24(JST)の記録 **0件**。全体18件、最初 2026-07-16 08:06、最後 **2026-07-27 01:14**(JST)。
+- **結論:** 11/24の2回のinsert試行はDBに記録されていない（`fetch failed`はproject停止中のためと整合）。§11のインシデントはクローズ。
+- **副次的な発見:** 本番のクリック記録は2026-07-27以降1件もない。Free planの非アクティブ自動停止でinsertが失敗し続けていたとみられる（転送は`logAffiliateClick`の設計どおり継続）。Resume後も、利用がなければ再停止する。クリック計測をSupabaseで続けるか、GA4イベントに一本化するかは別途判断。
+## 15. 2026-12-03 完全移行の方針決定と準備
+
+- **決定:** 移行先は無料の `workers.dev`（独自ドメインは取得しない）。クリック計測はGA4のクライアントイベント `affiliate_click` に一本化し、Supabase記録を廃止。
+- **変更:** 転送APIから`logAffiliateClick`を削除、`lib/affiliateLog.ts`と`@supabase/supabase-js`を除去、`.env.example`からSupabase変数を削除。
+- **Worker設定:** 名前を`sake-catalog-japan`、`workers_dev: true`。`env.production`はWorker名に`-production`が付きURLが変わるため廃止し、トップレベル`vars.SAKE_CATALOG_ENV`を切替える方式にした。
+- **robots.txt:** 本番以外（Cloudflare preview、Vercel preview、ローカル）は`Disallow: /`。プレビュー中の重複登録を防ぐ。
+- **ビルド:** WindowsではOpenNext buildが失敗するため、Cloudflare Workers Builds（GitHub連携、Linux）でbuild/deployする。
+
+### 手順
+
+1. 検証branchをCloudflare Workers Buildsに接続し、`SAKE_CATALOG_ENV=preview`でworkers.devにpreview公開して確認する（購入リンクは詳細ページへ戻る）。
+2. 本番切替: `wrangler.jsonc`の`vars`とビルド変数を`production`に変更、楽天の登録URLを新URLへ変更、`main`へマージしWorkers Buildsの対象を`main`に変更、Vercelは全URLを新URLへ301。
+3. 切替後: Search Consoleに新URLプロパティを追加し、sitemapは段階投入を継続。GA4は同じ測定IDを継続。
+
+ビルド変数（値はCloudflare側にのみ設定）: `NEXT_PUBLIC_SITE_URL`（workers.devのURL）、`NEXT_PUBLIC_GA_ID`、`RAKUTEN_AFFILIATE_ID`、`SAKE_CATALOG_ENV`、`SITEMAP_PHASE`、`NEXT_PUBLIC_CONTACT_EMAIL`（任意）。
