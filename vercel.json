@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://sake-catalog-japan.sake-select.workers.dev/:path*",
+      "statusCode": 301
+    }
+  ]
+}
