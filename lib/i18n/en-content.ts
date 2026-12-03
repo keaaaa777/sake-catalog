@@ -1,9 +1,11 @@
-import fs from 'fs'
-import path from 'path'
+import sakesEnData from '@/data/sakes-en.json'
+import guidesEnData from '@/data/guides-en.json'
 
 // Codexが生成する data/sakes-en.json / data/guides-en.json を読み込む。
-// 翻訳がまだ無い銘柄・記事も多いため、ファイル自体が存在しない/該当キーが無い
-// 場合は空データとして扱い、呼び出し側は英語ページを生成しないフォールバックにする。
+// 翻訳がまだ無い銘柄・記事も多いため、該当キーが無い場合は呼び出し側で
+// 英語ページを生成しないフォールバックにする。
+// Cloudflare Workersでは実行時にファイルを読めないため、fsではなく
+// ビルド時に取り込む静的importを使う。
 
 export interface EnSakeContent {
   descriptionEn: string
@@ -16,31 +18,19 @@ export interface EnGuideArticle {
   bodyHtml: string
 }
 
-let sakesCache: Record<string, EnSakeContent> | null | undefined
-let guidesCache: EnGuideArticle[] | null | undefined
+const sakesEn = sakesEnData as Record<string, EnSakeContent>
+const guidesEn = guidesEnData as EnGuideArticle[]
 
 export function getEnSakeContent(slug: string): EnSakeContent | undefined {
-  if (sakesCache === undefined) {
-    const file = path.join(process.cwd(), 'data', 'sakes-en.json')
-    sakesCache = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf-8')) : {}
-  }
-  return sakesCache?.[slug]
+  return sakesEn[slug]
 }
 
 export function getAllEnSakeSlugs(): string[] {
-  if (sakesCache === undefined) {
-    const file = path.join(process.cwd(), 'data', 'sakes-en.json')
-    sakesCache = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf-8')) : {}
-  }
-  return Object.keys(sakesCache || {})
+  return Object.keys(sakesEn)
 }
 
 function loadGuides(): EnGuideArticle[] {
-  if (guidesCache === undefined) {
-    const file = path.join(process.cwd(), 'data', 'guides-en.json')
-    guidesCache = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf-8')) : []
-  }
-  return guidesCache || []
+  return guidesEn
 }
 
 export function getAllEnGuideArticles(): EnGuideArticle[] {
