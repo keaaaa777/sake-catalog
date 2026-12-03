@@ -1,10 +1,10 @@
-import fs from 'fs'
-import path from 'path'
+import offersData from '@/data/cache/sake-offers.json'
 
 // data/cache/sake-offers.json (scripts/match-mall-candidates.js が生成) を読み込み、
 // 銘柄ごとの楽天市場オファー(価格の安い順、最大3件)を返す。
-// キャッシュファイルが無い場合(未実行/未承認)は空配列を返し、呼び出し側は
-// 既存の単一リンクボタンにフォールバックする。
+// オファーが無い銘柄は空配列を返し、呼び出し側は既存の単一リンクボタンに
+// フォールバックする。Cloudflare Workersでは実行時にファイルを読めないため、
+// fsではなくビルド時に取り込む静的importを使う。
 export interface SakeOffer {
   shopName: string | null
   itemName: string
@@ -21,16 +21,9 @@ interface OffersCacheFile {
   offers: Record<string, SakeOffer[]>
 }
 
-let cache: OffersCacheFile | null | undefined
+const cache = offersData as OffersCacheFile
 
 function loadCache(): OffersCacheFile | null {
-  if (cache !== undefined) return cache
-  const file = path.join(process.cwd(), 'data', 'cache', 'sake-offers.json')
-  if (!fs.existsSync(file)) {
-    cache = null
-    return cache
-  }
-  cache = JSON.parse(fs.readFileSync(file, 'utf-8')) as OffersCacheFile
   return cache
 }
 
