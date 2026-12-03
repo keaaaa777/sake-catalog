@@ -321,3 +321,24 @@ npx wrangler dev --local --ip 127.0.0.1 --port 8787
 3. 切替後: Search Consoleに新URLプロパティを追加し、sitemapは段階投入を継続。GA4は同じ測定IDを継続。
 
 ビルド変数（値はCloudflare側にのみ設定）: `NEXT_PUBLIC_SITE_URL`（workers.devのURL）、`NEXT_PUBLIC_GA_ID`、`RAKUTEN_AFFILIATE_ID`、`SAKE_CATALOG_ENV`、`SITEMAP_PHASE`、`NEXT_PUBLIC_CONTACT_EMAIL`（任意）。
+
+## 16. 2026-12-03 workers.dev preview公開と修正
+
+- アカウントのworkers.devサブドメインを `sake-select` に変更（メールアドレス由来の名前を公開URLに出さないため）。
+- Worker `sake-catalog-japan` をWorkers Builds（GitHub連携）で作成。Production branchは検証branch、Preview buildsはオフ。ビルドコマンドは `test -f open-next.config.ts && npx opennextjs-cloudflare build`（`main`が誤って対象になってもビルド失敗で止まる）、デプロイは `npx opennextjs-cloudflare deploy`。ビルド変数: `NODE_VERSION=22`、`NEXT_PUBLIC_SITE_URL`、`SAKE_CATALOG_ENV=preview`、`NEXT_PUBLIC_GA_ID`、`SITEMAP_PHASE=1`。
+- URL: https://sake-catalog-japan.sake-select.workers.dev
+
+### preview公開で見つけて直した問題
+
+| 問題 | 原因 | 対応 |
+|---|---|---|
+| 英語ガイドが404、sitemapが154→127件（英語27URL欠落） | `lib/i18n/en-content.ts`・`lib/offers.ts`が実行時に`fs`でJSONを読み、Workersでは空データになった | 静的JSON importに変更（`2c077b6`） |
+| Median CPU 約100ms（Free上限10ms超過） | incremental cache未設定で毎リクエストSSR | `open-next.config.ts`でstatic assets incremental cache + cache interception（`48e4005`）。queueは既定のdummyで実行時ISRなし |
+
+### 修正後の確認（version `eb0ed12e`）
+
+- sitemap 154件、Vercel本番とURL集合が完全一致。sitemap先頭60URLすべて200。
+- 酒詳細、英語銘柄/ガイド/料理/シーン、検索、検索API(997件)200。未知URL 404。転送APIはpreview動作で詳細ページへ302/no-store。
+- robots.txt `Disallow: /`、canonicalはworkers.dev URL、OG画像200 `image/png`、GA4タグ読込、ブラウザconsole error 0。検索UIの絞込み・`page`復元も正常。
+- **Median CPU 5.01ms、エラー率0%。**
+- GitHub Actions: `2c077b6`、`48e4005`とも両workflow成功（`94736b7`のisolated validationのみ失敗、後続で解消）。

@@ -4,10 +4,10 @@
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-11-19",
   "compatibility_flags": ["nodejs_compat"],
-  // 本番切替時はここを "production" にし、Workers Buildsのビルド変数も同じ値にする。
+  // 本番値。Workers Buildsのビルド変数 SAKE_CATALOG_ENV も同じ値にすること。
   // env.production を使うとWorker名に -production が付きURLが変わるため使わない。
   "vars": {
-    "SAKE_CATALOG_ENV": "preview"
+    "SAKE_CATALOG_ENV": "production"
   },
   "assets": {
     "directory": ".open-next/assets",
