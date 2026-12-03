@@ -342,3 +342,17 @@ npx wrangler dev --local --ip 127.0.0.1 --port 8787
 - robots.txt `Disallow: /`、canonicalはworkers.dev URL、OG画像200 `image/png`、GA4タグ読込、ブラウザconsole error 0。検索UIの絞込み・`page`復元も正常。
 - **Median CPU 5.01ms、エラー率0%。**
 - GitHub Actions: `2c077b6`、`48e4005`とも両workflow成功（`94736b7`のisolated validationのみ失敗、後続で解消）。
+
+## 17. 2026-12-03 本番切替
+
+1. Workers Buildsのビルド変数と`wrangler.jsonc`の`vars.SAKE_CATALOG_ENV`を`production`に変更（`76dc9f8`）。workers.devで購入転送が楽天アフィリエイトURLへ302/no-store、robots許可+sitemap参照、sitemap 154件を確認。
+2. Workers BuildsのProduction branchを`main`に変更。検証branchを`main`へマージ（`046d7da`）し、`vercel.json`で旧Vercel URLの全パスを301転送（`c54bbf2`、トップは`/:path*`に一致しなかったため`ed244f3`で`/`を追加）。パス・クエリを保ったまま301になることを確認。
+3. Search Consoleに`https://sake-catalog-japan.sake-select.workers.dev/`をURLプレフィックスで追加。GA（タグがhead外）と既存メタタグ（別サイト用）は確認不可のため、HTMLファイル`public/googleddd1079e5187623a.html`で確認（`3827016`）。削除しないこと。`/sitemap.xml`送信済み（送信直後の表示は「取得できませんでした」、Googlebot UAで200を確認）。
+4. 楽天アフィリエイトのサイト登録は新URLのみ（1位）。旧Vercel URLの行は削除。
+5. 本番version `2626614f`: エラー率0%、Median CPU 10.05ms（切替直後は確認用の動的リクエスト中心）。
+
+### 残り
+
+- 実トラフィックでCPU時間とエラー（1102等）を数日後に確認。超過が出る場合はsitemap/robots等の動的routeの静的化を検討。
+- 楽天ウェブサービス（API）アプリの許可サイトへ新URLを追加（当日は503で開けず）。追加後、`RAKUTEN_REGISTERED_SITE_URL`の既定値を新URLへ変更。
+- Search Consoleで新プロパティの登録状況を週次で確認し、sitemapは段階投入を継続。
