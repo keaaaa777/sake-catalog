@@ -1,6 +1,6 @@
 {
-  "sourceFetchedAt": "2026-11-29T23:28:56.179Z",
-  "count": 40,
+  "sourceFetchedAt": "2026-12-06T23:44:09.939Z",
+  "count": 41,
   "sakes": [
     {
       "id": "109",
@@ -169,6 +169,12 @@
       "slug": "hiroshima-taketsuru-kimoto-junmai",
       "name": "竹鶴 生酛純米",
       "classification": "生酛純米"
+    },
+    {
+      "id": "603",
+      "slug": "nagano-kurouemon-kimoto-junmai",
+      "name": "十六代九郎右衛門 生もと仕込み純米",
+      "classification": "生もと純米"
     },
     {
       "id": "604",
