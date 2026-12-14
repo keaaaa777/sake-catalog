@@ -1,6 +1,6 @@
 {
-  "sourceFetchedAt": "2026-12-06T23:44:09.939Z",
-  "count": 41,
+  "sourceFetchedAt": "2026-12-14T07:16:11.549Z",
+  "count": 42,
   "sakes": [
     {
       "id": "109",
@@ -199,6 +199,12 @@
       "slug": "ishikawa-okunotonoshiragiku-tokubetsujunmai",
       "name": "奥能登の白菊 特別純米酒",
       "classification": "特別純米酒"
+    },
+    {
+      "id": "615",
+      "slug": "tochigi-daina-chokarakuchi-junmai",
+      "name": "大那 超辛口純米 五百万石",
+      "classification": "純米酒"
     },
     {
       "id": "617",
