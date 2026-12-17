@@ -1,8 +1,9 @@
 'use client'
 
 import Image from 'next/image'
-import { SakeOffer } from '@/lib/offers'
-import { trackAffiliateClick, trackAffiliateClickAttempt } from '@/lib/gtag'
+import type { SakeOffer } from '@/lib/offers'
+import { isRakutenAffiliateUrl } from '@/lib/affiliate'
+import { trackPurchaseLinkClick, trackAffiliateClickAttempt } from '@/lib/gtag'
 
 interface ProductOfferCardProps {
   sakeId: string
@@ -81,7 +82,7 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
                   })
                   return
                 }
-                trackAffiliateClick({ sake_id: sakeId, mall: 'rakuten', source_flow: 'offercard' })
+                trackPurchaseLinkClick({ sake_id: sakeId, mall: 'rakuten', source_flow: 'offercard' }, isRakutenAffiliateUrl(offer.affiliateUrl))
               }}
               className="content-mall-btn content-offer-card__btn"
             >

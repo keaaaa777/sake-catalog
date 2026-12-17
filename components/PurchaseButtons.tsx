@@ -1,7 +1,7 @@
 'use client'
 
-import { MallLink } from '@/lib/affiliate'
-import { trackAffiliateClick, trackAffiliateClickAttempt } from '@/lib/gtag'
+import { isRakutenAffiliateUrl, type MallLink } from '@/lib/affiliate'
+import { trackPurchaseLinkClick, trackAffiliateClickAttempt } from '@/lib/gtag'
 
 interface PurchaseButtonsProps {
   sakeId: string
@@ -28,12 +28,14 @@ export default function PurchaseButtons({ sakeId, slug, mallLinks, production, s
           rel="sponsored nofollow noopener"
           onClick={() => {
             const event = { sake_id: sakeId, mall: m.mall, source_flow: sourceFlow }
-            if (production) trackAffiliateClick(event)
+            if (production) trackPurchaseLinkClick(event, m.mall === 'rakuten' && isRakutenAffiliateUrl(m.url))
             else trackAffiliateClickAttempt({ ...event, environment: 'nonproduction' })
           }}
           className={`content-mall-btn ${m.mall === 'furusato' ? 'content-mall-btn--furusato' : ''}`}
         >
-          {locale === 'en' ? `View on ${EN_LABEL[m.label] || m.label}` : `${m.label}で見る`}
+          {m.mall === 'rakuten' && !m.isDirect
+            ? locale === 'en' ? 'Search on Rakuten' : '楽天市場で探す'
+            : locale === 'en' ? `View on ${EN_LABEL[m.label] || m.label}` : `${m.label}で見る`}
         </a>
       ))}
     </div>

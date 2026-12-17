@@ -1,4 +1,14 @@
-import { Sake } from '@/lib/types'
+import type { Sake } from '@/lib/types'
+
+// Both saved product links and the offer cache use this Rakuten tracking host.
+export function isRakutenAffiliateUrl(value: string): boolean {
+  try {
+    const url = new URL(value)
+    return url.protocol === 'https:' && url.hostname === 'hb.afl.rakuten.co.jp'
+  } catch {
+    return false
+  }
+}
 
 export interface MallLink {
   mall: 'rakuten' | 'amazon' | 'yahoo' | 'furusato'

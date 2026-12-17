@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { buildAffiliateLinks, isRakutenAffiliateUrl } from '@/lib/affiliate'
 import { getSakeBySlug } from '@/lib/data'
 import type { GuideSakeCardItem } from '@/lib/guides'
 import { getOfferImageUrl, getOffersForSake, getOffersFetchedAt } from '@/lib/offers'
@@ -16,7 +17,13 @@ export default function GuideSakeCards({ items: cardItems, production }: { items
     const offerIndex = offers.findIndex((o) => o.itemPrice != null)
     const offer = offerIndex >= 0 ? offers[offerIndex] : undefined
     const imageUrl = offer?.imageUrl ?? getOfferImageUrl(slug)
-    return { sake, note, offer, offerIndex: offer ? offerIndex : undefined, imageUrl }
+    const rakutenLink = buildAffiliateLinks(sake).find((link) => link.mall === 'rakuten')
+    const destination = offer?.affiliateUrl ?? rakutenLink?.url ?? ''
+    return {
+      sake, note, offer, offerIndex: offer ? offerIndex : undefined, imageUrl,
+      isAffiliate: isRakutenAffiliateUrl(destination),
+      isProductLink: Boolean(offer) || Boolean(rakutenLink?.isDirect),
+    }
   })
   if (items.length === 0) return null
 
@@ -27,7 +34,7 @@ export default function GuideSakeCards({ items: cardItems, production }: { items
   return (
     <div className="guide-sake-cards">
       <div className="guide-sake-cards__grid">
-        {items.map(({ sake, note, offer, offerIndex, imageUrl }) => {
+        {items.map(({ sake, note, offer, offerIndex, imageUrl, isAffiliate, isProductLink }) => {
           const specs = [
             sake.specs.abv != null ? `${sake.specs.abv}度` : null,
             sake.specs.polishing != null ? `精米歩合${sake.specs.polishing}%` : null,
@@ -61,8 +68,9 @@ export default function GuideSakeCards({ items: cardItems, production }: { items
                     sakeId={sake.id}
                     slug={sake.slug}
                     offerIndex={offerIndex}
+                    isAffiliate={isAffiliate}
                     production={production}
-                    label={offer ? '楽天で見る' : '楽天で探す'}
+                    label={isProductLink ? '楽天で見る' : '楽天で探す'}
                   />
                   <Link href={`/sake/${sake.slug}`} className="guide-sake-card__detail">
                     詳しく見る

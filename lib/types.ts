@@ -79,6 +79,7 @@ export interface HomeSakeSummary {
   classification: string
   searchText: string
   backgroundImageUrl: string
+  hasPricedOffer: boolean
   flavorType: FlavorType
   sweetDry: number
   lightRich: number
