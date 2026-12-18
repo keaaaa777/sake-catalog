@@ -1,8 +1,10 @@
 'use client'
 
+import { getRakutenOfferKey } from '@/lib/rakuten-offer-key.js'
 import Image from 'next/image'
-import { SakeOffer } from '@/lib/offers'
-import { trackAffiliateClick, trackAffiliateClickAttempt } from '@/lib/gtag'
+import type { SakeOffer } from '@/lib/offers'
+import { isRakutenAffiliateUrl } from '@/lib/affiliate'
+import { trackPurchaseLinkClick, trackAffiliateClickAttempt } from '@/lib/gtag'
 
 interface ProductOfferCardProps {
   sakeId: string
@@ -35,6 +37,7 @@ function isStale(fetchedAt: string | null) {
 }
 
 export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, production, locale = 'ja' }: ProductOfferCardProps) {
+  offers = offers.filter((offer) => getRakutenOfferKey(offer.affiliateUrl) !== null)
   const fetchedAtLabel = formatFetchedAt(fetchedAt, locale)
 
   if (offers.length === 0) return null
@@ -67,7 +70,7 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
               </p>
             )}
             <a
-              href={production ? `/api/out/${slug}/rakuten?offer=${idx}&source=offercard` : '#'}
+              href={production ? `/api/out/${slug}/rakuten?${new URLSearchParams({ item: getRakutenOfferKey(offer.affiliateUrl) ?? '', source: 'offercard', lang: locale })}` : '#'}
               target={production ? '_blank' : undefined}
               rel="sponsored nofollow noopener"
               onClick={(e) => {
@@ -81,7 +84,7 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
                   })
                   return
                 }
-                trackAffiliateClick({ sake_id: sakeId, mall: 'rakuten', source_flow: 'offercard' })
+                trackPurchaseLinkClick({ sake_id: sakeId, mall: 'rakuten', source_flow: 'offercard' }, isRakutenAffiliateUrl(offer.affiliateUrl))
               }}
               className="content-mall-btn content-offer-card__btn"
             >

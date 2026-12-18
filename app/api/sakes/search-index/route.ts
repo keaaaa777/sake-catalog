@@ -1,4 +1,6 @@
 import { getAllBreweries, getAllSakes } from '@/lib/data'
+import { isRakutenAffiliateUrl } from '@/lib/affiliate'
+import { getOffersForSake } from '@/lib/offers'
 import { FLAVOR_TYPES } from '@/lib/flavor'
 import { getSakeBackground } from '@/lib/sake-backgrounds'
 import type { HomeSakeSummary } from '@/lib/types'
@@ -18,6 +20,9 @@ export function GET() {
     prefecture: sake.prefecture,
     classification: sake.classification,
     backgroundImageUrl: getSakeBackground(sake).url,
+    hasPricedOffer: getOffersForSake(sake.slug).some(
+      (offer) => offer.itemPrice != null && offer.itemPrice > 0 && isRakutenAffiliateUrl(offer.affiliateUrl),
+    ),
     flavorType: sake.flavorType,
     sweetDry: sake.sweetDry,
     lightRich: sake.lightRich,

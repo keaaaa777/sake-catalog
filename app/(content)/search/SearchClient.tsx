@@ -7,7 +7,7 @@ import { FLAVOR_TYPES } from '@/lib/flavor'
 import { PAIRING_CATEGORIES } from '@/lib/pairing'
 import type { FlavorType, HomeSakeSummary } from '@/lib/types'
 import FavoriteButton from '@/components/FavoriteButton'
-import { trackSearchSubmit } from '@/lib/gtag'
+import { trackSearchResultClick, trackSearchSubmit } from '@/lib/gtag'
 
 const PAGE_SIZE = 30
 const SELECT_CLASS = 'w-full rounded-lg border border-gold/25 bg-[#030914]/80 px-3 py-2.5 text-sm text-washi focus:border-gold focus:outline-none'
@@ -17,7 +17,7 @@ function normalize(value: string) {
   return value.normalize('NFKC').toLocaleLowerCase('ja-JP')
 }
 
-export default function SearchClient() {
+export default function SearchClient({ production }: { production: boolean }) {
   const router = useRouter()
   const pathname = usePathname()
   const searchParams = useSearchParams()
@@ -243,9 +243,19 @@ export default function SearchClient() {
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {visible.map((sake) => (
               <div key={sake.id} className="relative">
-                <Link href={`/sake/${sake.slug}`} className="content-mini-card pr-14">
+                <Link
+                  href={`/sake/${sake.slug}`}
+                  className="content-mini-card pr-14"
+                  onClick={() => {
+                    if (production) trackSearchResultClick({ sake_id: sake.id, has_priced_offer: sake.hasPricedOffer ? 1 : 0 })
+                  }}
+                >
                   <span className="h-10 w-10 shrink-0 rounded-lg border border-gold/20 bg-cover bg-center" style={{ backgroundImage: `url(${JSON.stringify(sake.backgroundImageUrl)})` }} aria-hidden="true" />
-                  <div className="min-w-0"><div className="content-mini-card__name">{sake.name}</div><div className="content-mini-card__meta">{sake.prefecture} / {sake.classification} / {FLAVOR_TYPES[sake.flavorType].label}</div></div>
+                  <div className="min-w-0">
+                    <div className="content-mini-card__name">{sake.name}</div>
+                    <div className="content-mini-card__meta">{sake.prefecture} / {sake.classification} / {FLAVOR_TYPES[sake.flavorType].label}</div>
+                    {sake.hasPricedOffer && <span className="mt-1 block text-xs font-medium text-gold">購入先・価格を見る →</span>}
+                  </div>
                 </Link>
                 <span className="absolute right-3 top-1/2 -translate-y-1/2"><FavoriteButton slug={sake.slug} name={sake.name} compact /></span>
               </div>
