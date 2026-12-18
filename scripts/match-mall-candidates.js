@@ -16,6 +16,7 @@
 //   node scripts/match-mall-candidates.js furusato  # data/cache/furusato-candidates.json
 const fs = require('fs')
 const path = require('path')
+const { rakutenProductKey, carryForwardRakutenOffers } = require('./lib/rakuten-offer-retention')
 
 const DATA_DIR = path.join(__dirname, '..', 'data')
 const CACHE_DIR = path.join(DATA_DIR, 'cache')
@@ -77,6 +78,8 @@ const REVIEWED_SELECTIONS = {
 }
 
 // ふるさと納税の返礼品(楽天の通常検索にも出る。表示額は価格ではなく寄附額)と、小容量を含む商品
+// A numbered case (e.g. 720ml×1ケース/6本) is not a single bottle.
+const CASE_PACK = /[×xX✕*]\s*\d*\s*ケース|(?:720|1800)\s*ml\s*(?:[×xX✕*]\s*)?(?:[2-9]|\d{2,})\s*本(?!\s*(?:まで|同梱))/i
 const RAKUTEN_ONLY_REJECT_PATTERN = /ふるさと納税|返礼品|寄附|(^|[^\d])(180|200|300|500)\s*ml/i
 
 function judge(sakeName, candidate, mall) {
@@ -89,10 +92,13 @@ function judge(sakeName, candidate, mall) {
     && ['寒菊', '純米大吟醸', 'Identity', '総の舞50'].every((token) => name.includes(token))
   if (REJECT_KEYWORDS.some((kw) => name.includes(kw))) return 'reject'
   if (MULTI_PACK_PATTERN.test(name)) return 'reject'
-  if (mall === 'rakuten' && RAKUTEN_ONLY_REJECT_PATTERN.test(name)) return 'reject'
+  if (mall === 'rakuten' && (RAKUTEN_ONLY_REJECT_PATTERN.test(name) || CASE_PACK.test(name.normalize('NFKC')))) return 'reject'
   if (!isKankikuIdentity && !sakeNameVariants.some((variant) => name.includes(variant))) return 'needs_review'
   if (!CAPACITY_PATTERN.test(name)) return 'needs_review'
-  if (candidate.availability === 0) return 'needs_review'
+  if (mall === 'rakuten') {
+    if (candidate.availability !== 1 || !rakutenProductKey(candidate.affiliateUrl, true)
+      || !Number.isInteger(candidate.itemPrice) || candidate.itemPrice <= 0) return 'needs_review'
+  } else if (candidate.availability === 0) return 'needs_review'
   return 'adopt'
 }
 
@@ -120,9 +126,10 @@ function main() {
   const needsReview = []
   const noCandidates = []
   const offersBySlug = {}
-  const existingOffers = mall === 'rakuten' && fs.existsSync(path.join(CACHE_DIR, 'sake-offers.json'))
-    ? require(path.join(CACHE_DIR, 'sake-offers.json')).offers || {}
+  const existingCache = mall === 'rakuten' && fs.existsSync(path.join(CACHE_DIR, 'sake-offers.json'))
+    ? require(path.join(CACHE_DIR, 'sake-offers.json'))
     : {}
+  const existingOffers = existingCache.offers || {}
 
   for (const [slug, entry] of Object.entries(candidates)) {
     const sake = sakeBySlug.get(slug)
@@ -141,7 +148,11 @@ function main() {
       if (!reviewedCandidate?.affiliateUrl) {
         throw new Error(`手動確認済み候補が見つかりません: ${mall}:${slug}:${reviewedIndex}`)
       }
-      adopted = [{ ...reviewedCandidate, verdict: 'adopt' }]
+      if (mall !== 'rakuten' || (reviewedCandidate.availability === 1
+        && rakutenProductKey(reviewedCandidate.affiliateUrl, true)
+        && Number.isInteger(reviewedCandidate.itemPrice) && reviewedCandidate.itemPrice > 0)) {
+        adopted = [{ ...reviewedCandidate, verdict: 'adopt' }]
+      }
     }
 
     if (adopted.length > 0) {
@@ -159,20 +170,25 @@ function main() {
           reviewAverage: c.reviewAverage ?? null,
           reviewCount: c.reviewCount ?? null,
           availability: c.availability ?? null,
+          fetchedAt,
         }))
       }
       adoptedCount += 1
     } else {
-      // 今の条件で除外される商品がメインのリンクに残っていれば外す(楽天内検索に戻る)
       const currentLink = sake.affiliate?.[0]?.[mall]
-      if (currentLink && judged.some((c) => c.verdict === 'reject' && c.affiliateUrl === currentLink)) {
+      if (mall === 'rakuten') {
+        const retained = carryForwardRakutenOffers({
+          currentLink, existingOffers: existingOffers[slug], existingFetchedAt: existingCache.fetchedAt, judged,
+        })
+        if (retained.offers.length > 0) offersBySlug[slug] = retained.offers
+        if (retained.link) {
+          sake.affiliate[0] = sake.affiliate[0] || {}
+          sake.affiliate[0][mall] = retained.link
+        } else if (currentLink) {
+          delete sake.affiliate[0][mall]
+        }
+      } else if (currentLink && judged.some((c) => c.verdict === 'reject' && c.affiliateUrl === currentLink)) {
         delete sake.affiliate[0][mall]
-      }
-
-      // 手動確認済みのリンクと価格比較データは、再実行時に消さない。
-      // 既存実装は自動採用できない全候補を再度 needs_review に戻していた。
-      if (mall === 'rakuten' && sake.affiliate?.[0]?.rakuten && existingOffers[slug]) {
-        offersBySlug[slug] = existingOffers[slug]
       }
 
       // セット商品等の reject 候補も最終目視の対象に残し、
@@ -228,4 +244,5 @@ function main() {
   console.log(`API候補ゼロ: ${noCandidates.length}件 -> review/${mall}-review.md`)
 }
 
-main()
+if (require.main === module) main()
+module.exports = { judge }
