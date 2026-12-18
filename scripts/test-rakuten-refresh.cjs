@@ -1,7 +1,7 @@
 const test = require('node:test')
 const assert = require('node:assert/strict')
 const { judge } = require('./match-mall-candidates.js')
-const { carryForwardRakutenOffers } = require('./lib/rakuten-offer-retention.js')
+const { carryForwardRakutenOffers, recordRakutenStockouts } = require('./lib/rakuten-offer-retention.js')
 const direct = (code) => `https://item.rakuten.co.jp/shop/${code}/`
 const tracked = (code, ref = 'example') => `https://hb.afl.rakuten.co.jp/hgc/${ref}/?pc=${encodeURIComponent(direct(code))}`
 const sample = { itemName: '確認酒 純米 720ml', availability: 1, itemPrice: 1500, affiliateUrl: tracked('a') }
@@ -32,4 +32,17 @@ test('leaves a carried offer at its original timestamp when a search returns not
     currentLink: sample.affiliateUrl, existingOffers: [sample], existingFetchedAt: old, judged: [],
   })
   assert.deepEqual(outcome, { link: sample.affiliateUrl, offers: [{ ...sample, fetchedAt: old }] })
+})
+
+test('persists explicit stockouts through absent or failed results, and clears them upon newer stock', () => {
+  const monday = '2026-12-21T00:00Z'
+  const later = '2026-12-28T00:00Z'
+  const miss = { a: { error: 'timeout', candidates: [{ ...sample }] }, b: { candidates: [] } }
+  const sold = { a: { candidates: [{ ...sample, availability: 0 }] }, b: { candidates: [sample] } }
+  const previous = recordRakutenStockouts({}, sold, monday)
+  assert.deepEqual(previous, { '/shop/a': monday })
+  assert.deepEqual(recordRakutenStockouts(previous, miss, later, monday), previous)
+  assert.deepEqual(recordRakutenStockouts(previous, { a: { candidates: [sample] } }, later, monday), {})
+  assert.deepEqual(recordRakutenStockouts(previous, { a: { candidates: [sample] } }, '2026-12-14T00:00Z', monday), previous)
+  assert.deepEqual(recordRakutenStockouts(previous, {}, '2027-02-10T00:00Z', monday), {})
 })

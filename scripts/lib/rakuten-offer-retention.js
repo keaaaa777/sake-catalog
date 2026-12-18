@@ -37,3 +37,32 @@ function carryForwardRakutenOffers({ currentLink, existingOffers = [], existingF
 }
 
 module.exports = { rakutenProductKey, carryForwardRakutenOffers }
+
+// A manual in-stock review is valid for 28 days. Keep explicit stockouts longer;
+// sparse/failed later searches must not erase a previously observed stockout.
+const STOCKOUT_RETENTION_MS = 45 * 86400000
+
+function recordRakutenStockouts(previous, candidateEntries, fetchedAt, previousFetchedAt) {
+  const now = Date.parse(fetchedAt)
+  if (!Number.isFinite(now) || now < Date.parse(previousFetchedAt)) return previous
+  const result = Object.fromEntries(Object.entries(previous || {}).filter(([, seenAt]) => {
+    const time = Date.parse(seenAt)
+    return Number.isFinite(time) && time > now - STOCKOUT_RETENTION_MS
+  }))
+  const observed = new Map()
+  for (const entry of Object.values(candidateEntries)) {
+    if (entry.error) continue
+    for (const candidate of entry.candidates || []) {
+      if (candidate.availability !== 0 && candidate.availability !== 1) continue
+      const key = rakutenProductKey(candidate.affiliateUrl) ?? rakutenProductKey(candidate.itemUrl)
+      if (key && observed.get(key) !== 0) observed.set(key, candidate.availability)
+    }
+  }
+  for (const [key, availability] of observed) {
+    if (Date.parse(result[key]) > now) continue
+    if (availability === 0) result[key] = fetchedAt
+    else delete result[key]
+  }
+  return result
+}
+module.exports.recordRakutenStockouts = recordRakutenStockouts

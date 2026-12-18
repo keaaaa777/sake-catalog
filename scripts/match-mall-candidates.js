@@ -16,7 +16,7 @@
 //   node scripts/match-mall-candidates.js furusato  # data/cache/furusato-candidates.json
 const fs = require('fs')
 const path = require('path')
-const { rakutenProductKey, carryForwardRakutenOffers } = require('./lib/rakuten-offer-retention')
+const { rakutenProductKey, carryForwardRakutenOffers, recordRakutenStockouts } = require('./lib/rakuten-offer-retention')
 
 const DATA_DIR = path.join(__dirname, '..', 'data')
 const CACHE_DIR = path.join(DATA_DIR, 'cache')
@@ -218,9 +218,10 @@ function main() {
 
   if (mall === 'rakuten') {
     if (!fs.existsSync(CACHE_DIR)) fs.mkdirSync(CACHE_DIR, { recursive: true })
+    const unavailableItems = recordRakutenStockouts(existingCache.unavailableItems, candidates, fetchedAt, existingCache.fetchedAt)
     fs.writeFileSync(
       path.join(CACHE_DIR, 'sake-offers.json'),
-      JSON.stringify({ fetchedAt, offers: offersBySlug }, null, 2) + '\n'
+      JSON.stringify({ fetchedAt, offers: offersBySlug, unavailableItems }, null, 2) + '\n'
     )
   }
 
