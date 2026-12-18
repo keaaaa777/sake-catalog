@@ -11,3 +11,6 @@
 When evaluating these events, start on the date the change goes live. Before that date, `affiliate_click` also included untracked marketplace links. Use Rakuten reports for orders and confirmed commission, and don't compare their totals directly to GA4 without matching the date range and traffic scope.
 
 The search list connects to the same sake detail page as before. It shows a price/purchase hint only when a priced offer with an affiliate link is available; no price or availability is promised on the search result itself.
+
+店舗別リンクは楽天の商品パスを使い、価格順の変動があっても同じ商品にだけ転送する。
+掲載終了した商品と旧方式の番号リンクは、別の店舗には転送せず、同じ銘柄の購入欄に戻す。

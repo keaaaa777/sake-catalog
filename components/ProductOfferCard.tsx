@@ -1,5 +1,6 @@
 'use client'
 
+import { getRakutenOfferKey } from '@/lib/rakuten-offer-key.js'
 import Image from 'next/image'
 import type { SakeOffer } from '@/lib/offers'
 import { isRakutenAffiliateUrl } from '@/lib/affiliate'
@@ -36,6 +37,7 @@ function isStale(fetchedAt: string | null) {
 }
 
 export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, production, locale = 'ja' }: ProductOfferCardProps) {
+  offers = offers.filter((offer) => getRakutenOfferKey(offer.affiliateUrl) !== null)
   const fetchedAtLabel = formatFetchedAt(fetchedAt, locale)
 
   if (offers.length === 0) return null
@@ -68,7 +70,7 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
               </p>
             )}
             <a
-              href={production ? `/api/out/${slug}/rakuten?offer=${idx}&source=offercard` : '#'}
+              href={production ? `/api/out/${slug}/rakuten?${new URLSearchParams({ item: getRakutenOfferKey(offer.affiliateUrl) ?? '', source: 'offercard', lang: locale })}` : '#'}
               target={production ? '_blank' : undefined}
               rel="sponsored nofollow noopener"
               onClick={(e) => {
