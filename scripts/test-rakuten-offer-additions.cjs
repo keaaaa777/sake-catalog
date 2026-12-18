@@ -43,3 +43,18 @@ test('normalizes capacities and avoids guessing when variants differ', () => {
   assert.equal(getOfferCapacityMl('720ミリリットル、1.8リットル'), null)
   assert.equal(getOfferCapacityMl('箱入り'), null)
 })
+
+test('explicit newer stockout prevents resurrection with and without another shop', () => {
+  const reviewed = offers['kid-junmai']
+  const replacement = { ...offers['nara-second-291'], fetchedAt: '2026-12-21T00:00Z' }
+  const negative = { '/mighty-liquors/sa0871281': '2026-12-21T00:00Z' }
+  const batch = '2026-12-21T00:00Z'
+  const now = Date.parse(batch)
+  assert.deepEqual(includeReviewedRakutenOffer([], reviewed, reviewedAt, batch, now, negative), [])
+  assert.deepEqual(includeReviewedRakutenOffer([replacement], reviewed, reviewedAt, batch, now, negative), [replacement])
+  assert.deepEqual(includeReviewedRakutenOffer([{ ...reviewed, fetchedAt: '2026-12-18T00:00Z' }], reviewed, reviewedAt, batch, now, negative), [])
+  assert.deepEqual(includeReviewedRakutenOffer([], reviewed, reviewedAt, batch, now, {}), [reviewed])
+  assert.deepEqual(includeReviewedRakutenOffer([], reviewed, reviewedAt, batch, now, {
+    '/mighty-liquors/sa0871281': '2026-12-17T00:00Z',
+  }), [reviewed])
+})

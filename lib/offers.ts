@@ -23,6 +23,7 @@ export interface SakeOffer {
 interface OffersCacheFile {
   fetchedAt: string
   offers: Record<string, SakeOffer[]>
+  unavailableItems?: Record<string, string>
 }
 
 const cache = offersData as OffersCacheFile
@@ -50,12 +51,12 @@ export function isExcludedOffer(offer: SakeOffer): boolean {
   return [MULTI_PACK, FURUSATO, SMALL_BOTTLE].some((pattern) => pattern.test(offer.itemName))
 }
 
-// 価格比較・構造化データ・/api/out の転送先はすべてこの一覧(とその index)を使う
+// 価格比較・構造化データ・/api/out の転送先はすべてこの一覧を使う
 export function getOffersForSake(slug: string): SakeOffer[] {
   const data = loadCache()
   if (!data) return []
   const reviewed = hasReviewedOfferAddition(slug) ? reviewedAdditionsBySlug[slug] : undefined
-  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewedAdditions.reviewedAt, data.fetchedAt)
+  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems)
     .map((offer) => applyRakutenOfferReview(offer, offer.fetchedAt ?? data.fetchedAt))
     .filter((offer): offer is SakeOffer => offer !== null && offer.availability !== 0 && !isExcludedOffer(offer))
     .sort((a, b) => (a.itemPrice ?? Infinity) - (b.itemPrice ?? Infinity))
@@ -66,7 +67,7 @@ export function getOfferImageUrl(slug: string): string | null {
   const data = loadCache()
   if (!data) return null
   const reviewed = hasReviewedOfferAddition(slug) ? reviewedAdditionsBySlug[slug] : undefined
-  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewedAdditions.reviewedAt, data.fetchedAt).find((o) => o.imageUrl)?.imageUrl ?? null
+  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems).find((o) => o.imageUrl)?.imageUrl ?? null
 }
 
 export function getOffersFetchedAt(): string | null {
