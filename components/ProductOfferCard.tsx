@@ -51,7 +51,7 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
           <div className="content-offer-card__body">
             <div className="content-offer-card__head">
               {idx === 0 && (
-                <span className="content-offer-card__badge">{locale === 'en' ? 'Best price' : '最安値'}</span>
+                <span className="content-offer-card__badge">{locale === 'en' ? 'Lowest listed price' : '掲載中の最安値'}</span>
               )}
               {offer.itemPrice != null && (
                 <span className="content-offer-card__price">
@@ -100,6 +100,9 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
             ? `${fetchedAtLabel}時点の価格・在庫情報です。`
             : '価格取得日時は不明です。'}
         {isStale(fetchedAt) && (locale === 'en' ? ' Prices may have changed since.' : ' 価格が変動している場合があります。')}
+        {locale === 'en'
+          ? ' Some listings have been checked more recently. Prices exclude shipping; confirm bottle size, stock and delivery conditions with the shop.'
+          : ' 一部商品は個別に再確認しています。表示価格は送料を含みません。容量・在庫・配送条件は販売店でご確認ください。'}
       </p>
       {!production && (
         <p className="content-offer-note">

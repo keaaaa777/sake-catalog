@@ -76,7 +76,7 @@ export default function GuideSakeCards({ items: cardItems, production }: { items
       {hasPrice && (
         <p className="guide-sake-cards__note">
           {fetchedAtLabel ? `価格は${fetchedAtLabel}時点の楽天市場の情報です。` : '価格は楽天市場の情報です。'}
-          最新の価格は販売店のページでご確認ください。
+          表示価格は送料を含みません。容量・在庫・最新の価格は販売店でご確認ください。
           {!production && ' (プレビュー環境のため購入リンクは無効です)'}
         </p>
       )}

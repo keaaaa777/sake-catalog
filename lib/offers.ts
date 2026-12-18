@@ -1,4 +1,5 @@
 import offersData from '@/data/cache/sake-offers.json'
+import { applyRakutenOfferReview } from './rakuten-offer-review.js'
 
 // data/cache/sake-offers.json (scripts/match-mall-candidates.js が生成) を読み込み、
 // 銘柄ごとの楽天市場オファー(価格の安い順、最大3件)を返す。
@@ -45,7 +46,10 @@ export function isExcludedOffer(offer: SakeOffer): boolean {
 export function getOffersForSake(slug: string): SakeOffer[] {
   const data = loadCache()
   if (!data) return []
-  return (data.offers[slug] || []).filter((o) => o.availability !== 0 && !isExcludedOffer(o))
+  return (data.offers[slug] || [])
+    .map((offer) => applyRakutenOfferReview(offer, data.fetchedAt))
+    .filter((offer): offer is SakeOffer => offer !== null && offer.availability !== 0 && !isExcludedOffer(offer))
+    .sort((a, b) => (a.itemPrice ?? Infinity) - (b.itemPrice ?? Infinity))
 }
 
 // 銘柄の商品写真。除外した商品でも写っているのは同じ銘柄なので、写真には使ってよい
