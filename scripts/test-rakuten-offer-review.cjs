@@ -18,10 +18,12 @@ test('corrects the two audited prices on older snapshots without overriding a ne
   assert.equal(applyRakutenOfferReview(denshu, next), denshu)
 })
 
-test('blocks all four unavailable listing URLs from cards and fallback links pending recheck', () => {
+test('blocks all audited unavailable listing URLs from cards and fallback links pending recheck', () => {
   for (const path of [
     '/mighty-liquors/10000879/', '/shidukuya/kubota008/',
     '/chigiri/denshu-tokujun-nama720/', '/ko-enterprise/10000197/',
+    '/liquor-boss/31529b/', '/liquor-boss/31529bc2/', '/liquor-boss/31529/',
+    '/itosaketen/10002023-2/', '/yamasake/6860/', '/cocodecow/r499jy/',
   ]) {
     const offer = item(path, 5000)
     assert.equal(applyRakutenOfferReview(offer, old), null)

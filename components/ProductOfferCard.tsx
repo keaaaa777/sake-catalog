@@ -4,6 +4,8 @@ import Image from 'next/image'
 import { SakeOffer } from '@/lib/offers'
 import { trackAffiliateClick, trackAffiliateClickAttempt } from '@/lib/gtag'
 
+import { formatOfferCapacity } from '@/lib/rakuten-offer-capacity.js'
+
 interface ProductOfferCardProps {
   sakeId: string
   slug: string
@@ -55,7 +57,7 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
               )}
               {offer.itemPrice != null && (
                 <span className="content-offer-card__price">
-                  ¥{offer.itemPrice.toLocaleString()}{locale === 'en' ? ' (tax incl.)' : '(税込)'}
+                  ¥{offer.itemPrice.toLocaleString()}{locale === 'en' ? ' (tax incl.)' : ' (税込)'} / {formatOfferCapacity(offer.itemName, locale)}
                 </span>
               )}
             </div>
