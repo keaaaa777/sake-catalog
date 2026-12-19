@@ -41,5 +41,35 @@
       "type": "retailer",
       "checkedAt": "2026-12-19"
     }
+  },
+  "akita-second-5": {
+    "name": "刈穂 銀千樹 純米大吟醸",
+    "specs": {
+      "polishing": 45,
+      "rice": "秋田酒こまち",
+      "abv": 16
+    },
+    "description": "秋田の刈穂酒造が、秋田酒こまちを精米歩合45%まで磨いて造る純米大吟醸です。アルコール度数は16度。華やかな香りとすっきり広がる味わいが特徴で、蔵元は冷やして飲むことをすすめています。",
+    "source": {
+      "title": "秋田清酒「刈穂 銀千樹」",
+      "url": "https://www.igeta.jp/product/kariho/12114/",
+      "type": "official-product",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "hiroshima-brewery-233-daiginjo-2nd": {
+    "name": "白鴻 大吟醸 沙羅双樹",
+    "specs": {
+      "polishing": 40,
+      "rice": "山田錦",
+      "abv": 17.5
+    },
+    "description": "広島の盛川酒造が、兵庫県特A地区産の山田錦と野呂山の湧き水で造る大吟醸です。蔵元の案内では精米歩合40%、アルコール度数17.5度。華やかな香りと柔らかな口当たりが特徴です。純米大吟醸「沙羅双樹」とは別の商品です。",
+    "source": {
+      "title": "盛川酒造「白鴻 大吟醸 沙羅双樹」",
+      "url": "https://morikawa-shuzo.com/product/sarasouju-daiginjo/",
+      "type": "official-product",
+      "checkedAt": "2026-12-19"
+    }
   }
 }

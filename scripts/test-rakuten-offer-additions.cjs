@@ -3,6 +3,7 @@ const test = require('node:test')
 const assert = require('node:assert/strict')
 const { offers, reviewedAt } = require('../data/rakuten-reviewed-additions.json')
 const { getOfferCapacityMl, getComparableLowestPriceIndices } = require('../lib/rakuten-offer-capacity.js')
+const { matchesRakutenOfferIdentity } = require('../lib/rakuten-offer-identity.js')
 const { includeReviewedRakutenOffer } = require('../lib/rakuten-reviewed-additions.js')
 
 test('reviewed entries use the verified price, capacity and exact affiliate destination', () => {
@@ -14,6 +15,8 @@ test('reviewed entries use the verified price, capacity and exact affiliate dest
     ['nogomi-junmai-ginjo', '/sagamarche/100675/', 2200],
     ['hokkaido-otokoyama-josen-honjozo', '/atigus/kk-7009885/', 2495, 1800],
     ['fukushima-gakkimasamune-junmai', '/chagatapark/188962026/', 2480],
+    ['akita-second-5', '/bigbossshibazaki/4970916461102/', 2742],
+    ['hiroshima-brewery-233-daiginjo-2nd', '/osakestyle-plus/13001523/', 6600],
   ]
   for (const [slug, path, price, capacity = 720] of expected) {
     const offer = offers[slug]
@@ -78,4 +81,16 @@ test('an added listing uses its own review date without extending older listings
   const now = Date.parse('2027-01-15T06:00:00Z')
   assert.deepEqual(includeReviewedRakutenOffer([], old, old.fetchedAt ?? reviewedAt, reviewedAt, now), [])
   assert.deepEqual(includeReviewedRakutenOffer([], nogomi, nogomi.fetchedAt ?? reviewedAt, reviewedAt, now), [nogomi])
+})
+
+test('refined catalog listings exclude similar variants and multi-packs', () => {
+  const white = 'hiroshima-brewery-233-daiginjo-2nd'
+  const silver = 'akita-second-5'
+  assert.equal(matchesRakutenOfferIdentity(white, '白鴻　沙羅双樹 大吟醸 赤箱 720ml'), true)
+  assert.equal(matchesRakutenOfferIdentity(white, '白鴻 沙羅双樹 純米大吟醸50 緑箱 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity(white, '白鴻 沙羅双樹 大吟醸 15年古酒 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity(silver, '刈穂 銀千樹 純米大吟醸 720ml'), true)
+  assert.equal(matchesRakutenOfferIdentity(silver, '刈穂 純米大吟醸 嘉永 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity(silver, '刈穂 銀千樹 純米大吟醸 飲み比べセット 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity('other', 'その他の単品'), true)
 })

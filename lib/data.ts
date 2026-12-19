@@ -5,7 +5,7 @@ import { Sake, Brewery, FlavorType, ContentSource } from '@/lib/types'
 import { getClassificationSlug } from '@/lib/classification'
 
 // Keep sourced editorial corrections separate from the automated catalog payload.
-type SakeSpecCorrection = { classification?: string; specs: Sake['specs']; description: string; source: ContentSource }
+type SakeSpecCorrection = { name?: string; classification?: string; specs: Sake['specs']; description: string; source: ContentSource }
 const verifiedSpecs = verifiedSakeSpecs as Readonly<Record<string, SakeSpecCorrection>>
 
 export const allSakes = (sakesJson as Sake[]).map((sake): Sake => {
@@ -13,6 +13,7 @@ export const allSakes = (sakesJson as Sake[]).map((sake): Sake => {
   const correction = verifiedSpecs[sake.slug]
   return {
     ...sake,
+    name: correction.name ?? sake.name,
     classification: correction.classification ?? sake.classification,
     specs: correction.specs,
     description: correction.description,

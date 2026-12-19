@@ -73,6 +73,28 @@
       "reviewCount": 0,
       "availability": 1,
       "fetchedAt": "2026-12-19T03:00:00Z"
+    },
+    "akita-second-5": {
+      "shopName": "酒のビッグボス",
+      "itemName": "刈穂 銀千樹 純米大吟醸 720ml",
+      "itemPrice": 2742,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q95fn.sgrg217b.g00q95fn.sgrg36ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4970916461102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbigbossshibazaki%2Fi%2F10030466%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/bigbossshibazaki/cabinet/20261201p111/4970916461102_c0.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-19T03:04:00Z"
+    },
+    "hiroshima-brewery-233-daiginjo-2nd": {
+      "shopName": "広島お酒スタイルplus",
+      "itemName": "白鴻 大吟醸 沙羅双樹 赤箱 720ml",
+      "itemPrice": 6600,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rbevn.sgrg246a.g00rbevn.sgrg3182/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fosakestyle-plus%2F13001523%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fosakestyle-plus%2Fi%2F10000635%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/osakestyle-plus/cabinet/syohin/10536340/imgrc0107966262.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-19T03:04:00Z"
     }
   }
 }

@@ -327,6 +327,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       <p>結婚祝いや長寿祝いなど、特別な機会には、より希少性の高い一本を。<a href="/sake/kokuryu-ishidaya">黒龍 石田屋</a>や<a href="/sake/dassai-junmai-daiginjo-23">獺祭 純米大吟醸 磨き二割三分</a>のような、名前を聞けば特別感が伝わる銘柄は、贈答用として特に人気があります。</p>
       <h2>箱入りの720mlを探すなら</h2>
       <p>まずは<a href="/sake/kunimare-daiginjo">国稀 大吟醸の購入先を見る</a>、または<a href="/sake/otokoyama-junmai-daiginjo">男山 純米大吟醸の購入先を見る</a>。同じ銘柄でも容量や箱の有無で値段が違います。店舗の商品名で「720ml」「箱入」を確かめ、送料とお届け日を含めて選びましょう。</p>
+      <p>産地で選ぶなら、秋田の<a href="/sake/akita-second-5">刈穂 銀千樹 純米大吟醸</a>や、広島の<a href="/sake/hiroshima-brewery-233-daiginjo-2nd">白鴻 大吟醸 沙羅双樹</a>も候補です。「沙羅双樹」は大吟醸と純米大吟醸があるので、注文前に商品名の末尾まで確認しましょう。</p>
       <h2>贈るシーンで選ぶという方法も</h2>
       <p>予算だけでなく、「どんな場面で楽しんでほしいか」から選ぶのもおすすめです。<a href="/scene/gift">贈答シーン向けの銘柄一覧</a>ページでは、贈り物向きの銘柄をまとめて紹介しています。特別な日の乾杯用には<a href="/scene/special">特別な日向けの一覧</a>も参考にしてみてください。</p>
     `,

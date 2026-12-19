@@ -2,6 +2,7 @@ import offersData from '@/data/cache/sake-offers.json'
 import reviewedAdditions from '@/data/rakuten-reviewed-additions.json'
 import { includeReviewedRakutenOffer } from './rakuten-reviewed-additions.js'
 import { applyRakutenOfferReview } from './rakuten-offer-review.js'
+import { matchesRakutenOfferIdentity } from './rakuten-offer-identity.js'
 
 // data/cache/sake-offers.json (scripts/match-mall-candidates.js が生成) を読み込み、
 // 銘柄ごとの楽天市場オファー(価格の安い順、最大3件)を返す。
@@ -58,7 +59,7 @@ export function getOffersForSake(slug: string): SakeOffer[] {
   const reviewed = hasReviewedOfferAddition(slug) ? reviewedAdditionsBySlug[slug] : undefined
   return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewed?.fetchedAt ?? reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems)
     .map((offer) => applyRakutenOfferReview(offer, offer.fetchedAt ?? data.fetchedAt))
-    .filter((offer): offer is SakeOffer => offer !== null && offer.availability !== 0 && !isExcludedOffer(offer))
+    .filter((offer): offer is SakeOffer => offer !== null && offer.availability !== 0 && !isExcludedOffer(offer) && matchesRakutenOfferIdentity(slug, offer.itemName))
     .sort((a, b) => (a.itemPrice ?? Infinity) - (b.itemPrice ?? Infinity))
 }
 
@@ -67,7 +68,7 @@ export function getOfferImageUrl(slug: string): string | null {
   const data = loadCache()
   if (!data) return null
   const reviewed = hasReviewedOfferAddition(slug) ? reviewedAdditionsBySlug[slug] : undefined
-  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewed?.fetchedAt ?? reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems).find((o) => o.imageUrl)?.imageUrl ?? null
+  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewed?.fetchedAt ?? reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems).find((o) => o.imageUrl && matchesRakutenOfferIdentity(slug, o.itemName))?.imageUrl ?? null
 }
 
 export function getOffersFetchedAt(): string | null {
