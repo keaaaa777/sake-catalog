@@ -1,11 +1,44 @@
 {
   "nogomi-junmai-ginjo": {
-    "specs": { "polishing": 50, "rice": "山田錦", "abv": 16, "smv": 2, "acid": 1.5 },
+    "specs": {
+      "polishing": 50,
+      "rice": "山田錦",
+      "abv": 16,
+      "smv": 2,
+      "acid": 1.5
+    },
     "description": "佐賀県鹿島市の馬場酒造場が、地元で育てた山田錦で仕込む純米吟醸です。蔵元の案内では、精米歩合50%、アルコール度数16度、日本酒度+2、酸度1.5。メロンやバナナを思わせる果実香と米の旨みが持ち味です。冷やしても常温でも飲め、ぬる燗では香りや味わいの変化を楽しめます。",
-    "officialSource": {
+    "source": {
       "title": "馬場酒造場「能古見 純米吟醸」",
       "url": "https://www.nogomi.co.jp/introduction.html",
       "type": "official-product",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "hokkaido-otokoyama-josen-honjozo": {
+    "classification": "普通酒",
+    "specs": {
+      "polishing": 60,
+      "abv": 15
+    },
+    "description": "北海道旭川の男山が造る、やや甘口の普通酒です。蔵元の案内では精米歩合60%、アルコール度数15度。淡麗でまろやかな味わいが特徴で、普段の食卓に合わせやすい定番です。",
+    "source": {
+      "title": "男山株式会社「定番商品・上撰」",
+      "url": "https://otokoyama.com/lineup/category02/",
+      "type": "official-product",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "fukushima-gakkimasamune-junmai": {
+    "specs": {
+      "rice": "夢の香",
+      "abv": 13
+    },
+    "description": "福島県矢吹町の大木代吉本店が造る「楽器正宗 純米 純醸」です。アルコール度数は13度。取扱店の案内では、原料米は夢の香、精米歩合は麹米60%・掛米66%です。果実を思わせる香りと、米の旨みにほどよい酸味を合わせた味わいです。",
+    "source": {
+      "title": "伊勢五本店「楽器正宗 純米 純醸 720ml」",
+      "url": "https://www.isego.shop/shopdetail/000000002767/",
+      "type": "retailer",
       "checkedAt": "2026-12-19"
     }
   }

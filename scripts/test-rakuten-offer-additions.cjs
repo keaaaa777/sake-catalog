@@ -12,15 +12,17 @@ test('reviewed entries use the verified price, capacity and exact affiliate dest
     ['tsujun-semi-junmai-ginjo', '/e-alma/n00337-1/', 1969],
     ['nara-second-291', '/auc-komesou/suiryu_18296/', 1540],
     ['nogomi-junmai-ginjo', '/sagamarche/100675/', 2200],
+    ['hokkaido-otokoyama-josen-honjozo', '/atigus/kk-7009885/', 2495, 1800],
+    ['fukushima-gakkimasamune-junmai', '/chagatapark/188962026/', 2480],
   ]
-  for (const [slug, path, price] of expected) {
+  for (const [slug, path, price, capacity = 720] of expected) {
     const offer = offers[slug]
     const url = new URL(offer.affiliateUrl)
     assert.equal(url.hostname, 'hb.afl.rakuten.co.jp')
     assert.equal(url.searchParams.get('pc'), `https://item.rakuten.co.jp${path}`)
     assert.equal(offer.itemPrice, price)
     assert.equal(offer.availability, 1)
-    assert.equal(getOfferCapacityMl(offer.itemName), 720)
+    assert.equal(getOfferCapacityMl(offer.itemName), capacity)
   }
 })
 

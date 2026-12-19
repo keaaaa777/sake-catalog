@@ -159,7 +159,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         <li><strong>量</strong>: 初めての銘柄は300mlなどの小瓶から。飲みきりやすく、好みかどうかも判断しやすくなります。</li>
       </ol>
       <h2>アルコール感が苦手なら、低めの度数から</h2>
-      <p>上の10本は14〜16度ですが、もっと軽く楽しみたいなら13度前後の銘柄もあります。たとえば<a href="/sake/aramasa-no6-s-type">新政 No.6 S-type</a>は13度前後で、透明感のある酸味が特徴。<a href="/sake/hokkaido-otokoyama-josen-honjozo">男山 上撰</a>は13度で、日本酒度-3のやや甘口寄りです。甘口・低アルコールの選び方は<a href="/guide/sweet-low-alcohol-sake-for-women-guide">甘くて飲みやすい日本酒の選び方</a>でも紹介しています。</p>
+      <p>上の10本は14〜16度ですが、もっと軽く楽しみたいなら13度前後の銘柄もあります。たとえば<a href="/sake/aramasa-no6-s-type">新政 No.6 S-type</a>は13度前後で、透明感のある酸味が特徴。<a href="/sake/fukushima-gakkimasamune-junmai">楽器正宗 純米 純醸</a>も13度です。購入前にラベルで度数を確認しましょう。甘口・低アルコールの選び方は<a href="/guide/sweet-low-alcohol-sake-for-women-guide">甘くて飲みやすい日本酒の選び方</a>でも紹介しています。</p>
       <h2>自分に合う一本を見つける3ステップ</h2>
       <ol>
         <li><strong>好みの方向を決める</strong>: 果物のような香りが好きなら香り華やか系、食事と合わせたいならすっきり系、米の味を感じたいなら旨み系から。迷ったら<a href="/diagnosis">1分でわかる日本酒診断</a>で好みのタイプを確かめられます。</li>
