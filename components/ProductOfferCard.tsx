@@ -4,7 +4,7 @@ import Image from 'next/image'
 import { SakeOffer } from '@/lib/offers'
 import { trackAffiliateClick, trackAffiliateClickAttempt } from '@/lib/gtag'
 
-import { formatOfferCapacity } from '@/lib/rakuten-offer-capacity.js'
+import { formatOfferCapacity, getComparableLowestPriceIndices } from '@/lib/rakuten-offer-capacity.js'
 
 interface ProductOfferCardProps {
   sakeId: string
@@ -40,6 +40,7 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
   const fetchedAtLabel = formatFetchedAt(fetchedAt, locale)
 
   if (offers.length === 0) return null
+  const comparableLowest = getComparableLowestPriceIndices(offers)
 
   return (
     <div className="content-offer-list">
@@ -52,8 +53,8 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
           )}
           <div className="content-offer-card__body">
             <div className="content-offer-card__head">
-              {idx === 0 && (
-                <span className="content-offer-card__badge">{locale === 'en' ? 'Lowest listed price' : '掲載中の最安値'}</span>
+              {comparableLowest.has(idx) && (
+                <span className="content-offer-card__badge">{locale === 'en' ? 'Lowest listed for this size' : '掲載中・同容量の最安値'}</span>
               )}
               {offer.itemPrice != null && (
                 <span className="content-offer-card__price">

@@ -40,6 +40,17 @@
       "reviewAverage": 5,
       "reviewCount": 1,
       "availability": 1
+    },
+    "nogomi-junmai-ginjo": {
+      "shopName": "SAGA マルシェ",
+      "itemName": "能古見　純米吟醸　720ml　馬場酒造 お取り寄せ 九州 佐賀 お酒 日本酒 銘酒 グルメ",
+      "itemPrice": 2200,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tqvbn.sgrg25f3.g00tqvbn.sgrg34c6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsagamarche%2F100675%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsagamarche%2Fi%2F10002657%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/sagamarche/cabinet/maker/09800980/100675/100675_1.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-19T01:46:00Z"
     }
   }
 }

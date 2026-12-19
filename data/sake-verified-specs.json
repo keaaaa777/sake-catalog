@@ -1,0 +1,12 @@
+{
+  "nogomi-junmai-ginjo": {
+    "specs": { "polishing": 50, "rice": "山田錦", "abv": 16, "smv": 2, "acid": 1.5 },
+    "description": "佐賀県鹿島市の馬場酒造場が、地元で育てた山田錦で仕込む純米吟醸です。蔵元の案内では、精米歩合50%、アルコール度数16度、日本酒度+2、酸度1.5。メロンやバナナを思わせる果実香と米の旨みが持ち味です。冷やしても常温でも飲め、ぬる燗では香りや味わいの変化を楽しめます。",
+    "officialSource": {
+      "title": "馬場酒造場「能古見 純米吟醸」",
+      "url": "https://www.nogomi.co.jp/introduction.html",
+      "type": "official-product",
+      "checkedAt": "2026-12-19"
+    }
+  }
+}

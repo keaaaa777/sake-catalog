@@ -2,7 +2,7 @@
 const test = require('node:test')
 const assert = require('node:assert/strict')
 const { offers, reviewedAt } = require('../data/rakuten-reviewed-additions.json')
-const { getOfferCapacityMl } = require('../lib/rakuten-offer-capacity.js')
+const { getOfferCapacityMl, getComparableLowestPriceIndices } = require('../lib/rakuten-offer-capacity.js')
 const { includeReviewedRakutenOffer } = require('../lib/rakuten-reviewed-additions.js')
 
 test('reviewed entries use the verified price, capacity and exact affiliate destination', () => {
@@ -11,6 +11,7 @@ test('reviewed entries use the verified price, capacity and exact affiliate dest
     ['kid-junmai', '/mighty-liquors/sa0871281/', 1700],
     ['tsujun-semi-junmai-ginjo', '/e-alma/n00337-1/', 1969],
     ['nara-second-291', '/auc-komesou/suiryu_18296/', 1540],
+    ['nogomi-junmai-ginjo', '/sagamarche/100675/', 2200],
   ]
   for (const [slug, path, price] of expected) {
     const offer = offers[slug]
@@ -57,4 +58,22 @@ test('explicit newer stockout prevents resurrection with and without another sho
   assert.deepEqual(includeReviewedRakutenOffer([], reviewed, reviewedAt, batch, now, {
     '/mighty-liquors/sa0871281': '2026-12-17T00:00Z',
   }), [reviewed])
+})
+
+test('does not compare the listed prices of different or ambiguous volumes', () => {
+  const item = (itemName, itemPrice) => ({ itemName, itemPrice })
+  const small = item('720ml', 2200)
+  const large = item('1.8L', 4000)
+  const uncertain = item('720ml / 1800ml', 1500)
+  assert.deepEqual([...getComparableLowestPriceIndices([small, large, uncertain])], [])
+  assert.deepEqual([...getComparableLowestPriceIndices([small, large, uncertain, item('四合瓶', 2100)])], [3])
+  assert.deepEqual([...getComparableLowestPriceIndices([item('720ml', null), small])], [])
+})
+
+test('an added listing uses its own review date without extending older listings', () => {
+  const nogomi = offers['nogomi-junmai-ginjo']
+  const old = offers['kid-junmai']
+  const now = Date.parse('2027-01-15T06:00:00Z')
+  assert.deepEqual(includeReviewedRakutenOffer([], old, old.fetchedAt ?? reviewedAt, reviewedAt, now), [])
+  assert.deepEqual(includeReviewedRakutenOffer([], nogomi, nogomi.fetchedAt ?? reviewedAt, reviewedAt, now), [nogomi])
 })

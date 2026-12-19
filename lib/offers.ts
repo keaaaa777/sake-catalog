@@ -56,7 +56,7 @@ export function getOffersForSake(slug: string): SakeOffer[] {
   const data = loadCache()
   if (!data) return []
   const reviewed = hasReviewedOfferAddition(slug) ? reviewedAdditionsBySlug[slug] : undefined
-  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems)
+  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewed?.fetchedAt ?? reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems)
     .map((offer) => applyRakutenOfferReview(offer, offer.fetchedAt ?? data.fetchedAt))
     .filter((offer): offer is SakeOffer => offer !== null && offer.availability !== 0 && !isExcludedOffer(offer))
     .sort((a, b) => (a.itemPrice ?? Infinity) - (b.itemPrice ?? Infinity))
@@ -67,7 +67,7 @@ export function getOfferImageUrl(slug: string): string | null {
   const data = loadCache()
   if (!data) return null
   const reviewed = hasReviewedOfferAddition(slug) ? reviewedAdditionsBySlug[slug] : undefined
-  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems).find((o) => o.imageUrl)?.imageUrl ?? null
+  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewed?.fetchedAt ?? reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems).find((o) => o.imageUrl)?.imageUrl ?? null
 }
 
 export function getOffersFetchedAt(): string | null {
