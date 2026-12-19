@@ -5,6 +5,7 @@ import type { GuideSakeCardItem } from '@/lib/guides'
 import { getOfferImageUrl, getOffersForSake, getOffersFetchedAt } from '@/lib/offers'
 import SakeThumb from '@/components/SakeThumb'
 import GuideOfferButton from '@/components/GuideOfferButton'
+import { formatOfferCapacity } from '@/lib/rakuten-offer-capacity.js'
 
 // ガイド記事の本文中に、紹介した銘柄を写真・価格・購入ボタン付きで並べる。
 // 本文(bodyHtml)の <!--sake-cards …--> の位置に差し込まれる(書き方は lib/guides.ts の parseGuideBody)。
@@ -53,7 +54,7 @@ export default function GuideSakeCards({ items: cardItems, production }: { items
                 {offer?.itemPrice != null && (
                   <p className="guide-sake-card__price">
                     ¥{offer.itemPrice.toLocaleString()}
-                    <span>(税込)〜</span>
+                    <span> (税込) / {formatOfferCapacity(offer.itemName, 'ja')}</span>
                   </p>
                 )}
                 <div className="guide-sake-card__actions">
@@ -75,7 +76,7 @@ export default function GuideSakeCards({ items: cardItems, production }: { items
       </div>
       {hasPrice && (
         <p className="guide-sake-cards__note">
-          {fetchedAtLabel ? `価格は${fetchedAtLabel}時点の楽天市場の情報です。` : '価格は楽天市場の情報です。'}
+          {fetchedAtLabel ? `楽天の価格データ取得日：${fetchedAtLabel}（一部は個別に再確認）。` : '価格は楽天市場の情報です。'}
           表示価格は送料を含みません。容量・在庫・最新の価格は販売店でご確認ください。
           {!production && ' (プレビュー環境のため購入リンクは無効です)'}
         </p>

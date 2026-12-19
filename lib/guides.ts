@@ -159,7 +159,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         <li><strong>量</strong>: 初めての銘柄は300mlなどの小瓶から。飲みきりやすく、好みかどうかも判断しやすくなります。</li>
       </ol>
       <h2>アルコール感が苦手なら、低めの度数から</h2>
-      <p>上の10本は14〜16度ですが、もっと軽く楽しみたいなら13度前後の銘柄もあります。たとえば<a href="/sake/aramasa-no6-s-type">新政 No.6 S-type</a>は13度前後で、透明感のある酸味が特徴。<a href="/sake/hokkaido-otokoyama-josen-honjozo">男山 上撰</a>は13度で、日本酒度-3のやや甘口寄りです。甘口・低アルコールの選び方は<a href="/guide/sweet-low-alcohol-sake-for-women-guide">甘くて飲みやすい日本酒の選び方</a>でも紹介しています。</p>
+      <p>上の10本は14〜16度ですが、もっと軽く楽しみたいなら13度前後の銘柄もあります。たとえば<a href="/sake/aramasa-no6-s-type">新政 No.6 S-type</a>は13度前後で、透明感のある酸味が特徴。<a href="/sake/fukushima-gakkimasamune-junmai">楽器正宗 純米 純醸</a>も13度です。購入前にラベルで度数を確認しましょう。甘口・低アルコールの選び方は<a href="/guide/sweet-low-alcohol-sake-for-women-guide">甘くて飲みやすい日本酒の選び方</a>でも紹介しています。</p>
       <h2>自分に合う一本を見つける3ステップ</h2>
       <ol>
         <li><strong>好みの方向を決める</strong>: 果物のような香りが好きなら香り華やか系、食事と合わせたいならすっきり系、米の味を感じたいなら旨み系から。迷ったら<a href="/diagnosis">1分でわかる日本酒診断</a>で好みのタイプを確かめられます。</li>
@@ -325,6 +325,9 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       <p>季節の挨拶や記念日には、相手の好みに合わせて選びましょう。箱入りと箱なしでは価格が異なることがあるため、包装代と送料を含めた総額を比べると予算を立てやすくなります。</p>
       <h2>5,000円以上:特別な記念日やお祝いに</h2>
       <p>結婚祝いや長寿祝いなど、特別な機会には、より希少性の高い一本を。<a href="/sake/kokuryu-ishidaya">黒龍 石田屋</a>や<a href="/sake/dassai-junmai-daiginjo-23">獺祭 純米大吟醸 磨き二割三分</a>のような、名前を聞けば特別感が伝わる銘柄は、贈答用として特に人気があります。</p>
+      <h2>箱入りの720mlを探すなら</h2>
+      <p>まずは<a href="/sake/kunimare-daiginjo">国稀 大吟醸の購入先を見る</a>、または<a href="/sake/otokoyama-junmai-daiginjo">男山 純米大吟醸の購入先を見る</a>。同じ銘柄でも容量や箱の有無で値段が違います。店舗の商品名で「720ml」「箱入」を確かめ、送料とお届け日を含めて選びましょう。</p>
+      <p>産地で選ぶなら、秋田の<a href="/sake/akita-second-5">刈穂 銀千樹 純米大吟醸</a>や、広島の<a href="/sake/hiroshima-brewery-233-daiginjo-2nd">白鴻 大吟醸 沙羅双樹</a>も候補です。「沙羅双樹」は大吟醸と純米大吟醸があるので、注文前に商品名の末尾まで確認しましょう。</p>
       <h2>贈るシーンで選ぶという方法も</h2>
       <p>予算だけでなく、「どんな場面で楽しんでほしいか」から選ぶのもおすすめです。<a href="/scene/gift">贈答シーン向けの銘柄一覧</a>ページでは、贈り物向きの銘柄をまとめて紹介しています。特別な日の乾杯用には<a href="/scene/special">特別な日向けの一覧</a>も参考にしてみてください。</p>
     `,
