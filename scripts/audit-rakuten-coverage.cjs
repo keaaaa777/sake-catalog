@@ -20,7 +20,21 @@ function leadFromCandidate(c, slug, unavailable, snapshotAt) {
   return { productUrl: site + key + '/', title, cachedPriceYen: c.itemPrice, capacityMl: capacity, snapshotAt }
 }
 
-function auditCoverage({ sakes, specs, cache, additions, feeds, now }) {
+function activeExclusion(entry, now) {
+  if (!entry || !['discontinued', 'not_carried'].includes(entry.reason)
+      || typeof entry.evidence !== 'string' || !entry.evidence.trim()
+      || !/^\d{4}-\d{2}-\d{2}$/.test(entry.checkedAt ?? '')) return null
+  const checked = Date.parse(entry.checkedAt + 'T00:00:00+09:00')
+  if (!Number.isFinite(checked) || checked > now) return null
+  try {
+    if (new URL(entry.sourceUrl).protocol !== 'https:') return null
+  } catch { return null }
+  // A marketplace assortment can change; reopen after 60 days.
+  if (entry.reason === 'not_carried' && now - checked >= 60 * 86400000) return null
+  return entry
+}
+
+function auditCoverage({ sakes, specs, cache, additions, feeds, now, exclusions = {} }) {
   const recentFirst = [...feeds].sort((a, b) => (Date.parse(b.fetchedAt) || 0) - (Date.parse(a.fetchedAt) || 0))
   const rows = sakes.map(sake => {
     const { slug } = sake
@@ -60,18 +74,23 @@ function auditCoverage({ sakes, specs, cache, additions, feeds, now }) {
       }
     }
     const candidatesToReview = [...unique.values()].slice(0, 3)
-    const queue = hasPricedTracked ? null : candidatesToReview.length ? 'review_candidates'
+    const exclusion = !hasDirect && Object.hasOwn(exclusions, slug) ? activeExclusion(exclusions[slug], now) : null
+    const queue = hasPricedTracked || exclusion ? null : candidatesToReview.length ? 'review_candidates'
       : hadError ? 'refresh_incomplete' : hasResults ? 'no_eligible_candidate'
       : hasEntry ? 'no_candidates' : 'not_in_saved_feed'
-    return { slug, name, mode, queue, candidatesToReview }
+    return { slug, name, mode, queue, candidatesToReview, exclusion }
   })
   const counts = { priced_tracked: 0, other_direct: 0, other_marketplace: 0, rakuten_search: 0 }
   const backlog = { review_candidates: 0, refresh_incomplete: 0, no_eligible_candidate: 0, no_candidates: 0, not_in_saved_feed: 0 }
+  const provisional = { searchOrMarketplaceOpen: 0, directNeedsReview: 0, excluded: 0 }
   for (const row of rows) {
     counts[row.mode]++
     if (row.queue) backlog[row.queue]++
+    if (row.exclusion) provisional.excluded++
+    else if (row.mode === 'other_direct') provisional.directNeedsReview++
+    else if (row.mode !== 'priced_tracked') provisional.searchOrMarketplaceOpen++
   }
-  return { auditedAt: new Date(now).toISOString(), sourceFetchedAt: cache.fetchedAt, total: rows.length, counts, backlog, rows }
+  return { auditedAt: new Date(now).toISOString(), sourceFetchedAt: cache.fetchedAt, total: rows.length, counts, backlog, provisional, rows }
 }
 
 if (require.main === module) {
@@ -80,7 +99,7 @@ if (require.main === module) {
     sakes: require('../data/sakes.json'), specs: require('../data/sake-verified-specs.json'),
     cache: require('../data/cache/sake-offers.json'), additions: require('../data/rakuten-reviewed-additions.json'),
     feeds: [require('../data/cache/rakuten-candidates.json'), require('../data/cache/rakuten-retry-candidates.json')],
-    now: Date.now(),
+    exclusions: require('../data/rakuten-coverage-exclusions.json'), now: Date.now(),
   })
   if (!process.argv.includes('--detail')) delete report.rows
   console.log(JSON.stringify(report, null, 2))

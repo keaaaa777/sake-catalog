@@ -172,6 +172,39 @@
       "reviewCount": 0,
       "availability": 1,
       "fetchedAt": "2026-12-20T15:17:18.074Z"
+    },
+    "kubota-manju-junmai-daiginjo": {
+      "shopName": "ビッグリカーズ",
+      "itemName": "久保田 萬寿 純米大吟醸 化粧箱付き 720ml",
+      "itemPrice": 4580,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q6bhn.sgrg24c0.g00q6bhn.sgrg3257/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-liquors%2F1495768%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fb-liquors%2Fi%2F10000231%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/b-liquors/cabinet/ykyotu/1495768_2006k.jpg?_ex=128x128",
+      "reviewAverage": 4.82,
+      "reviewCount": 17,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T22:32:03.218Z"
+    },
+    "ibaraki-brewery-247-junmai-ginjo-2nd": {
+      "shopName": "酒の倉之助",
+      "itemName": "男女川 しぼりたて 純米吟醸 無濾過瓶火入れ 箱入り 720ml",
+      "itemPrice": 2310,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ptqon.sgrg289f.g00ptqon.sgrg3827/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkuranosuke%2F1262%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkuranosuke%2Fi%2F10006860%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/kuranosuke/cabinet/62/1262_1.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T22:32:03.218Z"
+    },
+    "saitama-brewery-287-daiginjo-2nd": {
+      "shopName": "産直お取り寄せNセレクト",
+      "itemName": "帝松 超特選 鑑評会出品 大吟醸原酒 桐箱入 720ml",
+      "itemPrice": 7700,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ska5n.sgrg293e.g00ska5n.sgrg38a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponselect%2Fs05250004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponselect%2Fi%2F10010799%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/nipponselect/cabinet/item/s05/s05250004.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T22:32:03.218Z"
     }
   }
 }

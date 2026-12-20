@@ -24,6 +24,9 @@ test('reviewed entries use the verified price, capacity and exact affiliate dest
     ['niigata-brewery-265-daiginjo-2nd', '/nagaokashi/105801/', 6300],
     ['hanaizumi-roman-junmai-ginjo', '/e-wine/ew056/', 1995],
     ['harushika-chokarakuchi-junmai', '/newyork001/101000720531/', 1714],
+    ['kubota-manju-junmai-daiginjo', '/b-liquors/1495768/', 4580],
+    ['ibaraki-brewery-247-junmai-ginjo-2nd', '/kuranosuke/1262/', 2310],
+    ['saitama-brewery-287-daiginjo-2nd', '/nipponselect/s05250004/', 7700],
   ]
   for (const [slug, path, price, capacity = 720] of expected) {
     const offer = offers[slug]

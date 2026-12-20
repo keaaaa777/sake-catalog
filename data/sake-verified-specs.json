@@ -152,5 +152,46 @@
       "type": "official-product",
       "checkedAt": "2026-12-21"
     }
+  },
+  "kubota-manju-junmai-daiginjo": {
+    "specs": {
+      "abv": 15,
+      "smv": 2,
+      "acid": 1.2
+    },
+    "description": "新潟県長岡市の朝日酒造が醸す純米大吟醸。蔵元によると麹米は五百万石で精米歩合50%、掛米は新潟県産米で33%。華やかな香りとふくらみのある口当たりが特徴です。無濾過生原酒や自社酵母仕込とは別の商品です。",
+    "source": {
+      "title": "朝日酒造「久保田 萬寿」",
+      "url": "https://www.asahi-shuzo.co.jp/kubota/manjyu/",
+      "type": "official-product",
+      "checkedAt": "2026-12-21"
+    }
+  },
+  "ibaraki-brewery-247-junmai-ginjo-2nd": {
+    "name": "男女川 しぼりたて 純米吟醸",
+    "specs": {
+      "polishing": 55,
+      "rice": "美山錦"
+    },
+    "description": "茨城県つくば市の稲葉酒造が、美山錦を55%まで磨いて醸す純米吟醸です。槽でしぼった酒を無濾過で瓶に詰め、瓶火入れしています。火入れをしていない本生とは別の商品です。",
+    "source": {
+      "title": "稲葉酒造「男女川 しぼりたて純米吟醸」",
+      "url": "https://www.minanogawa.jp/products/3",
+      "type": "official-product",
+      "checkedAt": "2026-12-21"
+    }
+  },
+  "saitama-brewery-287-daiginjo-2nd": {
+    "name": "帝松 超特撰 鑑評会出品 大吟醸原酒",
+    "specs": {
+      "rice": "吉川町産 山田錦"
+    },
+    "description": "埼玉県小川町の松岡醸造が、吉川町産の山田錦を使って少量仕込みで醸す鑑評会出品用の大吟醸原酒です。洗練された香りと味わいが特徴で、純米大吟醸の鳳翔とは別の商品です。",
+    "source": {
+      "title": "松岡醸造「帝松 超特選 鑑評会出品 大吟醸原酒」",
+      "url": "https://www.mikadomatsu.com/gold/",
+      "type": "official-product",
+      "checkedAt": "2026-12-21"
+    }
   }
 }

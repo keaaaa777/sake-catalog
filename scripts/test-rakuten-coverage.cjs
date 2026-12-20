@@ -34,3 +34,22 @@ test('stale or unrelated candidates never appear as verified catalog links', () 
   assert.deepEqual(r.rows[0].candidatesToReview.map(c => c.productUrl), ['https://item.rakuten.co.jp/store/single/'])
   assert.equal(JSON.stringify(r).includes('hb.afl.rakuten.co.jp'), false)
 })
+
+test('excludes only evidenced sale termination or current non-carriage, never unknown or temporary stockouts', () => {
+  const evidence = { checkedAt: '2026-12-20', sourceUrl: 'https://example.com/notice', evidence: 'exact product review' }
+  const actual = report({
+    sakes: ['closed', 'not-carried', 'stale', 'no-evidence', 'out-of-stock', 'resumed'].map(x => sake(x)),
+    cache: { fetchedAt: '2026-12-21', offers: { resumed: [offer('resumed')] } },
+    exclusions: {
+      closed: { ...evidence, reason: 'discontinued' },
+      'not-carried': { ...evidence, reason: 'not_carried' },
+      stale: { ...evidence, checkedAt: '2026-01-01', reason: 'not_carried' },
+      'no-evidence': { ...evidence, sourceUrl: '', reason: 'not_carried' },
+      'out-of-stock': { ...evidence, reason: 'temporarily_out_of_stock' },
+      resumed: { ...evidence, reason: 'not_carried' },
+    },
+  })
+  assert.deepEqual(actual.provisional, { searchOrMarketplaceOpen: 3, directNeedsReview: 0, excluded: 2 })
+  assert.equal(actual.backlog.not_in_saved_feed, 3)
+  assert.equal(actual.counts.priced_tracked, 1)
+})
