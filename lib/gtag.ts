@@ -18,6 +18,17 @@ function trackEvent(name: string, params: Record<string, unknown>) {
   window.gtag('event', name, params)
 }
 
+type PurchaseClick = { sake_id: string; mall: string; source_flow: string }
+
+export function trackPurchaseLinkClick(params: PurchaseClick, isAffiliate: boolean) {
+  if (isAffiliate) trackAffiliateClick(params)
+  else trackEvent('marketplace_untracked_click', params)
+}
+
+export function trackSearchResultClick(params: { sake_id: string; has_priced_offer: number }) {
+  trackEvent('search_result_click', params)
+}
+
 export function trackAffiliateClick(params: { sake_id: string; mall: string; source_flow: string }) {
   trackEvent('affiliate_click', params)
 }

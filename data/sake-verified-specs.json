@@ -1,0 +1,88 @@
+{
+  "nogomi-junmai-ginjo": {
+    "specs": {
+      "polishing": 50,
+      "rice": "山田錦",
+      "abv": 16,
+      "smv": 2,
+      "acid": 1.5
+    },
+    "description": "佐賀県鹿島市の馬場酒造場が、地元で育てた山田錦で仕込む純米吟醸です。蔵元の案内では、精米歩合50%、アルコール度数16度、日本酒度+2、酸度1.5。メロンやバナナを思わせる果実香と米の旨みが持ち味です。冷やしても常温でも飲め、ぬる燗では香りや味わいの変化を楽しめます。",
+    "source": {
+      "title": "馬場酒造場「能古見 純米吟醸」",
+      "url": "https://www.nogomi.co.jp/introduction.html",
+      "type": "official-product",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "hokkaido-otokoyama-josen-honjozo": {
+    "classification": "普通酒",
+    "specs": {
+      "polishing": 60,
+      "abv": 15
+    },
+    "description": "北海道旭川の男山が造る、やや甘口の普通酒です。蔵元の案内では精米歩合60%、アルコール度数15度。淡麗でまろやかな味わいが特徴で、普段の食卓に合わせやすい定番です。",
+    "source": {
+      "title": "男山株式会社「定番商品・上撰」",
+      "url": "https://otokoyama.com/lineup/category02/",
+      "type": "official-product",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "fukushima-gakkimasamune-junmai": {
+    "specs": {
+      "rice": "夢の香",
+      "abv": 13
+    },
+    "description": "福島県矢吹町の大木代吉本店が造る「楽器正宗 純米 純醸」です。アルコール度数は13度。取扱店の案内では、原料米は夢の香、精米歩合は麹米60%・掛米66%です。果実を思わせる香りと、米の旨みにほどよい酸味を合わせた味わいです。",
+    "source": {
+      "title": "伊勢五本店「楽器正宗 純米 純醸 720ml」",
+      "url": "https://www.isego.shop/shopdetail/000000002767/",
+      "type": "retailer",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "akita-second-5": {
+    "name": "刈穂 銀千樹 純米大吟醸",
+    "specs": {
+      "polishing": 45,
+      "rice": "秋田酒こまち",
+      "abv": 16
+    },
+    "description": "秋田の刈穂酒造が、秋田酒こまちを精米歩合45%まで磨いて造る純米大吟醸です。アルコール度数は16度。華やかな香りとすっきり広がる味わいが特徴で、蔵元は冷やして飲むことをすすめています。",
+    "source": {
+      "title": "秋田清酒「刈穂 銀千樹」",
+      "url": "https://www.igeta.jp/product/kariho/12114/",
+      "type": "official-product",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "hiroshima-brewery-233-daiginjo-2nd": {
+    "name": "白鴻 大吟醸 沙羅双樹",
+    "specs": {
+      "polishing": 40,
+      "rice": "山田錦",
+      "abv": 17.5
+    },
+    "description": "広島の盛川酒造が、兵庫県特A地区産の山田錦と野呂山の湧き水で造る大吟醸です。蔵元の案内では精米歩合40%、アルコール度数17.5度。華やかな香りと柔らかな口当たりが特徴です。純米大吟醸「沙羅双樹」とは別の商品です。",
+    "source": {
+      "title": "盛川酒造「白鴻 大吟醸 沙羅双樹」",
+      "url": "https://morikawa-shuzo.com/product/sarasouju-daiginjo/",
+      "type": "official-product",
+      "checkedAt": "2026-12-19"
+    }
+  },
+  "kenkonichi-tokubetsu-junmai-karakuchi": {
+    "specs": {
+      "polishing": 55,
+      "rice": "宮城県産ササニシキ"
+    },
+    "description": "宮城県柴田郡の大沼酒造店が、宮城県産ササニシキで醸す辛口の特別純米酒です。取扱店の案内では精米歩合55%。米の旨みと、すっきりとした後味が特徴です。",
+    "source": {
+      "title": "さぶん酒店「乾坤一 特別純米 辛口 720ml」",
+      "url": "https://item.rakuten.co.jp/tanbo-sabun/sake866/",
+      "type": "retailer",
+      "checkedAt": "2026-12-21"
+    }
+  }
+}

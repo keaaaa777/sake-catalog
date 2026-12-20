@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Suspense } from 'react'
+import { isProductionEnvironment } from '@/lib/is-production-environment'
 import SearchClient from './SearchClient'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
 
@@ -31,7 +32,7 @@ export default function SearchIndexPage() {
       </header>
 
       <Suspense fallback={<section className="content-card text-center text-sm text-washi/50">検索画面を読み込んでいます...</section>}>
-        <SearchClient />
+        <SearchClient production={isProductionEnvironment()} />
       </Suspense>
 
       <div className="mt-12">

@@ -1,10 +1,13 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { getRakutenOfferKey } from '@/lib/rakuten-offer-key.js'
+import { buildAffiliateLinks, isRakutenAffiliateUrl } from '@/lib/affiliate'
 import { getSakeBySlug } from '@/lib/data'
 import type { GuideSakeCardItem } from '@/lib/guides'
 import { getOfferImageUrl, getOffersForSake, getOffersFetchedAt } from '@/lib/offers'
 import SakeThumb from '@/components/SakeThumb'
 import GuideOfferButton from '@/components/GuideOfferButton'
+import { formatOfferCapacity } from '@/lib/rakuten-offer-capacity.js'
 
 // ガイド記事の本文中に、紹介した銘柄を写真・価格・購入ボタン付きで並べる。
 // 本文(bodyHtml)の <!--sake-cards …--> の位置に差し込まれる(書き方は lib/guides.ts の parseGuideBody)。
@@ -13,10 +16,15 @@ export default function GuideSakeCards({ items: cardItems, production }: { items
     const sake = getSakeBySlug(slug)
     if (!sake) throw new Error(`ガイドの銘柄カードに存在しない銘柄があります: ${slug}`)
     const offers = getOffersForSake(slug)
-    const offerIndex = offers.findIndex((o) => o.itemPrice != null)
-    const offer = offerIndex >= 0 ? offers[offerIndex] : undefined
+    const offer = offers.find((o) => o.itemPrice != null && getRakutenOfferKey(o.affiliateUrl) != null)
     const imageUrl = offer?.imageUrl ?? getOfferImageUrl(slug)
-    return { sake, note, offer, offerIndex: offer ? offerIndex : undefined, imageUrl }
+    const rakutenLink = buildAffiliateLinks(sake).find((link) => link.mall === 'rakuten')
+    const destination = offer?.affiliateUrl ?? rakutenLink?.url ?? ''
+    return {
+      sake, note, offer, offerKey: offer ? getRakutenOfferKey(offer.affiliateUrl) ?? undefined : undefined, imageUrl,
+      isAffiliate: isRakutenAffiliateUrl(destination),
+      isProductLink: Boolean(offer) || Boolean(rakutenLink?.isDirect),
+    }
   })
   if (items.length === 0) return null
 
@@ -27,7 +35,7 @@ export default function GuideSakeCards({ items: cardItems, production }: { items
   return (
     <div className="guide-sake-cards">
       <div className="guide-sake-cards__grid">
-        {items.map(({ sake, note, offer, offerIndex, imageUrl }) => {
+        {items.map(({ sake, note, offer, offerKey, imageUrl, isAffiliate, isProductLink }) => {
           const specs = [
             sake.specs.abv != null ? `${sake.specs.abv}度` : null,
             sake.specs.polishing != null ? `精米歩合${sake.specs.polishing}%` : null,
@@ -53,16 +61,17 @@ export default function GuideSakeCards({ items: cardItems, production }: { items
                 {offer?.itemPrice != null && (
                   <p className="guide-sake-card__price">
                     ¥{offer.itemPrice.toLocaleString()}
-                    <span>(税込)〜</span>
+                    <span> (税込) / {formatOfferCapacity(offer.itemName, 'ja')}</span>
                   </p>
                 )}
                 <div className="guide-sake-card__actions">
                   <GuideOfferButton
                     sakeId={sake.id}
                     slug={sake.slug}
-                    offerIndex={offerIndex}
+                    offerKey={offerKey}
+                    isAffiliate={isAffiliate}
                     production={production}
-                    label={offer ? '楽天で見る' : '楽天で探す'}
+                    label={isProductLink ? '楽天で見る' : '楽天で探す'}
                   />
                   <Link href={`/sake/${sake.slug}`} className="guide-sake-card__detail">
                     詳しく見る
@@ -75,8 +84,8 @@ export default function GuideSakeCards({ items: cardItems, production }: { items
       </div>
       {hasPrice && (
         <p className="guide-sake-cards__note">
-          {fetchedAtLabel ? `価格は${fetchedAtLabel}時点の楽天市場の情報です。` : '価格は楽天市場の情報です。'}
-          最新の価格は販売店のページでご確認ください。
+          {fetchedAtLabel ? `楽天の価格データ取得日：${fetchedAtLabel}（一部は個別に再確認）。` : '価格は楽天市場の情報です。'}
+          表示価格は送料を含みません。容量・在庫・最新の価格は販売店でご確認ください。
           {!production && ' (プレビュー環境のため購入リンクは無効です)'}
         </p>
       )}

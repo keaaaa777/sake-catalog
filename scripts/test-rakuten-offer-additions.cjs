@@ -1,0 +1,103 @@
+// Run with Node.js 22.18+.
+const test = require('node:test')
+const assert = require('node:assert/strict')
+const { offers, reviewedAt } = require('../data/rakuten-reviewed-additions.json')
+const { getOfferCapacityMl, getComparableLowestPriceIndices } = require('../lib/rakuten-offer-capacity.js')
+const { matchesRakutenOfferIdentity } = require('../lib/rakuten-offer-identity.js')
+const { includeReviewedRakutenOffer } = require('../lib/rakuten-reviewed-additions.js')
+
+test('reviewed entries use the verified price, capacity and exact affiliate destination', () => {
+  const expected = [
+    ['asabiraki-junmai-ginjo-white-label', '/morioka/1asa-012/', 1990],
+    ['kid-junmai', '/mighty-liquors/sa0871281/', 1700],
+    ['tsujun-semi-junmai-ginjo', '/e-alma/n00337-1/', 1969],
+    ['nara-second-291', '/auc-komesou/suiryu_18296/', 1540],
+    ['nogomi-junmai-ginjo', '/sagamarche/100675/', 2200],
+    ['hokkaido-otokoyama-josen-honjozo', '/atigus/kk-7009885/', 2495, 1800],
+    ['fukushima-gakkimasamune-junmai', '/chagatapark/188962026/', 2480],
+    ['akita-second-5', '/bigbossshibazaki/4970916461102/', 2742],
+    ['hiroshima-brewery-233-daiginjo-2nd', '/osakestyle-plus/13001523/', 6600],
+    ['kenkonichi-tokubetsu-junmai-karakuchi', '/tanbo-sabun/sake866/', 1815],
+  ]
+  for (const [slug, path, price, capacity = 720] of expected) {
+    const offer = offers[slug]
+    const url = new URL(offer.affiliateUrl)
+    assert.equal(url.hostname, 'hb.afl.rakuten.co.jp')
+    assert.equal(url.searchParams.get('pc'), `https://item.rakuten.co.jp${path}`)
+    assert.equal(offer.itemPrice, price)
+    assert.equal(offer.availability, 1)
+    assert.equal(getOfferCapacityMl(offer.itemName), capacity)
+  }
+})
+
+test('favors a newer feed entry for the same listing, even if out of stock, and expires manual fallback', () => {
+  const reviewed = offers['kid-junmai']
+  const older = { ...reviewed, itemPrice: 1670 }
+  const newer = { ...reviewed, itemPrice: 1750, availability: 0 }
+  const soon = Date.parse('2026-12-22T00:00Z')
+  const expired = Date.parse('2027-02-01T00:00Z')
+  assert.deepEqual(includeReviewedRakutenOffer([older], reviewed, reviewedAt, '2026-12-14', soon), [reviewed])
+  assert.deepEqual(includeReviewedRakutenOffer([newer], reviewed, reviewedAt, '2026-12-21', soon), [newer])
+  assert.deepEqual(includeReviewedRakutenOffer([{ ...older, fetchedAt: '2026-12-14' }], reviewed, reviewedAt, '2026-12-21', soon), [reviewed])
+  assert.deepEqual(includeReviewedRakutenOffer([], reviewed, reviewedAt, '2026-12-21', soon), [reviewed])
+  assert.deepEqual(includeReviewedRakutenOffer([], reviewed, reviewedAt, '2026-12-21', expired), [])
+})
+
+test('normalizes capacities and avoids guessing when variants differ', () => {
+  assert.equal(getOfferCapacityMl('７２０ｍＬ 四合瓶'), 720)
+  assert.equal(getOfferCapacityMl('1800ml / 1.8L 一升瓶'), 1800)
+  assert.equal(getOfferCapacityMl('720ml～1800ml'), null)
+  assert.equal(getOfferCapacityMl('720ミリリットル、1.8リットル'), null)
+  assert.equal(getOfferCapacityMl('箱入り'), null)
+})
+
+test('explicit newer stockout prevents resurrection with and without another shop', () => {
+  const reviewed = offers['kid-junmai']
+  const replacement = { ...offers['nara-second-291'], fetchedAt: '2026-12-21T00:00Z' }
+  const negative = { '/mighty-liquors/sa0871281': '2026-12-21T00:00Z' }
+  const batch = '2026-12-21T00:00Z'
+  const now = Date.parse(batch)
+  assert.deepEqual(includeReviewedRakutenOffer([], reviewed, reviewedAt, batch, now, negative), [])
+  assert.deepEqual(includeReviewedRakutenOffer([replacement], reviewed, reviewedAt, batch, now, negative), [replacement])
+  assert.deepEqual(includeReviewedRakutenOffer([{ ...reviewed, fetchedAt: '2026-12-18T00:00Z' }], reviewed, reviewedAt, batch, now, negative), [])
+  assert.deepEqual(includeReviewedRakutenOffer([], reviewed, reviewedAt, batch, now, {}), [reviewed])
+  assert.deepEqual(includeReviewedRakutenOffer([], reviewed, reviewedAt, batch, now, {
+    '/mighty-liquors/sa0871281': '2026-12-17T00:00Z',
+  }), [reviewed])
+})
+
+test('does not compare the listed prices of different or ambiguous volumes', () => {
+  const item = (itemName, itemPrice) => ({ itemName, itemPrice })
+  const small = item('720ml', 2200)
+  const large = item('1.8L', 4000)
+  const uncertain = item('720ml / 1800ml', 1500)
+  assert.deepEqual([...getComparableLowestPriceIndices([small, large, uncertain])], [])
+  assert.deepEqual([...getComparableLowestPriceIndices([small, large, uncertain, item('四合瓶', 2100)])], [3])
+  assert.deepEqual([...getComparableLowestPriceIndices([item('720ml', null), small])], [])
+})
+
+test('an added listing uses its own review date without extending older listings', () => {
+  const nogomi = offers['nogomi-junmai-ginjo']
+  const old = offers['kid-junmai']
+  const now = Date.parse('2027-01-15T06:00:00Z')
+  assert.deepEqual(includeReviewedRakutenOffer([], old, old.fetchedAt ?? reviewedAt, reviewedAt, now), [])
+  assert.deepEqual(includeReviewedRakutenOffer([], nogomi, nogomi.fetchedAt ?? reviewedAt, reviewedAt, now), [nogomi])
+})
+
+test('refined catalog listings exclude similar variants and multi-packs', () => {
+  const white = 'hiroshima-brewery-233-daiginjo-2nd'
+  const silver = 'akita-second-5'
+  assert.equal(matchesRakutenOfferIdentity(white, '白鴻　沙羅双樹 大吟醸 赤箱 720ml'), true)
+  assert.equal(matchesRakutenOfferIdentity(white, '白鴻 沙羅双樹 純米大吟醸50 緑箱 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity(white, '白鴻 沙羅双樹 大吟醸 15年古酒 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity(silver, '刈穂 銀千樹 純米大吟醸 720ml'), true)
+  assert.equal(matchesRakutenOfferIdentity(silver, '刈穂 純米大吟醸 嘉永 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity(silver, '刈穂 銀千樹 純米大吟醸 飲み比べセット 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity('other', 'その他の単品'), true)
+})
+
+test('Kenkonichi correction retains only corroborated specifications', () => {
+  const { 'kenkonichi-tokubetsu-junmai-karakuchi': correction } = require('../data/sake-verified-specs.json')
+  assert.deepEqual(correction.specs, { polishing: 55, rice: '宮城県産ササニシキ' })
+  assert.equal(correction.source.url, 'https://item.rakuten.co.jp/tanbo-sabun/sake866/')
+})
