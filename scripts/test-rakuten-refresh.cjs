@@ -46,3 +46,22 @@ test('persists explicit stockouts through absent or failed results, and clears t
   assert.deepEqual(recordRakutenStockouts(previous, { a: { candidates: [sample] } }, '2026-12-14T00:00Z', monday), previous)
   assert.deepEqual(recordRakutenStockouts(previous, {}, '2027-02-10T00:00Z', monday), {})
 })
+
+test('searches the official 900ml size for Kuromatsu and only adopts the reviewed single SKU', () => {
+  const { rakutenSearchKeyword } = require('./lib/rakuten-search-policy.js')
+  const slug = 'kuromatsu-kenbishi'
+  assert.equal(rakutenSearchKeyword({ slug, name: '黒松剣菱', classification: '本醸造' }), '黒松剣菱 900ml')
+  assert.equal(rakutenSearchKeyword({ slug: 'other', name: '確認酒', classification: '純米' }), '確認酒 純米 720ml')
+  const url = 'https://item.rakuten.co.jp/primeliquars/570/'
+  const candidate = { ...sample, itemName: '黒松　剣菱　900ml瓶', itemPrice: 1300,
+    affiliateUrl: `https://hb.afl.rakuten.co.jp/hgc/example/?pc=${encodeURIComponent(url)}` }
+  const check = (patch) => judge('黒松剣菱', { ...candidate, ...patch }, 'rakuten', slug)
+  assert.equal(check({}), 'adopt')
+  assert.notEqual(judge('黒松剣菱', candidate, 'rakuten', 'other'), 'adopt')
+  for (const patch of [
+    { itemName: '極上黒松剣菱 900ml瓶' }, { itemName: '黒松剣菱 900ml・1.8L' },
+    { itemName: '黒松剣菱 900ml 6本' }, { itemName: '黒松剣菱 900ml×2 ケース' },
+    { itemName: '黒松剣菱 720ml瓶' }, { availability: 0 },
+    { itemPrice: 0 }, { affiliateUrl: tracked('other') }, { affiliateUrl: url },
+  ]) assert.notEqual(check(patch), 'adopt')
+})

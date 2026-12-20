@@ -1,5 +1,5 @@
 // data/sakes.json の各銘柄について、楽天商品検索APIで通常の購入リンク候補を取得する。
-// 「{銘柄名} {特定名称} 720ml」で検索し、結果は data/cache/rakuten-candidates.json に
+// 容量指定のある銘柄を除き「{銘柄名} {特定名称} 720ml」で検索し、結果は data/cache/rakuten-candidates.json に
 // 銘柄ごと最大10候補で保存する(この段階では自動採用しない。
 // 採用判定は scripts/match-mall-candidates.js で行う)。
 //
@@ -10,6 +10,7 @@
 const fs = require('fs')
 const path = require('path')
 const { searchRakutenItems, sleep } = require('./lib/rakuten-search')
+const { rakutenSearchKeyword } = require('./lib/rakuten-search-policy')
 
 const DATA_DIR = path.join(__dirname, '..', 'data')
 const CACHE_DIR = path.join(DATA_DIR, 'cache')
@@ -21,7 +22,7 @@ async function main() {
   const fetchedAt = new Date().toISOString()
 
   for (const sake of sakes) {
-    const keyword = `${sake.name} ${sake.classification} 720ml`
+    const keyword = rakutenSearchKeyword(sake)
     try {
       results[sake.slug] = {
         sakeId: sake.id,
