@@ -84,5 +84,73 @@
       "type": "retailer",
       "checkedAt": "2026-12-21"
     }
+  },
+  "shinomine-junmai-yamadanishiki-chokara-muroka-namazake": {
+    "specs": {
+      "polishing": 66,
+      "rice": "山田錦"
+    },
+    "description": "奈良県御所市の千代酒造が醸す、山田錦の超辛口純米酒です。取扱店の案内では精米歩合66%。無濾過の生酒で、米の旨みと切れのよい後味が特徴です。",
+    "source": {
+      "title": "酒やの鍵本「篠峯 純米 山田錦 超辛口 無濾過生酒」",
+      "url": "https://www.kagimoto.com/shopdetail/000000001535/",
+      "type": "retailer",
+      "checkedAt": "2026-12-21"
+    }
+  },
+  "yamagatamasamune-junmai-ginjo-omachi": {
+    "specs": {
+      "polishing": 55,
+      "rice": "雄町"
+    },
+    "description": "山形県天童市の水戸部酒造が醸す純米吟醸。蔵元の商品案内では雄町を使用し、精米歩合55%。雄町らしい米の旨みと、後味のキレを楽しめるお酒です。",
+    "source": {
+      "title": "水戸部酒造「山形正宗 純米吟醸 雄町」",
+      "url": "https://www.yamagata-masamune.jp/item-detail/1113660",
+      "type": "official-product",
+      "checkedAt": "2026-12-21"
+    }
+  },
+  "niigata-brewery-265-daiginjo-2nd": {
+    "name": "越の鶴 鑑評会出品酒 大吟醸",
+    "specs": {
+      "polishing": 38,
+      "rice": "栃尾産 越淡麗",
+      "abv": 17
+    },
+    "description": "新潟県長岡市の越銘醸が、栃尾産の越淡麗を38%まで磨いて造る鑑評会出品用の大吟醸。華やかな香りとキレのよい余韻が特徴です。純米大吟醸の「ドメーヌ 越の鶴」とは別の商品です。",
+    "source": {
+      "title": "越後銘門酒会「越の鶴 鑑評会出品酒 大吟醸」",
+      "url": "https://www.echigo.sake-harasho.com/view/item/000000003338",
+      "type": "retailer",
+      "checkedAt": "2026-12-21"
+    }
+  },
+  "hanaizumi-roman-junmai-ginjo": {
+    "name": "ロ万 純米吟醸 一回火入れ",
+    "specs": {
+      "polishing": 55,
+      "rice": "五百万石・夢の香・ヒメノモチ",
+      "abv": 15
+    },
+    "description": "福島県南会津町の花泉酒造が造る、一回火入れの純米吟醸。麹米に五百万石、掛米に夢の香、四段米にヒメノモチを使います。精米歩合55%、アルコール度数15度。「ロ万二火」とは別の商品です。",
+    "source": {
+      "title": "花泉酒造「ロ万 純米吟醸 一回火入れ」",
+      "url": "https://hanaizumi.ne.jp/products/roman",
+      "type": "official-product",
+      "checkedAt": "2026-12-21"
+    }
+  },
+  "harushika-chokarakuchi-junmai": {
+    "specs": {
+      "polishing": 60
+    },
+    "description": "奈良県奈良市の今西清兵衛商店が造る純米超辛口。蔵元の商品情報では精米歩合60%。米の旨みと、すっきりとしたキレが特徴です。季節限定の純米吟醸や生原酒とは別の商品です。",
+    "source": {
+      "title": "今西清兵衛商店「春鹿 純米超辛口」",
+      "url": "https://www.harushika.com/product/junmai-chokarakuchi/",
+      "type": "official-product",
+      "checkedAt": "2026-12-21"
+    }
   }
 }

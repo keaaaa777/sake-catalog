@@ -18,6 +18,12 @@ test('reviewed entries use the verified price, capacity and exact affiliate dest
     ['akita-second-5', '/bigbossshibazaki/4970916461102/', 2742],
     ['hiroshima-brewery-233-daiginjo-2nd', '/osakestyle-plus/13001523/', 6600],
     ['kenkonichi-tokubetsu-junmai-karakuchi', '/tanbo-sabun/sake866/', 1815],
+    ['kikuyoi-tokubetsu-junmai', '/auc-chitashige/8098810-2/', 1925],
+    ['shinomine-junmai-yamadanishiki-chokara-muroka-namazake', '/auc-komesou/shinomine_14665_720/', 2108],
+    ['yamagatamasamune-junmai-ginjo-omachi', '/maruishi/10007228/', 2200],
+    ['niigata-brewery-265-daiginjo-2nd', '/nagaokashi/105801/', 6300],
+    ['hanaizumi-roman-junmai-ginjo', '/e-wine/ew056/', 1995],
+    ['harushika-chokarakuchi-junmai', '/newyork001/101000720531/', 1714],
   ]
   for (const [slug, path, price, capacity = 720] of expected) {
     const offer = offers[slug]
@@ -27,6 +33,7 @@ test('reviewed entries use the verified price, capacity and exact affiliate dest
     assert.equal(offer.itemPrice, price)
     assert.equal(offer.availability, 1)
     assert.equal(getOfferCapacityMl(offer.itemName), capacity)
+    assert.equal(matchesRakutenOfferIdentity(slug, offer.itemName), true)
   }
 })
 
@@ -100,4 +107,11 @@ test('Kenkonichi correction retains only corroborated specifications', () => {
   const { 'kenkonichi-tokubetsu-junmai-karakuchi': correction } = require('../data/sake-verified-specs.json')
   assert.deepEqual(correction.specs, { polishing: 55, rice: '宮城県産ササニシキ' })
   assert.equal(correction.source.url, 'https://item.rakuten.co.jp/tanbo-sabun/sake866/')
+})
+
+test('newly reviewed variants reject a separate release or donation', () => {
+  assert.equal(matchesRakutenOfferIdentity('hanaizumi-roman-junmai-ginjo', '花見ロ万 純米吟醸 一回火入れ 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity('hanaizumi-roman-junmai-ginjo', 'ロ万二火 純米吟醸 二回火入れ 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity('harushika-chokarakuchi-junmai', '春鹿 純米吟醸 超辛口 生原酒 720ml'), false)
+  assert.equal(matchesRakutenOfferIdentity('niigata-brewery-265-daiginjo-2nd', 'ふるさと納税 越の鶴 大吟醸 鑑評会出品酒 720ml'), false)
 })
