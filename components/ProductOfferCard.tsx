@@ -1,8 +1,12 @@
 'use client'
 
+import { getRakutenOfferKey } from '@/lib/rakuten-offer-key.js'
 import Image from 'next/image'
-import { SakeOffer } from '@/lib/offers'
-import { trackAffiliateClick, trackAffiliateClickAttempt } from '@/lib/gtag'
+import type { SakeOffer } from '@/lib/offers'
+import { isRakutenAffiliateUrl } from '@/lib/affiliate'
+import { trackPurchaseLinkClick, trackAffiliateClickAttempt } from '@/lib/gtag'
+
+import { formatOfferCapacity, getComparableLowestPriceIndices } from '@/lib/rakuten-offer-capacity.js'
 
 interface ProductOfferCardProps {
   sakeId: string
@@ -35,9 +39,11 @@ function isStale(fetchedAt: string | null) {
 }
 
 export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, production, locale = 'ja' }: ProductOfferCardProps) {
+  offers = offers.filter((offer) => getRakutenOfferKey(offer.affiliateUrl) !== null)
   const fetchedAtLabel = formatFetchedAt(fetchedAt, locale)
 
   if (offers.length === 0) return null
+  const comparableLowest = getComparableLowestPriceIndices(offers)
 
   return (
     <div className="content-offer-list">
@@ -50,12 +56,12 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
           )}
           <div className="content-offer-card__body">
             <div className="content-offer-card__head">
-              {idx === 0 && (
-                <span className="content-offer-card__badge">{locale === 'en' ? 'Best price' : '最安値'}</span>
+              {comparableLowest.has(idx) && (
+                <span className="content-offer-card__badge">{locale === 'en' ? 'Lowest listed for this size' : '掲載中・同容量の最安値'}</span>
               )}
               {offer.itemPrice != null && (
                 <span className="content-offer-card__price">
-                  ¥{offer.itemPrice.toLocaleString()}{locale === 'en' ? ' (tax incl.)' : '(税込)'}
+                  ¥{offer.itemPrice.toLocaleString()}{locale === 'en' ? ' (tax incl.)' : ' (税込)'} / {formatOfferCapacity(offer.itemName, locale)}
                 </span>
               )}
             </div>
@@ -67,7 +73,7 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
               </p>
             )}
             <a
-              href={production ? `/api/out/${slug}/rakuten?offer=${idx}&source=offercard` : '#'}
+              href={production ? `/api/out/${slug}/rakuten?${new URLSearchParams({ item: getRakutenOfferKey(offer.affiliateUrl) ?? '', source: 'offercard', lang: locale })}` : '#'}
               target={production ? '_blank' : undefined}
               rel="sponsored nofollow noopener"
               onClick={(e) => {
@@ -81,7 +87,7 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
                   })
                   return
                 }
-                trackAffiliateClick({ sake_id: sakeId, mall: 'rakuten', source_flow: 'offercard' })
+                trackPurchaseLinkClick({ sake_id: sakeId, mall: 'rakuten', source_flow: 'offercard' }, isRakutenAffiliateUrl(offer.affiliateUrl))
               }}
               className="content-mall-btn content-offer-card__btn"
             >
@@ -100,6 +106,9 @@ export default function ProductOfferCard({ sakeId, slug, offers, fetchedAt, prod
             ? `${fetchedAtLabel}時点の価格・在庫情報です。`
             : '価格取得日時は不明です。'}
         {isStale(fetchedAt) && (locale === 'en' ? ' Prices may have changed since.' : ' 価格が変動している場合があります。')}
+        {locale === 'en'
+          ? ' Some listings have been checked more recently. Prices exclude shipping; confirm bottle size, stock and delivery conditions with the shop.'
+          : ' 一部商品は個別に再確認しています。表示価格は送料を含みません。容量・在庫・配送条件は販売店でご確認ください。'}
       </p>
       {!production && (
         <p className="content-offer-note">

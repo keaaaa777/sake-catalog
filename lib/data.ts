@@ -1,9 +1,26 @@
 import sakesJson from '@/data/sakes.json'
 import breweriesJson from '@/data/breweries.json'
-import { Sake, Brewery, FlavorType } from '@/lib/types'
+import verifiedSakeSpecs from '@/data/sake-verified-specs.json'
+import { Sake, Brewery, FlavorType, ContentSource } from '@/lib/types'
 import { getClassificationSlug } from '@/lib/classification'
 
-export const allSakes = sakesJson as Sake[]
+// Keep sourced editorial corrections separate from the automated catalog payload.
+type SakeSpecCorrection = { name?: string; classification?: string; specs: Sake['specs']; description: string; source: ContentSource }
+const verifiedSpecs = verifiedSakeSpecs as Readonly<Record<string, SakeSpecCorrection>>
+
+export const allSakes = (sakesJson as Sake[]).map((sake): Sake => {
+  if (!Object.hasOwn(verifiedSpecs, sake.slug)) return sake
+  const correction = verifiedSpecs[sake.slug]
+  return {
+    ...sake,
+    name: correction.name ?? sake.name,
+    classification: correction.classification ?? sake.classification,
+    specs: correction.specs,
+    description: correction.description,
+    sources: [correction.source, ...(sake.sources ?? [])],
+    lastReviewedAt: correction.source.checkedAt,
+  }
+})
 export const allBreweries = breweriesJson as Brewery[]
 
 export function getAllSakes(): Sake[] {

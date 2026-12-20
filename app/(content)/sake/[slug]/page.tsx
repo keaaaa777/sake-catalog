@@ -355,7 +355,7 @@ export default async function SakeDetailPage(props: { params: Promise<{ slug: st
         </section>
 
         {/* 7. 購入セクション */}
-        <section className="content-card" style={{ borderColor: 'rgba(201, 176, 106, 0.4)' }}>
+        <section id="purchase" className="content-card" style={{ borderColor: 'rgba(201, 176, 106, 0.4)' }}>
           <div className="panel-header">
             <h2 className="panel-header__title">この日本酒を購入する</h2>
             <span className="panel-header__sub">WHERE TO BUY</span>

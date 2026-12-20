@@ -164,7 +164,7 @@ export default async function EnSakeDetailPage(props: { params: Promise<{ slug: 
           </dl>
         </section>
 
-        <section className="content-card" style={{ borderColor: 'rgba(201, 176, 106, 0.4)' }}>
+        <section id="purchase" className="content-card" style={{ borderColor: 'rgba(201, 176, 106, 0.4)' }}>
           <div className="panel-header">
             <h2 className="panel-header__title">Where to Buy</h2>
             <span className="panel-header__sub">WHERE TO BUY</span>

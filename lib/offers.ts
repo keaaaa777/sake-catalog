@@ -1,4 +1,8 @@
 import offersData from '@/data/cache/sake-offers.json'
+import reviewedAdditions from '@/data/rakuten-reviewed-additions.json'
+import { includeReviewedRakutenOffer } from './rakuten-reviewed-additions.js'
+import { applyRakutenOfferReview } from './rakuten-offer-review.js'
+import { matchesRakutenOfferIdentity } from './rakuten-offer-identity.js'
 
 // data/cache/sake-offers.json (scripts/match-mall-candidates.js が生成) を読み込み、
 // 銘柄ごとの楽天市場オファー(価格の安い順、最大3件)を返す。
@@ -14,14 +18,21 @@ export interface SakeOffer {
   reviewAverage: number | null
   reviewCount: number | null
   availability: number | null
+  fetchedAt?: string
 }
 
 interface OffersCacheFile {
   fetchedAt: string
   offers: Record<string, SakeOffer[]>
+  unavailableItems?: Record<string, string>
 }
 
 const cache = offersData as OffersCacheFile
+const reviewedAdditionsBySlug: Record<string, SakeOffer> = reviewedAdditions.offers
+
+function hasReviewedOfferAddition(slug: string): boolean {
+  return Object.hasOwn(reviewedAdditionsBySlug, slug)
+}
 
 function loadCache(): OffersCacheFile | null {
   return cache
@@ -41,18 +52,23 @@ export function isExcludedOffer(offer: SakeOffer): boolean {
   return [MULTI_PACK, FURUSATO, SMALL_BOTTLE].some((pattern) => pattern.test(offer.itemName))
 }
 
-// 価格比較・構造化データ・/api/out の転送先はすべてこの一覧(とその index)を使う
+// 価格比較・構造化データ・/api/out の転送先はすべてこの一覧を使う
 export function getOffersForSake(slug: string): SakeOffer[] {
   const data = loadCache()
   if (!data) return []
-  return (data.offers[slug] || []).filter((o) => o.availability !== 0 && !isExcludedOffer(o))
+  const reviewed = hasReviewedOfferAddition(slug) ? reviewedAdditionsBySlug[slug] : undefined
+  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewed?.fetchedAt ?? reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems)
+    .map((offer) => applyRakutenOfferReview(offer, offer.fetchedAt ?? data.fetchedAt))
+    .filter((offer): offer is SakeOffer => offer !== null && offer.availability !== 0 && !isExcludedOffer(offer) && matchesRakutenOfferIdentity(slug, offer.itemName))
+    .sort((a, b) => (a.itemPrice ?? Infinity) - (b.itemPrice ?? Infinity))
 }
 
 // 銘柄の商品写真。除外した商品でも写っているのは同じ銘柄なので、写真には使ってよい
 export function getOfferImageUrl(slug: string): string | null {
   const data = loadCache()
   if (!data) return null
-  return (data.offers[slug] || []).find((o) => o.imageUrl)?.imageUrl ?? null
+  const reviewed = hasReviewedOfferAddition(slug) ? reviewedAdditionsBySlug[slug] : undefined
+  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewed?.fetchedAt ?? reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems).find((o) => o.imageUrl && matchesRakutenOfferIdentity(slug, o.itemName))?.imageUrl ?? null
 }
 
 export function getOffersFetchedAt(): string | null {
