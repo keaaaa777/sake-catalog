@@ -71,5 +71,18 @@
       "type": "official-product",
       "checkedAt": "2026-12-19"
     }
+  },
+  "kenkonichi-tokubetsu-junmai-karakuchi": {
+    "specs": {
+      "polishing": 55,
+      "rice": "宮城県産ササニシキ"
+    },
+    "description": "宮城県柴田郡の大沼酒造店が、宮城県産ササニシキで醸す辛口の特別純米酒です。取扱店の案内では精米歩合55%。米の旨みと、すっきりとした後味が特徴です。",
+    "source": {
+      "title": "さぶん酒店「乾坤一 特別純米 辛口 720ml」",
+      "url": "https://item.rakuten.co.jp/tanbo-sabun/sake866/",
+      "type": "retailer",
+      "checkedAt": "2026-12-21"
+    }
   }
 }

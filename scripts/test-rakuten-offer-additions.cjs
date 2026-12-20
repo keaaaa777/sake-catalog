@@ -17,6 +17,7 @@ test('reviewed entries use the verified price, capacity and exact affiliate dest
     ['fukushima-gakkimasamune-junmai', '/chagatapark/188962026/', 2480],
     ['akita-second-5', '/bigbossshibazaki/4970916461102/', 2742],
     ['hiroshima-brewery-233-daiginjo-2nd', '/osakestyle-plus/13001523/', 6600],
+    ['kenkonichi-tokubetsu-junmai-karakuchi', '/tanbo-sabun/sake866/', 1815],
   ]
   for (const [slug, path, price, capacity = 720] of expected) {
     const offer = offers[slug]
@@ -93,4 +94,10 @@ test('refined catalog listings exclude similar variants and multi-packs', () => 
   assert.equal(matchesRakutenOfferIdentity(silver, '刈穂 純米大吟醸 嘉永 720ml'), false)
   assert.equal(matchesRakutenOfferIdentity(silver, '刈穂 銀千樹 純米大吟醸 飲み比べセット 720ml'), false)
   assert.equal(matchesRakutenOfferIdentity('other', 'その他の単品'), true)
+})
+
+test('Kenkonichi correction retains only corroborated specifications', () => {
+  const { 'kenkonichi-tokubetsu-junmai-karakuchi': correction } = require('../data/sake-verified-specs.json')
+  assert.deepEqual(correction.specs, { polishing: 55, rice: '宮城県産ササニシキ' })
+  assert.equal(correction.source.url, 'https://item.rakuten.co.jp/tanbo-sabun/sake866/')
 })

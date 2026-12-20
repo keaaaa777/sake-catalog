@@ -14,8 +14,13 @@ test('corrects the two audited prices on older snapshots without overriding a ne
   const juyondai = item('/ko-enterprise/bessenmorohaku/', 36300)
   assert.equal(applyRakutenOfferReview(denshu, old).itemPrice, 3800)
   assert.match(applyRakutenOfferReview(denshu, old).itemName, /2026年10月/)
-  assert.equal(applyRakutenOfferReview(juyondai, old).itemPrice, 31900)
+  assert.equal(applyRakutenOfferReview(juyondai, old).itemPrice, 27500)
   assert.equal(applyRakutenOfferReview(denshu, next), denshu)
+  // A feed between the first review and this recheck does not override the recheck.
+  const between = '2026-12-20T00:00:00Z'
+  assert.equal(applyRakutenOfferReview(juyondai, between).itemPrice, 27500)
+  assert.equal(applyRakutenOfferReview(denshu, between), denshu)
+  assert.equal(applyRakutenOfferReview(juyondai, next), juyondai)
 })
 
 test('blocks all audited unavailable listing URLs from cards and fallback links pending recheck', () => {
