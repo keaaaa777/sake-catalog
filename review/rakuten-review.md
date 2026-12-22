@@ -4,10 +4,27 @@
 
 ## 秋鹿 純米吟醸 歌垣 (akishika-junmai-ginjo-utagaki)
 
-- [reject] 【ふるさと納税】【飲み比べセット】 《純米大吟醸45》 秋鹿 《純米吟醸》 歌垣 《純米酒》摂州能勢 3本 セット (720ml×各1本) | 秋鹿酒造株式会社 | お酒 日本酒 辛口 キレ 純米大吟醸 アキシカ 飲み比べ セット 酒 国産 地酒 人気 蔵元直送 | 大阪府 能勢町 送料無料 — 34000円 — 大阪府能勢町
-  https://hb.afl.rakuten.co.jp/hgc/g00u780n.sgrg2bf0.g00u780n.sgrg3d5e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff273228-nose%2F1135086%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff273228-nose%2Fi%2F10000018%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】【飲み比べセット】 《純米大吟醸45》 秋鹿 《純米大吟醸》 剣美 《純米吟醸》 歌垣 3本 セット (720ml×各1本) | 秋鹿酒造株式会社 | お酒 日本酒 純米大吟醸 秋鹿 お取り寄せ 飲み比べ セット 酒 国産 地酒 晩酌 蔵元直送 ギフト | 大阪府 能勢町 送料無料 — 39000円 — 大阪府能勢町
   https://hb.afl.rakuten.co.jp/hgc/g00u780n.sgrg2bf0.g00u780n.sgrg3d5e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff273228-nose%2F1135085%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff273228-nose%2Fi%2F10000017%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【ふるさと納税】【飲み比べセット】 《純米大吟醸45》 秋鹿 《純米吟醸》 歌垣 《純米酒》摂州能勢 3本 セット (720ml×各1本) | 秋鹿酒造株式会社 | お酒 日本酒 辛口 キレ 純米大吟醸 アキシカ 飲み比べ セット 酒 国産 地酒 人気 蔵元直送 | 大阪府 能勢町 送料無料 — 34000円 — 大阪府能勢町
+  https://hb.afl.rakuten.co.jp/hgc/g00u780n.sgrg2bf0.g00u780n.sgrg3d5e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff273228-nose%2F1135086%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff273228-nose%2Fi%2F10000018%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+
+## 黒松白鹿 純米吟醸 (kuromatsu-hakushika-junmai-ginjo)
+
+- [reject] 【12/19 20:00〜12/24 1:59 エントリーでP3倍】辰馬本家酒造 黒松白鹿 純米吟醸 720ml 6本 取り寄せ品 送料無料 — 7770円 — 東京酒粋
+  https://hb.afl.rakuten.co.jp/hgc/g00tij4n.sgrg2139.g00tij4n.sgrg3027/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokyo-shusui%2F3353608006%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftokyo-shusui%2Fi%2F10002073%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] [冬酒] 黒松白鹿 冬酒 純米吟醸 生酒 720ml 常温保管可能生酒 (12本まで同一送料) 　｜　清酒 日本酒 兵庫 白鹿 色鮮やかに光り輝く 雪景色 ラベル — 1265円 — 酒のすぎた 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00rvbhn.sgrg29d5.g00rvbhn.sgrg3fee/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-sugita%2F2911430105174%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-sugita%2Fi%2F10010049%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 黒松白鹿 冬酒 純米吟醸 生酒 720ml 常温保管可能生酒 720ml 　｜　清酒 日本酒 兵庫 白鹿 色鮮やかに光り輝く 雪景色 ラベル — 1265円 — ワインと地酒 アティグス
+  https://hb.afl.rakuten.co.jp/hgc/g00te6an.sgrg213b.g00te6an.sgrg3acc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fatigus%2F2911430105174%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fatigus%2Fi%2F10004658%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【日本酒セット】灘五郷 フルーティ日本酒 飲み比べ4本セット 720ml×4本 神戸 地酒 純米吟醸 純米大吟醸 福寿 浜福鶴 黒松白鹿 白鶴 家飲み 晩酌 — 8100円 — セラーハウス楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00uvo3n.sgrg28a2.g00uvo3n.sgrg3c2e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcellarhouse%2Fr-ns002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcellarhouse%2Fi%2F10000002%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 黒松白鹿 冬酒 純米吟醸 生酒 720ml 常温保管可能生酒 720ml 　｜　清酒 日本酒 兵庫 白鹿 色鮮やかに光り輝く 雪景色 ラベル — 1375円 — ワインと地酒 アティグス
+  https://hb.afl.rakuten.co.jp/hgc/g00te6an.sgrg213b.g00te6an.sgrg3acc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fatigus%2F2911420101391%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fatigus%2Fi%2F10004659%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【日本酒ギフト】神戸・灘五郷 日本酒飲み比べ4本セット 720ml×4本 福寿 浜福鶴 黒松白鹿 白鶴 純米吟醸 純米大吟醸 地酒 贈り物 プレゼント お祝い 誕生日 お中元 お歳暮 — 8100円 — セラーハウス楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00uvo3n.sgrg28a2.g00uvo3n.sgrg3c2e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcellarhouse%2Fr-ns002g%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcellarhouse%2Fi%2F10000015%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【日本酒セット】神戸・灘五郷 酒蔵めぐり 日本酒飲み比べ4本セット 720ml×4本 神戸の地酒 福寿 浜福鶴 黒松白鹿 白鶴 純米吟醸 純米大吟醸 家飲み お取り寄せ — 8100円 — セラーハウス楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00uvo3n.sgrg28a2.g00uvo3n.sgrg3c2e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcellarhouse%2Fr-ns002k%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcellarhouse%2Fi%2F10000016%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
 ## 金陵 純米大吟醸 山田錦 (kinryo-junmai-daiginjo)
 
@@ -24,14 +41,10 @@
   https://hb.afl.rakuten.co.jp/hgc/g00tqvbn.sgrg25f3.g00tqvbn.sgrg34c6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsagamarche%2F100675%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsagamarche%2Fi%2F10002657%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】鹿島のうまか酒飲み比べ　純米吟醸5本＋おまかせ1本 合計6本 720ml×6本 日本酒 お酒 光武 幸姫 君恩 肥前蔵心 能古見 冷蔵 飲み比べ お取り寄せ 九州 佐賀県 鹿島市 送料無料 E-28 — 47000円 — 佐賀県鹿島市
   https://hb.afl.rakuten.co.jp/hgc/g00t3jfn.sgrg2b2f.g00t3jfn.sgrg3313/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff412074-kashima%2Fe-28%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff412074-kashima%2Fi%2F10000176%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [reject] 【ふるさと納税】酒処 鹿島 馬場酒造 能古見 JOKER 純米吟醸中取り （1年熟成） 720ml ×2本 希少 限定酒 酒 日本酒 アルコール 送料無料 B-243 — 19000円 — 佐賀県鹿島市
-  https://hb.afl.rakuten.co.jp/hgc/g00t3jfn.sgrg2b2f.g00t3jfn.sgrg3313/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff412074-kashima%2Fb-243%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff412074-kashima%2Fi%2F10000871%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】★5.0 鹿島の酒『能古見』純米吟醸・特別純米 セット 詰め合わせ 飲み比べ 純米吟醸 特別純米 720m×2本 日本酒 能古見 お酒 酒 アルコール 九州 佐賀県 鹿島市 馬場酒造場 送料無料 ギフト 手土産 B-193 — 18000円 — 佐賀県鹿島市
   https://hb.afl.rakuten.co.jp/hgc/g00t3jfn.sgrg2b2f.g00t3jfn.sgrg3313/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff412074-kashima%2Fb-193%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff412074-kashima%2Fi%2F10000314%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】鹿島の酒『能古見』辛口2本セット（純米吟醸辛口・純米辛口） 詰め合わせ 飲み比べ 純米吟醸 裏純米吟醸 純米 720m×2本 日本酒 能古見 お酒 酒 アルコール 九州 佐賀県 鹿島市 馬場酒造場 送料無料 ギフト 手土産 B-194 — 18000円 — 佐賀県鹿島市
   https://hb.afl.rakuten.co.jp/hgc/g00t3jfn.sgrg2b2f.g00t3jfn.sgrg3313/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff412074-kashima%2Fb-194%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff412074-kashima%2Fi%2F10001542%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [reject] 【ふるさと納税】能古見 純米吟醸 720ml / 山田錦 日本酒 / 佐賀県 / 有限会社馬場酒造場 [41AGAB002] — 11000円 — 佐賀県
-  https://hb.afl.rakuten.co.jp/hgc/g00uhwsn.sgrg2a8c.g00uhwsn.sgrg38e5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff410004-saga%2F41agab002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff410004-saga%2Fi%2F10001912%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】「かしまの日本酒&焼酎セット」コース2「能古見」 日本酒 芋焼酎 720ml×2本 セット 詰め合わせ 純米吟醸酒 焼酎 お酒 酒 アルコール 魔界への誘い 能古見 佐賀県 鹿島市 送料無料 B-56 — 16000円 — 佐賀県鹿島市
   https://hb.afl.rakuten.co.jp/hgc/g00t3jfn.sgrg2b2f.g00t3jfn.sgrg3313/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff412074-kashima%2Fb-56%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff412074-kashima%2Fi%2F10000243%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】かしまの地酒晩酌セット〈コース2「能古見」〉｜純米吟醸720ml×おつまみ2種（海茸粕漬・有明海苔）佐賀の地酒＆ご当地つまみ 地酒 酒蔵 アルコール 酒 飲料 ギフト 贈り物 贈答 手土産 お取り寄せ セット 佐賀県 鹿島市 人気 B-51 — 14000円 — 佐賀県鹿島市
@@ -51,12 +64,14 @@
 
 ## 純米大吟醸 宝川 (takaragawa-junmai-daiginjo)
 
-- [reject] 【ふるさと納税】【小樽 田中酒造】ゆず酒宝川・純米大吟醸酒宝川 720ml　2本セット | 食品 お酒 さけ 人気 おすすめ 送料無料 ギフト — 45000円 — 北海道小樽市
+- [reject] 【ふるさと納税】鮭 ゆず酒宝川・純米大吟醸酒宝川 720ml 2本セット 【小樽 田中酒造】| 食品 お酒 さけ 人気 おすすめ 送料無料 ギフト — 45000円 — 北海道小樽市
   https://hb.afl.rakuten.co.jp/hgc/g00ttxhn.sgrg2d8d.g00ttxhn.sgrg33ab/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff012033-otaru%2Fcq099%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff012033-otaru%2Fi%2F10001905%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
 ## 作 雅乃智 中取り 純米大吟醸 (zaku-miyabinotomo-nakadori-junmai-daiginjo)
 
-- [reject] 日本酒 飲み比べ 2本 獺祭 45 条件付き350円OFFクーポン 720ml 作 雅乃智 中取り 750ml 純米大吟醸 セット 敬老の日 お歳暮 お年賀 ギフト プレゼント 化粧箱 送料無料 11,000円以上で利用可 — 6980円 — 日本酒・焼酎の小野酒店
+- [reject] 日本酒 飲み比べセット 作 雅乃智 中取り 瀧自慢 純米大吟醸 720ml 2本セット【化粧箱入り 送料込（一部除く）】 清水清三郎商店 瀧自慢酒造 三重県 日本酒 地酒 飲み比べギフト ギフト お歳暮 御歳暮 お中元 御中元 敬老の日 御礼 内祝 伊勢志摩サミット 父の日 母の日 — 6980円 — 地酒「作」&全国銘酒専門べんのや
+  https://hb.afl.rakuten.co.jp/hgc/g00s9evn.sgrg2dd3.g00s9evn.sgrg3942/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-mie%2F720set-2-003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-mie%2Fi%2F10000249%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 日本酒 飲み比べ 2本 獺祭 45 条件付き200円OFFクーポン 720ml 作 雅乃智 中取り 750ml 純米大吟醸 セット 敬老の日 お歳暮 お年賀 ギフト プレゼント 化粧箱 送料無料 5,500円以上で利用可 — 6980円 — 日本酒・焼酎の小野酒店
   https://hb.afl.rakuten.co.jp/hgc/g00qjbzn.sgrg263d.g00qjbzn.sgrg3a7e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fono-sake%2Fzakunakadori-dassai45-2honset%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fono-sake%2Fi%2F10005273%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 三重の日本酒 作 雅乃智 中取り 瀧自慢 純米大吟醸 飲み比べセット720ml 2本 【化粧箱＆送料込（一部除く）】 御歳暮 お歳暮 御中元 敬老の日 父の日 御礼 内祝 酒通 贈り物 プレゼント — 7100円 — 三重問屋
   https://hb.afl.rakuten.co.jp/hgc/g00tz8cn.sgrg2832.g00tz8cn.sgrg3b18/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmienokimochi%2F720set-2-003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmienokimochi%2Fi%2F10000112%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
@@ -64,6 +79,8 @@
   https://hb.afl.rakuten.co.jp/hgc/g00tz8cn.sgrg2832.g00tz8cn.sgrg3b18/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmienokimochi%2F720set-2-013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmienokimochi%2Fi%2F10000073%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 作 ざく 雅乃智中取り 槐山一滴水 純米大吟醸 三重の日本酒飲み比べセット 720ml 2本【化粧箱 送料込（一部除く）】三重県 日本酒 地酒 飲み比べギフト ギフト お歳暮 御歳暮 お中元 御中元 敬老の日 御礼 内祝 プレゼント 伊勢志摩サミット 父の日 母の日 — 9970円 — 地酒「作」&全国銘酒専門べんのや
   https://hb.afl.rakuten.co.jp/hgc/g00s9evn.sgrg2dd3.g00s9evn.sgrg3942/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-mie%2Fzaku-kn-720-set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-mie%2Fi%2F10001235%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 獺祭 三割九分 × 作 雅乃智中取り 日本酒 飲み比べセット ギフト 純米大吟醸 720ml 2本セット 化粧箱入り 送料込（北海道・沖縄除く） だっさい ざく お歳暮 お中元 父の日 誕生日 退職祝い 贈答用 — 7550円 — 地酒「作」&全国銘酒専門べんのや
+  https://hb.afl.rakuten.co.jp/hgc/g00s9evn.sgrg2dd3.g00s9evn.sgrg3942/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-mie%2Fdassai-zaku-set-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-mie%2Fi%2F10002382%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
 ## 片野桜 純米大吟醸 白櫻 (katanosakura-junmai-daiginjo-hakuo)
 
@@ -77,6 +94,11 @@
 - [reject] 【ふるさと納税】別品川鶴　純米大吟醸　山田錦 720ml お酒 日本酒 純米大吟醸酒 — 15000円 — 香川県観音寺市
   https://hb.afl.rakuten.co.jp/hgc/g00t5gqn.sgrg2906.g00t5gqn.sgrg31c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff372056-kanonji%2F58500338%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff372056-kanonji%2Fi%2F10000232%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
+## 十六代九郎右衛門 生もと仕込み純米 (nagano-kurouemon-kimoto-junmai)
+
+- [reject] [送料無料] 生もと造り日本酒 飲み比べセット（麓井 麓井の圓 生もと純米 本辛／土田 シン・ツチダ／出羽桜 純米大吟醸酒 生もと仕込み／十六代九郎右衛門 純米 ひとごこち 火入れ原酒／辻善兵衛 辛口純米 生もと夢ささら）【720ml5本】 — 9580円 — 地酒ワタナベ
+  https://hb.afl.rakuten.co.jp/hgc/g00q1bun.sgrg2ee4.g00q1bun.sgrg3147/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjizake-watanabe%2Fkimoto-720-set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjizake-watanabe%2Fi%2F10013400%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+
 ## 越後桜 本醸造 (niigata-echigozakura-honjozo)
 
 - [reject] 日本酒 飲み比べ セット 久保田百寿 特別本醸造 越後桜 純米大吟醸 720ml×2本 送料無料 — 4800円 — 日本酒と焼酎のお店 新潟銘酒王国
@@ -84,10 +106,12 @@
 
 ## 楽器正宗 純米酒 (fukushima-gakkimasamune-junmai)
 
+- [needs_review] 【2026年12月】楽器正宗　純醸 純米酒 720ml — 1420円 — 酒の泉州屋
+  https://hb.afl.rakuten.co.jp/hgc/g00qnx7n.sgrg2a13.g00qnx7n.sgrg3f9c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchigiri%2Fgakki-jj720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchigiri%2Fi%2F10003437%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 【大感謝祭期間中エントリーでポイント10倍！】大木代吉本店 楽器正宗 純譲 純米酒 720ml ■要冷蔵 — 2480円 — お酒のちゃがたパーク 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00rqoyn.sgrg20de.g00rqoyn.sgrg353c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchagatapark%2F188962026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchagatapark%2Fi%2F10073477%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 楽器正宗 Fuzzy Green 山田錦 特別純米酒 720ml 【要冷蔵・クール便推奨】 日本酒 冬 お歳暮 クリスマス 年末年始 年越し 手土産 贈り物 プレゼント あす楽 ギフト のし 贈答品 お祝 御祝 誕生日 — 2860円 — 日本酒・焼酎 マイティ・リカーズ
   https://hb.afl.rakuten.co.jp/hgc/g00rrxbn.sgrg2ab2.g00rrxbn.sgrg3451/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmighty-liquors%2Fsa166155%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmighty-liquors%2Fi%2F10008981%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 大木代吉本店 楽器正宗 純譲 純米酒 26年3月製造 720ml ■要冷蔵 — 2480円 — お酒のちゃがたパーク 楽天市場店
-  https://hb.afl.rakuten.co.jp/hgc/g00rqoyn.sgrg20de.g00rqoyn.sgrg353c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchagatapark%2F188962026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchagatapark%2Fi%2F10073477%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
 ## 天山 特別純米 (saga-second-205)
 
@@ -101,8 +125,6 @@
   https://hb.afl.rakuten.co.jp/hgc/g00qezmn.sgrg20a5.g00qezmn.sgrg393a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-shindobad%2Ftenzan-tokujun72%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-shindobad%2Fi%2F10004010%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】【選べる容量・本数】天山 特別純米酒 1本 or 2本（ 720ml / 1.8L ）【白木酒店】 [HAQ028] — 8000円 — 佐賀県江北町
   https://hb.afl.rakuten.co.jp/hgc/g00tffan.sgrg22e9.g00tffan.sgrg3e55/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff414247-kouhoku%2Fhaq028%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff414247-kouhoku%2Fi%2F10001248%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 天美 TENBI 特別純米 火当て 黒天 山口 長州酒造 720ml — 1815円 — 京都のさか屋ふくしま
-  https://hb.afl.rakuten.co.jp/hgc/g00top0n.sgrg2a68.g00top0n.sgrg3051/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto-sake-2940%2Ftenbi-bk-720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyoto-sake-2940%2Fi%2F10001616%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】選べる！TheSAGA認定酒 日本酒720ml 佐賀県 上峰町 日本酒 TheSAGA 認定酒 純米酒 純米大吟醸 特別純米酒 純米吟醸 虎之児 背振湧水 古伊万里 東長 天山 聚楽太閤 山田錦 松浦 光武 宗政 矢野肥前蔵心 幸姫 うれしの古湯 大唐津 — 9000円 — 佐賀県上峰町
   https://hb.afl.rakuten.co.jp/hgc/g00swidn.sgrg26db.g00swidn.sgrg3a40/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff413453-kamimine%2Fab-1153-1174-rn%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff413453-kamimine%2Fi%2F10001930%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 天山酒造天山　特別純米　720ml/12本 e465お届けまで14日ほどかかります — 22620円 — あきさ
@@ -110,20 +132,43 @@
 - [reject] 【ふるさと納税】天山特別純米酒 720ml【酒 日本酒 特別純米酒 定番酒 晩酌酒 ふるさと納税】(H116247) — 9000円 — 佐賀県神埼市
   https://hb.afl.rakuten.co.jp/hgc/g00t6ggn.sgrg2d3d.g00t6ggn.sgrg3f91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff412104-kanzaki%2Fh116192%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff412104-kanzaki%2Fi%2F10003342%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
+## 天山 純米 (saga-second-210)
+
+- [needs_review] 七田　純米吟醸　720ml 天山酒造 お取り寄せ 九州 佐賀 お酒 日本酒 銘酒 グルメ — 2200円 — SAGA マルシェ
+  https://hb.afl.rakuten.co.jp/hgc/g00tqvbn.sgrg25f3.g00tqvbn.sgrg34c6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsagamarche%2F100627%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsagamarche%2Fi%2F10002609%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] ＼正規販売店／ 七田 しちだ shichida 純米 720ml 日本酒 お酒 酒 SAKE 佐賀県 天山酒造 美好屋酒店 有名 人気 飲みやすい ギフト プレゼント お祝い 贈り物 誕生日 退職祝い 結婚祝い 還暦祝い 内祝い 手土産 — 1760円 — 美好屋酒店 〜美酒を求めて〜
+  https://hb.afl.rakuten.co.jp/hgc/g00qr90n.sgrg296f.g00qr90n.sgrg31ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-miyoshi%2Fsiti-zyun-hi720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fb-miyoshi%2Fi%2F10002723%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 七田　純米大吟醸　720ml 天山酒造 お取り寄せ 九州 佐賀 お酒 日本酒 銘酒 グルメ【楽天ランキング入賞】 — 3960円 — SAGA マルシェ
+  https://hb.afl.rakuten.co.jp/hgc/g00tqvbn.sgrg25f3.g00tqvbn.sgrg34c6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsagamarche%2F100631%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsagamarche%2Fi%2F10002613%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 七田（しちだ）純米　七割五分磨き　山田錦　720ml【佐賀の銘酒、天山酒造の限定銘柄】 — 1650円 — 酒専門店 知多繁 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00qk4sn.sgrg20c2.g00qk4sn.sgrg35f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-chitashige%2F27040401%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-chitashige%2Fi%2F10002570%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 七田 純米吟醸 13 720ml【天山酒造／佐賀県】【クール便推奨】【日本酒】 — 2310円 — 梅酒屋
+  https://hb.afl.rakuten.co.jp/hgc/g00pytqn.sgrg27fb.g00pytqn.sgrg3604/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fumeshu%2F1204-25-0720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fumeshu%2Fi%2F10010431%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 七田（しちだ）純米大吟醸　720ml【佐賀の銘酒、天山酒造の限定日本酒】 — 3960円 — 酒専門店 知多繁 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00qk4sn.sgrg20c2.g00qk4sn.sgrg35f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-chitashige%2F270228081%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-chitashige%2Fi%2F10003302%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 七田（しちだ）純米吟醸　720ml【佐賀の銘酒、天山酒造の限定日本酒】 — 2200円 — 酒専門店 知多繁 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00qk4sn.sgrg20c2.g00qk4sn.sgrg35f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-chitashige%2F27022806%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-chitashige%2Fi%2F10002518%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 七田 "愛山"純米ひやおろし720mlひやおろし 佐賀県 小城市 天山酒造 冷や 常温 ぬる燗 精米歩合50％ 国産米100%使用 数量限定 特約店販売 熟成された旨み 豊潤な香り まろやかな口当たり ギフト 人気 御歳暮 お歳暮 — 1622円 — お酒とスイーツの新風堂
+  https://hb.afl.rakuten.co.jp/hgc/g00qol7n.sgrg2b81.g00qol7n.sgrg3687/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshinpudo%2F7da-kome-aiyama-hiyaoroshi720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshinpudo%2Fi%2F10001656%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 日本酒 天山 純米吟醸 720ml 2本 天山酒造 クリスマス ギフト お歳暮 ご進物 お年賀 冬ギフト — 4290円 — 逸酒創伝 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00rde1n.sgrg2ec7.g00rde1n.sgrg329e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fissyusouden%2F18611722-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fissyusouden%2Fi%2F10028360%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 【クール便必須】天山　純米吟醸生原酒　桃色うすにごり（活性）　720ml【佐賀の銘酒、天山酒造の限定日本酒】 — 2310円 — 酒専門店 知多繁 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00qk4sn.sgrg20c2.g00qk4sn.sgrg35f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-chitashige%2F37032413%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-chitashige%2Fi%2F10014078%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+
 ## 蓬莱 特別本醸造 (gifu-second-260)
 
-- [needs_review] 日本酒 辛口 蓬莱泉 別撰 特別本醸造 720mL 15度 清酒 愛知県 関谷醸造 酒 — 1155円 — 日本のSAKE 和泉清 楽天市場店
+- [needs_review] 【12/18～25限定 全品P3倍】日本酒 辛口 蓬莱泉 別撰 特別本醸造 720mL 15度 清酒 愛知県 関谷醸造 酒 — 1155円 — 日本のSAKE 和泉清 楽天市場店
   https://hb.afl.rakuten.co.jp/hgc/g00thx8n.sgrg2c2d.g00thx8n.sgrg3ebb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fizumise%2F015329%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fizumise%2Fi%2F10002738%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 12月はエントリーでポイント7倍！ 日本酒 蓬莱 蔵元の隠し酒 黒ラベル 特別本醸造 720ml×1本『OMS』岐阜県 渡辺酒造店 — 1255円 — ドリームクラフト&ビッグボス
-  https://hb.afl.rakuten.co.jp/hgc/g00rs9mn.sgrg217c.g00rs9mn.sgrg31ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-craft%2F4941392101264%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-craft%2Fi%2F10007004%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [reject] 2本 日本酒 【本州のみ 送料無料】蓬莱 蔵元の隠し酒 黒ラベル 特別本醸造 720ml××2本《002》『OMS』岐阜県 渡辺酒造店 — 3599円 — 酒のビッグボス
-  https://hb.afl.rakuten.co.jp/hgc/g00q95fn.sgrg217b.g00q95fn.sgrg36ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4941392101264-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbigbossshibazaki%2Fi%2F10030793%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 最も売れてる 1回のご注文で12本まで 北海道 沖縄と離島地域を除く。 ヤマト運輸にて 蓬莱泉 特別本醸造クラス 人生感意気 じんせいいきにかんず 720ml1本 — 1400円 — おいしく飲呑会
   https://hb.afl.rakuten.co.jp/hgc/g00rienn.sgrg2c43.g00rienn.sgrg393c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnondonkai%2F10001176%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnondonkai%2Fi%2F10001176%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 日本酒 蓬莱 蔵元の隠し酒 黒ラベル 特別本醸造 720ml×1本『OMS』岐阜県 渡辺酒造店 — 1255円 — 酒のビッグボス
-  https://hb.afl.rakuten.co.jp/hgc/g00q95fn.sgrg217b.g00q95fn.sgrg36ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4941392101264%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbigbossshibazaki%2Fi%2F10015683%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] ＼18・19・20日は感謝デー全品★P3倍／ 2本 日本酒 【本州のみ 送料無料】蓬莱 蔵元の隠し酒 黒ラベル 特別本醸造 720ml××2本《002》『OMS』岐阜県 渡辺酒造店 — 3599円 — 酒のビッグボス
+  https://hb.afl.rakuten.co.jp/hgc/g00q95fn.sgrg217b.g00q95fn.sgrg36ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4941392101264-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbigbossshibazaki%2Fi%2F10030793%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 12月はエントリーでポイント7倍！ 日本酒 蓬莱 蔵元の隠し酒 黒ラベル 特別本醸造 720ml×1本『OMS』岐阜県 渡辺酒造店 — 1255円 — ドリームクラフト&ビッグボス
+  https://hb.afl.rakuten.co.jp/hgc/g00rs9mn.sgrg217c.g00rs9mn.sgrg31ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-craft%2F4941392101264%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-craft%2Fi%2F10007004%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 日本酒 辛口 蓬莱泉 別撰 特別本醸造 720mL 15度 清酒 愛知県 関谷醸造 酒 — 1155円 — お酒の専門店 リカマン楽天市場店
   https://hb.afl.rakuten.co.jp/hgc/g00qo2rn.sgrg2d5a.g00qo2rn.sgrg35a6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flikaman%2F015329%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flikaman%2Fi%2F10031031%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] ＼18・19・20日は感謝デー全品★P3倍／ 日本酒 蓬莱 蔵元の隠し酒 黒ラベル 特別本醸造 720ml×1本『OMS』岐阜県 渡辺酒造店 — 1255円 — 酒のビッグボス
+  https://hb.afl.rakuten.co.jp/hgc/g00q95fn.sgrg217b.g00q95fn.sgrg36ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4941392101264%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbigbossshibazaki%2Fi%2F10015683%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 12月はエントリーでポイント7倍！ 2本 日本酒 【本州のみ 送料無料】蓬莱 蔵元の隠し酒 黒ラベル 特別本醸造 720ml××2本《002》『OMS』岐阜県 渡辺酒造店 — 3599円 — ドリームクラフト&ビッグボス
   https://hb.afl.rakuten.co.jp/hgc/g00rs9mn.sgrg217c.g00rs9mn.sgrg31ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-craft%2F4941392101264-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-craft%2Fi%2F10022360%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【12本セット】日本酒 特別本醸造 蓬莱 蔵元の隠し酒 黒ラベル 720ml 岐阜県 渡辺酒造店 岐阜 飛騨 古川 地酒 岐阜のお酒 sake — 22770円 — ミノクニ商店
@@ -131,18 +176,16 @@
 
 ## 睡龍 純米 (nara-second-291)
 
-- [reject] 【ふるさと納税】睡龍 生酛 純米吟醸 720ml／ 日本酒 酒 地酒 酒蔵 晩酌 久保本家酒造 奈良県 宇陀市 — 12000円 — 奈良県宇陀市
-  https://hb.afl.rakuten.co.jp/hgc/g00st0zn.sgrg2916.g00st0zn.sgrg3872/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff292125-uda%2Fuda807%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff292125-uda%2Fi%2F10000801%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [reject] 【ふるさと納税】睡龍 純米大吟醸 爽辛一火 720ml／ 日本酒 酒 地酒 酒蔵 晩酌 久保本家酒造 奈良県 宇陀市 — 19000円 — 奈良県宇陀市
-  https://hb.afl.rakuten.co.jp/hgc/g00st0zn.sgrg2916.g00st0zn.sgrg3872/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff292125-uda%2Fku01005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff292125-uda%2Fi%2F10001301%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 【大和の地酒】睡龍生もと純米吟醸火入れ酒熟成酒720mL久保本家（奈良県宇陀市） — 3520円 — 米惣よしむら 楽天市場店
   https://hb.afl.rakuten.co.jp/hgc/g00riexn.sgrg2ad3.g00riexn.sgrg3e65/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-komesou%2Fsuiryu_13200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-komesou%2Fi%2F10001084%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 【大和の地酒】睡龍　すいりゅう純米　一火720mL久保本家（奈良県宇陀市） — 1540円 — 米惣よしむら 楽天市場店
   https://hb.afl.rakuten.co.jp/hgc/g00riexn.sgrg2ad3.g00riexn.sgrg3e65/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-komesou%2Fsuiryu_18296%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-komesou%2Fi%2F10001012%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 【500円引クーポン◆LINE友達登録】熟成酒 古酒 【睡龍 生もと純米 2016】 720ml ヴィンテージ 熟成年数 9年 食中酒 燗好適酒 ギフト 酒 公式 ギフト 内祝 贈答 高級 日本酒 プレゼント 秋ギフト ハロウィン Halloween ギフト — 3950円 — 熟と燗
-  https://hb.afl.rakuten.co.jp/hgc/g00uko7n.sgrg2d43.g00uko7n.sgrg337d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakematured%2Fsui02-07%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsakematured%2Fi%2F10000012%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【ふるさと納税】睡龍 生酛 純米吟醸 720ml／ 日本酒 酒 地酒 酒蔵 晩酌 久保本家酒造 奈良県 宇陀市 — 12000円 — 奈良県宇陀市
+  https://hb.afl.rakuten.co.jp/hgc/g00st0zn.sgrg2916.g00st0zn.sgrg3872/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff292125-uda%2Fuda807%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff292125-uda%2Fi%2F10000801%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 【大和の地酒】睡龍生もと純米火入れ酒長期熟成酒720mL久保本家（奈良県宇陀市） — 2090円 — 米惣よしむら 楽天市場店
   https://hb.afl.rakuten.co.jp/hgc/g00riexn.sgrg2ad3.g00riexn.sgrg3e65/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-komesou%2Fsuiryu_13343%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-komesou%2Fi%2F10001085%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【ふるさと納税】睡龍 純米大吟醸 爽辛一火 720ml／ 日本酒 酒 地酒 酒蔵 晩酌 久保本家酒造 奈良県 宇陀市 — 19000円 — 奈良県宇陀市
+  https://hb.afl.rakuten.co.jp/hgc/g00st0zn.sgrg2916.g00st0zn.sgrg3872/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff292125-uda%2Fku01005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff292125-uda%2Fi%2F10001301%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 【大和の地酒】睡龍純米無濾過生酒720mL久保本家（奈良県宇陀市） — 1595円 — 米惣よしむら 楽天市場店
   https://hb.afl.rakuten.co.jp/hgc/g00riexn.sgrg2ad3.g00riexn.sgrg3e65/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-komesou%2Fsuiryu_18571%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-komesou%2Fi%2F10001540%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 【大和の地酒】睡龍純米吟醸無濾過生酒令和7BY酒720mL久保本家（奈良県宇陀市） — 2090円 — 米惣よしむら 楽天市場店
@@ -151,19 +194,21 @@
   https://hb.afl.rakuten.co.jp/hgc/g00uko7n.sgrg2d43.g00uko7n.sgrg337d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakematured%2Fsui29-07%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsakematured%2Fi%2F10000020%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】穐田和恵×久保本家酒造　限定生産「睡龍恵」 720ml【限定10本】／ 穐田和恵 SDN48コラボ 限定 日本酒 酒 地酒 生酛つくり 睡龍 幻のお酒 龍が眠るほど 酒蔵 晩酌 久保本家酒造 奈良県 宇陀市 — 20000円 — 奈良県宇陀市
   https://hb.afl.rakuten.co.jp/hgc/g00st0zn.sgrg2916.g00st0zn.sgrg3872/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff292125-uda%2Fkunft01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff292125-uda%2Fi%2F10001383%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【ふるさと納税】兒玉遥×久保本家酒造　限定生産「睡龍遥」 720ml【限定10本】／ 兒玉遥 HKT48 AKB48コラボ 限定 日本酒 酒 地酒 生酛つくり 睡龍 幻のお酒 龍が眠るほど 酒蔵 晩酌 久保本家酒造 奈良県 宇陀市 — 20000円 — 奈良県宇陀市
+  https://hb.afl.rakuten.co.jp/hgc/g00st0zn.sgrg2916.g00st0zn.sgrg3872/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff292125-uda%2Fkunft02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff292125-uda%2Fi%2F10001385%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
 ## 通潤 蝉 純米吟醸 (tsujun-semi-junmai-ginjo)
 
 - [needs_review] 通潤 つうじゅん 酒造 日本酒 熊本 純米吟醸酒 蝉 せみ 720ml 古酒 専用化粧箱入り 熊本県山都町産 契約栽培米 山田錦 華錦 精米歩合50% 柔らかな口当たり 辛口 地酒 清酒 — 2200円 — まじめ酒屋 【日本酒 焼酎】
   https://hb.afl.rakuten.co.jp/hgc/g00qg1qn.sgrg27a5.g00qg1qn.sgrg368f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fm-sakaya%2F10511840%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fm-sakaya%2Fi%2F10001876%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [reject] 【ギフト対応可】通潤酒造 蝉 〜せみ〜 純米吟醸 720ml 熊本県山都町 日本酒 清酒 日本酒 お酒 ギフト プレゼント 飲み比べ 内祝い 誕生日 男性 女性 お歳暮 冬ギフト — 2198円 — 酒シンドバッド楽天市場店
-  https://hb.afl.rakuten.co.jp/hgc/g00qezmn.sgrg20a5.g00qezmn.sgrg393a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-shindobad%2Ftujun-semi-jg72%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-shindobad%2Fi%2F10002277%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 熊本地酒 純米吟醸飲みくらべギフトA 720ml×3本 送料無料 亀万 萬坊 崇薫 通潤 蝉 贈答用 御祝 お土産 ギフト 贈り物 — 7580円 — リカーズ アルマ
   https://hb.afl.rakuten.co.jp/hgc/g00t2y0n.sgrg2f5a.g00t2y0n.sgrg3ebe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-alma%2Fgn0017%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-alma%2Fi%2F10000222%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 通潤 蝉(せみ) 純米吟醸 720ml — 1969円 — リカーズ アルマ
   https://hb.afl.rakuten.co.jp/hgc/g00t2y0n.sgrg2f5a.g00t2y0n.sgrg3ebe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-alma%2Fn00337-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-alma%2Fi%2F10001194%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 日本酒 純米吟醸酒 純米吟醸酒 蝉 （720ml×2本） 一年寝かせた柔らかな口当たりの辛口純米吟醸酒 通潤酒造株式会社 熊本県 — 5967円 — 産直お取り寄せNセレクト
   https://hb.afl.rakuten.co.jp/hgc/g00ska5n.sgrg293e.g00ska5n.sgrg38a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponselect%2Fs61410001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponselect%2Fi%2F10012803%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【ギフト対応可】通潤酒造 蝉 〜せみ〜 純米吟醸 720ml 熊本県山都町 日本酒 清酒 日本酒 お酒 ギフト プレゼント 飲み比べ 内祝い 誕生日 男性 女性 お歳暮 冬ギフト — 2198円 — 酒シンドバッド楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00qezmn.sgrg20a5.g00qezmn.sgrg393a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-shindobad%2Ftujun-semi-jg72%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-shindobad%2Fi%2F10002277%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 通潤　純米吟醸「蝉」＜1年熟成＞720ml【熊本の酒】【お取り寄せで10日ほどかかります】 — 2200円 — くまの焼酎屋
   https://hb.afl.rakuten.co.jp/hgc/g00pmrfn.sgrg221d.g00pmrfn.sgrg3c26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-bear%2F35022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fb-bear%2Fi%2F10007762%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
@@ -175,41 +220,85 @@
   https://hb.afl.rakuten.co.jp/hgc/g00sqzrn.sgrg230c.g00sqzrn.sgrg3cdb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomiyageakita%2F4970916412081%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fomiyageakita%2Fi%2F10002275%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 刈穂　純米大吟醸　銀千樹　720ml　【秋田の地酒　化粧箱付】 — 3300円 — えんしゅうや酒店
   https://hb.afl.rakuten.co.jp/hgc/g00rhiin.sgrg2cd2.g00rhiin.sgrg341c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fensyuyasaketen%2Fkariho020%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fensyuyasaketen%2Fi%2F10001411%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] ＼18・19・20日は感謝デー全品★P3倍／ 刈穂 銀千樹 純米大吟醸 720ml 日本酒 秋田県 秋田清酒『HSH』 — 2742円 — 酒のビッグボス
+  https://hb.afl.rakuten.co.jp/hgc/g00q95fn.sgrg217b.g00q95fn.sgrg36ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4970916461102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbigbossshibazaki%2Fi%2F10030466%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 12月はエントリーでポイント7倍！ 刈穂 銀千樹 純米大吟醸 720ml 日本酒 秋田県 秋田清酒『HSH』 — 2750円 — ドリームクラフト&ビッグボス
   https://hb.afl.rakuten.co.jp/hgc/g00rs9mn.sgrg217c.g00rs9mn.sgrg31ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-craft%2F4970916461102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-craft%2Fi%2F10021835%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 刈穂 銀千樹 純米大吟醸 720ml 日本酒 秋田県 秋田清酒『HSH』 — 2742円 — 酒のビッグボス
-  https://hb.afl.rakuten.co.jp/hgc/g00q95fn.sgrg217b.g00q95fn.sgrg36ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4970916461102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbigbossshibazaki%2Fi%2F10030466%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] [アウトレット]刈穂　純米大吟醸 銀千樹　720ml［ラベル破れ・汚れあり］【1〜2営業日以内に出荷】[詰め日：2025年5月] — 2530円 — 日本酒博物館
   https://hb.afl.rakuten.co.jp/hgc/g00pn9on.sgrg2b62.g00pn9on.sgrg322d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakemuseum%2F37717-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsakemuseum%2Fi%2F10023477%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 【クーポン配布中！】秋田清酒 刈穂 選抜 純米大吟醸 720ml — 3300円 — 秋田県物産振興会楽天市場店
+- [needs_review] 秋田清酒 刈穂 選抜 純米大吟醸 720ml — 3300円 — 秋田県物産振興会楽天市場店
   https://hb.afl.rakuten.co.jp/hgc/g00qj4xn.sgrg262c.g00qj4xn.sgrg309b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakitatokusan%2F10006001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakitatokusan%2Fi%2F10006001%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [reject] 【ふるさと納税】日本酒 「銀世界（雪景色）の雪のようなきめ細やかな味わい」刈穂 純米大吟醸 銀千樹 720ml×1本 [日本酒 地酒 酒 刈穂 純米大吟醸 銀千樹] — 21000円 — 秋田県大仙市
-  https://hb.afl.rakuten.co.jp/hgc/g00tstjn.sgrg2f27.g00tstjn.sgrg3507/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff052124-daisen%2Fba102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff052124-daisen%2Fi%2F10000649%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】日本酒 「一度に3度楽しめる」出羽鶴・刈穂 飲み比べ 3本セット 各720ml（ギフト箱入り） [日本酒 地酒 酒 出羽鶴 刈穂 純米大吟醸 飲み比べ セット ギフト] — 40000円 — 秋田県大仙市
   https://hb.afl.rakuten.co.jp/hgc/g00tstjn.sgrg2f27.g00tstjn.sgrg3507/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff052124-daisen%2Fba106%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff052124-daisen%2Fi%2F10000652%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【ふるさと納税】日本酒 「銀世界（雪景色）の雪のようなきめ細やかな味わい」刈穂 純米大吟醸 銀千樹 720ml×1本 [日本酒 地酒 酒 刈穂 純米大吟醸 銀千樹] — 21000円 — 秋田県大仙市
+  https://hb.afl.rakuten.co.jp/hgc/g00tstjn.sgrg2f27.g00tstjn.sgrg3507/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff052124-daisen%2Fba102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff052124-daisen%2Fi%2F10000649%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】日本酒 「2蔵の技術をお届け」出羽鶴・刈穂 純米大吟醸 味わい 2本セット 各720ml（ギフト箱入り） [日本酒 地酒 酒 出羽鶴 刈穂 純米大吟醸 飲み比べ セット ギフト] — 40000円 — 秋田県大仙市
   https://hb.afl.rakuten.co.jp/hgc/g00tstjn.sgrg2f27.g00tstjn.sgrg3507/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff052124-daisen%2Fba105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff052124-daisen%2Fi%2F10000651%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
+## れいざん 大吟醸 (kumamoto-second-26)
+
+- [reject] れいざん 大吟醸 化粧箱入 720ml 2本 熊本の酒 阿蘇の酒 お中元 お歳暮 手土産 自分へのご褒美 年賀 山村酒造 名門酒 — 11000円 — 創業明治元年の酒店 いけださかや
+  https://hb.afl.rakuten.co.jp/hgc/g00t4szn.sgrg2458.g00t4szn.sgrg33a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flandb-ikedasakaya%2F10000552%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flandb-ikedasakaya%2Fi%2F10000552%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] s【送料無料6本セット】（熊本）れいざん　大吟醸　720ml — 33495円 — 丸石酒店
+  https://hb.afl.rakuten.co.jp/hgc/g00q1s3n.sgrg25e7.g00q1s3n.sgrg35b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruishi%2F10005999%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaruishi%2Fi%2F10005999%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] れいざん 大吟醸 720ml × 6本 [ケース販売] [山村酒造 熊本県日本酒 清酒 OKN]ギフト プレゼント 贈り物 お祝い 内祝い お返し 誕生日プレゼント 父の日 敬老の日 — 30585円 — リカータイム2号店 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00tlp0n.sgrg29e7.g00tlp0n.sgrg3c1e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fse-sake222%2F12145x06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fse-sake222%2Fi%2F10004092%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] れいざん 大吟醸 720ml × 6本 [ケース販売] [山村酒造 熊本県日本酒 清酒 OKN]ギフト プレゼント 贈り物 お祝い 内祝い お返し 誕生日プレゼント 父の日 敬老の日 — 30585円 — リカータイム 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00sczkn.sgrg2e5f.g00sczkn.sgrg322e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fse-sake%2F12145x06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fse-sake%2Fi%2F10064497%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] れいざん 大吟醸 720ml × 6本 [ケース販売] [山村酒造 熊本県日本酒 清酒 OKN]ギフト プレゼント 贈り物 お祝い 内祝い お返し 誕生日プレゼント 父の日 敬老の日 — 30585円 — ハードリカー2号店 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00tlp2n.sgrg2e68.g00tlp2n.sgrg366b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyo-sake222%2F12145x06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyo-sake222%2Fi%2F10041829%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] れいざん 大吟醸 720ml × 6本 [ケース販売] 送料無料(本州のみ) [山村酒造 熊本県日本酒 清酒 OKN]ギフト プレゼント 贈り物 お祝い 内祝い お返し 誕生日プレゼント 父の日 敬老の日 — 31524円 — リカータイム 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00sczkn.sgrg2e5f.g00sczkn.sgrg322e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fse-sake%2F12145a06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fse-sake%2Fi%2F10064506%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] れいざん 大吟醸 720ml × 6本 [ケース販売] 送料無料(本州のみ) [山村酒造 熊本県日本酒 清酒 OKN]ギフト プレゼント 贈り物 お祝い 内祝い お返し 誕生日プレゼント 父の日 敬老の日 — 31524円 — リカータイム2号店 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00tlp0n.sgrg29e7.g00tlp0n.sgrg3c1e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fse-sake222%2F12145a06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fse-sake222%2Fi%2F10004091%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] れいざん 大吟醸 720ml × 6本 [ケース販売] [山村酒造 熊本県日本酒 清酒 OKN]ギフト プレゼント 贈り物 お祝い 内祝い お返し 誕生日プレゼント 父の日 敬老の日 — 30585円 — ハードリカー 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00subhn.sgrg24d8.g00subhn.sgrg3d62/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyo-sake%2F12145x06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyo-sake%2Fi%2F10388427%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] れいざん 大吟醸 720ml × 6本 [ケース販売] 送料無料(本州のみ) [山村酒造 熊本県日本酒 清酒 OKN]ギフト プレゼント 贈り物 お祝い 内祝い お返し 誕生日プレゼント 父の日 敬老の日 — 31524円 — ハードリカー 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00subhn.sgrg24d8.g00subhn.sgrg3d62/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyo-sake%2F12145a06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyo-sake%2Fi%2F10390380%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] れいざん 大吟醸 720ml × 6本 [ケース販売] 送料無料(本州のみ) [山村酒造 熊本県日本酒 清酒 OKN]ギフト プレゼント 贈り物 お祝い 内祝い お返し 誕生日プレゼント 父の日 敬老の日 — 31524円 — ハードリカー2号店 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00tlp2n.sgrg2e68.g00tlp2n.sgrg366b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyo-sake222%2F12145a06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyo-sake222%2Fi%2F10064622%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+
 ## 一乃谷 吟醸 (fukui-brewery-215-ginjo-2nd)
 
-- [needs_review] 一乃谷　暁(あかつき) 720ml 箱付き　大吟醸（宇野酒造場　福井県大野市）★このスペックでお得な大吟醸♪　何時までこの価格が維持できるのか？※日数に余裕を持ってご注文を！★在庫が0でもお取り寄せできます。 — 2310円 — 福井の地酒とワイン まるこ
-  https://hb.afl.rakuten.co.jp/hgc/g00qm6un.sgrg2da0.g00qm6un.sgrg3a0c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmalco%2F10000083%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmalco%2Fi%2F10002863%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [reject] 【ふるさと納税】奥越前大野 日本酒 清酒『一乃谷』飲み比べセット「暁、勝鬼」720ml × 2本 【父の日】[A-046002] | 日本酒・飲み比べ・大吟醸・本醸造酒 父の日 — 18000円 — 福井県大野市
-  https://hb.afl.rakuten.co.jp/hgc/g00t6gmn.sgrg2c0f.g00t6gmn.sgrg30f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff182052-ono%2F58840029%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff182052-ono%2Fi%2F10000031%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 【その名の通り薫る大吟醸】一乃谷 大吟醸 薫 720ml 日本酒 清酒 大吟醸酒 父の日 御中元 ギフト プレゼント 贈答品 内祝い お返し お酒 Gift 酒 — 3400円 — 酒本舗はな
   https://hb.afl.rakuten.co.jp/hgc/g00qhy3n.sgrg2cca.g00qhy3n.sgrg37e0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flw-hana%2F112556%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flw-hana%2Fi%2F10000747%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【ふるさと納税】奥越前大野 日本酒 清酒『一乃谷』飲み比べセット「暁、勝鬼」720ml × 2本 【父の日】[A-046002] | 日本酒・飲み比べ・大吟醸・本醸造酒 父の日 — 18000円 — 福井県大野市
+  https://hb.afl.rakuten.co.jp/hgc/g00t6gmn.sgrg2c0f.g00t6gmn.sgrg30f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff182052-ono%2F58840029%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff182052-ono%2Fi%2F10000031%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 一乃谷　暁(あかつき) 720ml 箱付き　大吟醸（宇野酒造場　福井県大野市）★このスペックでお得な大吟醸♪　何時までこの価格が維持できるのか？※日数に余裕を持ってご注文を！★在庫が0でもお取り寄せできます。 — 2310円 — 福井の地酒とワイン まるこ
+  https://hb.afl.rakuten.co.jp/hgc/g00qm6un.sgrg2da0.g00qm6un.sgrg3a0c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmalco%2F10000083%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmalco%2Fi%2F10002863%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 一乃谷　さかほまれ 720ml　箱なし(大吟醸)※掲載商品は在庫限りで、店頭にも陳列していますので、売り切れ（在庫足らず）の場合は御容赦下さい。★さかほまれ米のお酒は年1回の限定生産で仕入れできない場合もございます。【一之谷　いちのたに　一の谷】 — 3520円 — 福井の地酒とワイン まるこ
   https://hb.afl.rakuten.co.jp/hgc/g00qm6un.sgrg2da0.g00qm6un.sgrg3a0c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmalco%2F10001170%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmalco%2Fi%2F10002450%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 【日本酒】一乃谷　大吟醸　暁　斗瓶採り　生原酒　720ml　【予約販売】12月中旬入荷予定 — 1887円 — 酒の秋山 楽天市場店
-  https://hb.afl.rakuten.co.jp/hgc/g00sqftn.sgrg2fec.g00sqftn.sgrg3ecf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-akiyama%2Fichinotani_dg_akatsuki_nude_720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-akiyama%2Fi%2F10000576%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】奥越前大野 日本酒 清酒『一乃谷』大吟醸 さかほまれ 720ml【日本酒・大吟醸・お酒】 [A-046003] — 18000円 — 福井県大野市
   https://hb.afl.rakuten.co.jp/hgc/g00t6gmn.sgrg2c0f.g00t6gmn.sgrg30f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff182052-ono%2Fa-046003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff182052-ono%2Fi%2F10000590%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 日本酒 ギフト 一乃谷 大吟醸 さかほまれ 720ml 宇野酒造場【送料無料】 常温 / お酒 地酒 大吟醸酒 福井県 父親 家飲み お取り寄せ 通販 お土産 お祝い プレゼント おすすめ / — 3960円 — わが街とくさん店
   https://hb.afl.rakuten.co.jp/hgc/g00rr3hn.sgrg235a.g00rr3hn.sgrg395d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwagamachi-tokusan%2F1820500012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwagamachi-tokusan%2Fi%2F10091503%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [reject] 一乃谷 吟醸　生貯蔵酒　酒乃國　300ml瓶　箱なし（（いちのたに）宇野酒造場　福井県大野市）◎720mlサイズなら、12本位まで混載配送OKです（60サイズ）！◆【その他・福井の蔵元】【サンデシ】 — 550円 — 福井の地酒とワイン まるこ
-  https://hb.afl.rakuten.co.jp/hgc/g00qm6un.sgrg2da0.g00qm6un.sgrg3a0c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmalco%2F10001108%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmalco%2Fi%2F10002606%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 【日本酒】一乃谷　大吟醸　暁　斗瓶採り　生原酒　720ml — 1887円 — 酒の秋山 楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00sqftn.sgrg2fec.g00sqftn.sgrg3ecf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsake-akiyama%2Fichinotani_dg_akatsuki_nude_720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsake-akiyama%2Fi%2F10000576%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 一ノ蔵 特別純米酒 辛口 1800ml 一升瓶 宮城の地酒 日本酒 清酒 純米酒 父の日 御中元 ギフト プレゼント 贈答品 内祝い お返し お酒 Sake — 2948円 — 酒本舗はな
   https://hb.afl.rakuten.co.jp/hgc/g00qhy3n.sgrg2cca.g00qhy3n.sgrg37e0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flw-hana%2F113019%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flw-hana%2Fi%2F10000665%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+
+## 榮川 特別純米酒 (eisen-tokubetsu-junmai)
+
+- [needs_review] 栄川 特別純米酒 720ml 御年賀 母の日 父の日 お中元 御歳暮 プレゼント ギフト 敬老の日 — 1362円 — 開成屋
+  https://hb.afl.rakuten.co.jp/hgc/g00s2cpn.sgrg2501.g00s2cpn.sgrg3ad0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaiseiya%2F0621021%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaiseiya%2Fi%2F10000078%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 【日本酒 720ml】栄川特別純米酒 2022年日本酒アワード最高金賞受賞酒 白箱付 常温品 会津榮川酒造 (福島県) (ギフト包装可) — 1610円 — 福島の酒応援店 浜田屋楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00qtdpn.sgrg2048.g00qtdpn.sgrg39dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhamadaya%2F2204110609%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhamadaya%2Fi%2F10003548%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 【お取り寄せ】福島 榮川酒造 栄川 特別純米酒(箱入) 720ml 大吟醸 吟醸 純米吟醸酒 清酒 日本酒 お酒 — 1419円 — ココデカウ
+  https://hb.afl.rakuten.co.jp/hgc/g00qq8tn.sgrg2ec3.g00qq8tn.sgrg39aa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocodecow%2Fr700jz%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcocodecow%2Fi%2F10809429%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 栄川 特別純米酒 榮川酒造 16度 720ml 瓶 1本 — 1903円 — 赤べこのさと宅配便COWBE
+  https://hb.afl.rakuten.co.jp/hgc/g00u9f0n.sgrg2fe6.g00u9f0n.sgrg3665/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakabekonosato-cowbe%2F166447075%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakabekonosato-cowbe%2Fi%2F10000130%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 【お取り寄せ】福島 榮川酒造 栄川 純米酒 720ml 特別純米酒 純米酒 清酒 日本酒 お酒 — 1156円 — ココデカウ
+  https://hb.afl.rakuten.co.jp/hgc/g00qq8tn.sgrg2ec3.g00qq8tn.sgrg39aa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocodecow%2Fr699jz%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcocodecow%2Fi%2F10809529%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 栄川「特別純米酒」720ml — 1540円 — 蔵元直販「地酒の森」
+  https://hb.afl.rakuten.co.jp/hgc/g00pwm5n.sgrg2f5f.g00pwm5n.sgrg3bd4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarp-mori%2F950583%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarp-mori%2Fi%2F10000291%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【特別純米 720ml 3本セット】榮川特別純米 白箱 榮川特別純米山田錦 黒箱 陣屋特別純米酒 箱無 (福島県日本酒) (ギフト包装可) — 6010円 — 福島の酒応援店 浜田屋楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00qtdpn.sgrg2048.g00qtdpn.sgrg39dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhamadaya%2F2511111860%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhamadaya%2Fi%2F10004167%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【12/19 20:00〜12/24 1:59 エントリーでP3倍】榮川 特別純米酒 箱入 720ml 6本 栄川 えいせん 栄川酒造 日本酒 福島県 送料無料 — 8300円 — 東京酒粋
+  https://hb.afl.rakuten.co.jp/hgc/g00tij4n.sgrg2139.g00tij4n.sgrg3027/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokyo-shusui%2F3329072006%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftokyo-shusui%2Fi%2F10010532%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【日本酒 720ml 3本セット】こくけん国権純米酒 栄川特別純米酒 京の華純米吟醸酒 箱無 (福島県) (ギフト包装可) — 6510円 — 福島の酒応援店 浜田屋楽天市場店
+  https://hb.afl.rakuten.co.jp/hgc/g00qtdpn.sgrg2048.g00qtdpn.sgrg39dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhamadaya%2F2210111833%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhamadaya%2Fi%2F10003638%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【ふるさと納税】特別純米酒（原酒）旭榮川 720ml 日本酒 純米酒 お酒 酒 さけ アルコール 栄川酒造 F4D-2594 — 9000円 — 福島県西会津町
+  https://hb.afl.rakuten.co.jp/hgc/g00tehdn.sgrg2e81.g00tehdn.sgrg373e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff074055-nishiaizu%2Ff4d-2594%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff074055-nishiaizu%2Fi%2F10000722%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
 ## 白鴻 大吟醸 (hiroshima-brewery-233-daiginjo-2nd)
 
@@ -222,10 +311,12 @@
 
 ## 越乃寒梅 特別純米 (niigata-brewery-044-tokubetsu-junmai-2nd)
 
-- [reject] 日本酒 飲み比べ セット 越乃寒梅 純米吟醸 灑 鍋島 特別純米 720ml×2本 送料無料 — 7800円 — 日本酒と焼酎のお店 新潟銘酒王国
-  https://hb.afl.rakuten.co.jp/hgc/g00skuwn.sgrg2aca.g00skuwn.sgrg3adb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fniigatameisyuoukoku%2F21716%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fniigatameisyuoukoku%2Fi%2F10006285%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 日本酒 飲み比べ セット 越乃寒梅 白ラベル 雪影 特別純米酒 720ml×2本 送料無料 — 4700円 — 日本酒と焼酎のお店 新潟銘酒王国
   https://hb.afl.rakuten.co.jp/hgc/g00skuwn.sgrg2aca.g00skuwn.sgrg3adb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fniigatameisyuoukoku%2F20622%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fniigatameisyuoukoku%2Fi%2F10004202%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 日本酒 飲み比べ セット 越乃寒梅 純米吟醸 灑 鍋島 特別純米 720ml×2本 送料無料 — 7800円 — 日本酒と焼酎のお店 新潟銘酒王国
+  https://hb.afl.rakuten.co.jp/hgc/g00skuwn.sgrg2aca.g00skuwn.sgrg3adb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fniigatameisyuoukoku%2F21716%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fniigatameisyuoukoku%2Fi%2F10006285%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 日本酒 飲み比べ セット 越乃寒梅 白ラベル 田酒 特別純米 山廃仕込 720ml×2本 送料無料 クール便 — 8500円 — 日本酒と焼酎のお店 新潟銘酒王国
+  https://hb.afl.rakuten.co.jp/hgc/g00skuwn.sgrg2aca.g00skuwn.sgrg3adb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fniigatameisyuoukoku%2F21301%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fniigatameisyuoukoku%2Fi%2F10007594%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 日本酒 飲み比べ セット 越乃寒梅 吟醸 別撰 鍋島 特別純米 720ml×2本 送料無料 — 7300円 — 日本酒と焼酎のお店 新潟銘酒王国
   https://hb.afl.rakuten.co.jp/hgc/g00skuwn.sgrg2aca.g00skuwn.sgrg3adb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fniigatameisyuoukoku%2F21717%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fniigatameisyuoukoku%2Fi%2F10006286%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 贈り物南部美人特別純米(岩手県)720mlギフトセット 石本酒造越乃寒梅吟醸(新潟県)720ml — 9083円 — 贈り物本舗じざけや
@@ -235,6 +326,8 @@
 
 - [needs_review] 男女川 みなのがわ 純米吟醸 しぼりたて 無濾過瓶火入れ 稲葉酒造 720ml 瓶 【箱入り】【cp】 【 日本酒 地酒 茨城 つくば 】 — 2310円 — 酒の倉之助
   https://hb.afl.rakuten.co.jp/hgc/g00ptqon.sgrg289f.g00ptqon.sgrg3827/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkuranosuke%2F1262%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkuranosuke%2Fi%2F10006860%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 男女川 みなのがわ しぼりたて純米吟醸 箱入り 720ml 条件付き200円OFFクーポン 【お酒】【日本酒】 5,500円以上で利用可 — 2310円 — 日本酒・焼酎の小野酒店
+  https://hb.afl.rakuten.co.jp/hgc/g00qjbzn.sgrg263d.g00qjbzn.sgrg3a7e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fono-sake%2F000001179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fono-sake%2Fi%2F10003235%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】男女川 純米吟醸 TSUKUBA100 プレミアム 720ml つくばコレクション | 茨城県 つくば市 酒 日本酒 純米吟醸 アルコール 地酒 酒造り 地元の酒蔵 ブランド酒 地元産米 酒米 芳醇な香り フルーティー 冷蔵 — 15000円 — 茨城県つくば市
   https://hb.afl.rakuten.co.jp/hgc/g00u0ynn.sgrg21a7.g00u0ynn.sgrg3495/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff082201-tsukuba%2F0838007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff082201-tsukuba%2Fi%2F10000592%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】男女川 しぼりたて純米吟醸 720ml／1800ml | 茨城県 つくば市 日本酒 お酒 酒 米 記念日 地酒 吟醸 純米酒 — 11000円 — 茨城県つくば市
@@ -270,12 +363,10 @@
   https://hb.afl.rakuten.co.jp/hgc/g00s0kkn.sgrg2dfd.g00s0kkn.sgrg3440/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftanbo-sabun%2Fsake1093%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftanbo-sabun%2Fi%2F10001080%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 乾坤一　純米大吟醸　Ryu Ryu Shinka Noon [720ml] [大沼酒造店] [宮城] — 10450円 — e−Wine
   https://hb.afl.rakuten.co.jp/hgc/g00plejn.sgrg2171.g00plejn.sgrg3b6f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-wine%2Faw344%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-wine%2Fi%2F10021778%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 乾坤一(けんこんいち)　純米大吟醸　RyuRyuShinka　大沼酒造店　720ml — 4070円 — 矢島酒店 楽天市場店
-  https://hb.afl.rakuten.co.jp/hgc/g00s8e6n.sgrg2c90.g00s8e6n.sgrg3108/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffukazawap-sake%2Fkenkonichi_jd_rrs_720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffukazawap-sake%2Fi%2F10003244%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 乾坤一 RyuRyuShinka 純米大吟醸 720ml 箱入り けんこんいち 大沼酒造店 お歳暮ギフト — 4070円 — 銘酒本舗 IMANAKA SAKESHOP
-  https://hb.afl.rakuten.co.jp/hgc/g00rf3en.sgrg2005.g00rf3en.sgrg3060/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmeishu-honpo%2F17496%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmeishu-honpo%2Fi%2F10007482%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】【宮城の銘酒】乾坤一 純米大吟醸　黒 720ml 宮城県村田町 大沼酒造店醸造【配送不可地域：離島】【1690281】 — 17000円 — 宮城県村田町
   https://hb.afl.rakuten.co.jp/hgc/g00tlrmn.sgrg2d50.g00tlrmn.sgrg36c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff043222-murata%2F1690281%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff043222-murata%2Fi%2F10001038%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 乾坤一 RyuRyuShinka 純米大吟醸 720ml 箱入り けんこんいち 大沼酒造店 お歳暮ギフト — 4070円 — 銘酒本舗 IMANAKA SAKESHOP
+  https://hb.afl.rakuten.co.jp/hgc/g00rf3en.sgrg2005.g00rf3en.sgrg3060/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmeishu-honpo%2F17496%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmeishu-honpo%2Fi%2F10007482%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] ケンコンイチ ジュンマイダイギンジョウ 火入れ 720ml 箱入り 乾坤一 けんこんいち 大沼酒造店 お歳暮ギフト — 3630円 — 銘酒本舗 IMANAKA SAKESHOP
   https://hb.afl.rakuten.co.jp/hgc/g00rf3en.sgrg2005.g00rf3en.sgrg3060/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmeishu-honpo%2F17469%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmeishu-honpo%2Fi%2F10006483%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 乾坤一　純米大吟醸　Ryu Ryu Shinka [720ml] [大沼酒造店] [宮城] — 4070円 — e−Wine
@@ -287,18 +378,18 @@
 
 ## 帝松 大吟醸 (saitama-brewery-287-daiginjo-2nd)
 
+- [needs_review] ギフト プレゼント 埼玉 小川町 松岡醸造 帝松 超特撰 大吟醸 720ml — 6600円 — まるひろオンラインショップ
+  https://hb.afl.rakuten.co.jp/hgc/g00rjfdn.sgrg2f4a.g00rjfdn.sgrg302f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruhiro-dep%2F751-6-0033%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaruhiro-dep%2Fi%2F10028263%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】 帝松 純米大吟醸 「鳳翔」 720ml [松岡醸造 埼玉県 小川町 400] 酒 お酒 日本酒 — 22000円 — 埼玉県小川町
   https://hb.afl.rakuten.co.jp/hgc/g00sjamn.sgrg2aa6.g00sjamn.sgrg3aea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff113433-ogawa%2F046%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff113433-ogawa%2Fi%2F10000077%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 【ふるさと納税】 【超特選金賞受賞】帝松 大吟醸 桐箱入り 720ml [松岡醸造 埼玉県 小川町 401] 酒 お酒 日本酒 — 26000円 — 埼玉県小川町
   https://hb.afl.rakuten.co.jp/hgc/g00sjamn.sgrg2aa6.g00sjamn.sgrg3aea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff113433-ogawa%2F050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff113433-ogawa%2Fi%2F10000081%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] ギフト プレゼント 埼玉 小川町 松岡醸造 帝松 超特撰 大吟醸 720ml — 6600円 — まるひろオンラインショップ
-  https://hb.afl.rakuten.co.jp/hgc/g00rjfdn.sgrg2f4a.g00rjfdn.sgrg302f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruhiro-dep%2F751-6-0033%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaruhiro-dep%2Fi%2F10028263%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 日本酒 純米大吟醸酒 フルーティーな香味とまろやかな口当たりの 帝松 鳳翔 l 松岡醸造株式会社 埼玉県 720ml — 7260円 — 産直お取り寄せNセレクト
-  https://hb.afl.rakuten.co.jp/hgc/g00ska5n.sgrg293e.g00ska5n.sgrg38a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponselect%2Fs05250005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponselect%2Fi%2F10010800%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 日本酒 大吟醸酒 超特選 帝松 松岡醸造株式会社 埼玉県 鑑評会出品大吟醸原酒(桐箱入) 720ml — 7700円 — 産直お取り寄せNセレクト
-  https://hb.afl.rakuten.co.jp/hgc/g00ska5n.sgrg293e.g00ska5n.sgrg38a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponselect%2Fs05250004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponselect%2Fi%2F10010799%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] ギフト プレゼント 埼玉 小川町 松岡醸造 帝松 超特撰 大吟醸 720ml — 6600円 — マルヒロWEBショップ
   https://hb.afl.rakuten.co.jp/hgc/g00t2dhn.sgrg2aba.g00t2dhn.sgrg33f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruhiro-web%2F751-6-0033%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaruhiro-web%2Fi%2F10003212%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 日本酒 大吟醸酒 超特選 帝松 松岡醸造株式会社 埼玉県 鑑評会出品大吟醸原酒(桐箱入) 720ml — 7700円 — 産直お取り寄せNセレクト
+  https://hb.afl.rakuten.co.jp/hgc/g00ska5n.sgrg293e.g00ska5n.sgrg38a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponselect%2Fs05250004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponselect%2Fi%2F10010799%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 日本酒 純米大吟醸酒 フルーティーな香味とまろやかな口当たりの 帝松 鳳翔 l 松岡醸造株式会社 埼玉県 720ml — 7260円 — 産直お取り寄せNセレクト
+  https://hb.afl.rakuten.co.jp/hgc/g00ska5n.sgrg293e.g00ska5n.sgrg38a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponselect%2Fs05250005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponselect%2Fi%2F10010800%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 帝松 龍躍 さけ武蔵 純米大吟醸 720ml 日本酒 お取り寄せ 埼玉 酒 やや辛口 埼玉県産 酒造好適米使用 国産米 国産米麹 — 5538円 — 産直お取り寄せNセレクト
   https://hb.afl.rakuten.co.jp/hgc/g00ska5n.sgrg293e.g00ska5n.sgrg38a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponselect%2Fs05250017%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponselect%2Fi%2F10196284%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] ギフト プレゼント 埼玉 小川町 松岡醸造 帝松 超特撰 大吟醸 720ml — 6600円 — 丸広百貨店 楽天市場店
@@ -337,12 +428,12 @@
   https://hb.afl.rakuten.co.jp/hgc/g00unlon.sgrg2ac1.g00unlon.sgrg3cc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fumaimon-healthsalute%2F11718210-06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fumaimon-healthsalute%2Fi%2F10011177%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 滋賀県 平井商店 浅茅生 純米吟醸うち呑み酒（うち呑み純米吟醸酒）720ml×1ケース（全12本） 送料無料 — 19776円 — うまいもん屋 美美健康サルーテ
   https://hb.afl.rakuten.co.jp/hgc/g00unlon.sgrg2ac1.g00unlon.sgrg3cc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fumaimon-healthsalute%2F11718210%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fumaimon-healthsalute%2Fi%2F10001408%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 滋賀県 平井商店 浅茅生 純米吟醸うち呑み酒（うち呑み純米吟醸酒）720ml×5本セット 送料無料 — 8765円 — うまいもん屋 美美健康サルーテ
+  https://hb.afl.rakuten.co.jp/hgc/g00unlon.sgrg2ac1.g00unlon.sgrg3cc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fumaimon-healthsalute%2F11718210-05%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fumaimon-healthsalute%2Fi%2F10011018%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 滋賀県 平井商店 浅茅生 純米吟醸うち呑み酒（うち呑み純米吟醸酒）720ml×3本セット 送料無料 — 5619円 — うまいもん屋 美美健康サルーテ
   https://hb.afl.rakuten.co.jp/hgc/g00unlon.sgrg2ac1.g00unlon.sgrg3cc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fumaimon-healthsalute%2F11718210-03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fumaimon-healthsalute%2Fi%2F10011876%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 滋賀県 平井商店 浅茅生 純米吟醸うち呑み酒（うち呑み純米吟醸酒）720ml×1ケース（全12本） 送料無料 — 19776円 — 近江うまいもん屋
   https://hb.afl.rakuten.co.jp/hgc/g00rthyn.sgrg2af6.g00rthyn.sgrg3a08/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fumaimon-oumi%2F11718210%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fumaimon-oumi%2Fi%2F10020556%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [reject] 滋賀県 平井商店 浅茅生 純米吟醸うち呑み酒（うち呑み純米吟醸酒）720ml×5本セット 送料無料 — 8765円 — うまいもん屋 美美健康サルーテ
-  https://hb.afl.rakuten.co.jp/hgc/g00unlon.sgrg2ac1.g00unlon.sgrg3cc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fumaimon-healthsalute%2F11718210-05%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fumaimon-healthsalute%2Fi%2F10011018%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [reject] 滋賀県 平井商店 浅茅生 純米吟醸うち呑み酒（うち呑み純米吟醸酒）720ml×1ケース（全12本） 送料無料 — 19776円 — うまいもん屋業務用プロマーケット
   https://hb.afl.rakuten.co.jp/hgc/g00usz3n.sgrg209c.g00usz3n.sgrg306b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fumaimon-gyoumupro%2F11718210%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fumaimon-gyoumupro%2Fi%2F10000043%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
@@ -350,14 +441,14 @@
 
 - [needs_review] 日本酒 純米大吟醸 桜酵母 雄町 岡山県産雄町100% 勲碧 くんぺき 720ml 1800ml 愛知 地酒 五条川桜 天然酵母 酒米 お酒 酒 ギフト プレゼント 贈答 お歳暮 御年賀 お祝い 誕生日 父の日 お正月 オマチスト — 2970円 — グランスック
   https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F4507221%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000004%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 日本酒 純米吟醸 氷温熟成酒 原酒 720ml 1800ml ギフト プレゼント 勲碧 蔵元直送 酒 お酒 敬老の日 お礼 お祝い 内祝い お父さん 誕生日 父の日 還暦祝い 退職祝 愛知 地酒 熟成酒 旨味 晩酌 贈り物 食中酒 — 1870円 — グランスック
-  https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F5107201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000006%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 【女性が選ぶ美酒コンクール金賞受賞】日本酒 純米吟醸 夢吟香 無濾過原酒 720ml 1800ml ギフト プレゼント 勲碧 蔵元直送 酒 お酒 敬老の日 お礼 お祝い 内祝い お父さん 誕生日 父の日 還暦祝い 退職祝 愛知 地酒 華やかな香り 贈り物 辛口 甘口 — 1980円 — グランスック
   https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F5507201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000007%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [needs_review] 【金賞受賞】日本酒 特別純米酒 720ml 1800ml ギフト プレゼント 勲碧 蔵元直送 酒 お酒 敬老の日 お礼 お祝い 内祝い お父さん 誕生日 父の日 還暦祝い 退職祝 成人祝 愛知 地酒 食中酒 晩酌 贈り物 冷酒 熱燗 定番酒 名入れ — 1540円 — グランスック
-  https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F1107201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000011%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 華やかな吟醸香とキレのある味わい｜純米大吟醸 山田錦 無濾過原酒 720ml・1800ml｜愛知 勲碧酒造 蔵元直送 食中酒 ギフトにもおすすめ — 2970円 — グランスック
   https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F1907214%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000003%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 【金賞受賞】日本酒 特別純米酒 720ml 1800ml ギフト プレゼント 勲碧 蔵元直送 酒 お酒 敬老の日 お礼 お祝い 内祝い お父さん 誕生日 父の日 還暦祝い 退職祝 成人祝 愛知 地酒 食中酒 晩酌 贈り物 冷酒 熱燗 定番酒 名入れ — 1540円 — グランスック
+  https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F1107201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000011%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [needs_review] 日本酒 純米吟醸 氷温熟成酒 原酒 720ml 1800ml ギフト プレゼント 勲碧 蔵元直送 酒 お酒 敬老の日 お礼 お祝い 内祝い お父さん 誕生日 父の日 還暦祝い 退職祝 愛知 地酒 熟成酒 旨味 晩酌 贈り物 食中酒 — 1870円 — グランスック
+  https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F5107201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000006%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 日本酒 純米大吟醸 斗瓶雫酒 斗瓶取り 山田錦 雫取り しずく酒 720ml 1800ml 勲碧 くんぺき 愛知 地酒 お酒 酒 高級 ギフト プレゼント 贈答 お歳暮 御年賀 お祝い 還暦祝い 記念日 桐箱入 高級 古希 喜寿 退職祝い 結婚記念日 — 7330円 — グランスック
   https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F0207201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000010%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 【2026ミラノ酒チャレンジ金賞受賞】 日本酒 純米大吟醸 杜氏渾身ノ酒 720ml 1800ml 山田錦100% ギフト プレゼント 高級 勲碧 蔵元直送 酒 お酒 敬老の日 お礼 お祝い 内祝い お父さん 誕生日 父の日 還暦祝い 退職祝 愛知 地酒 山田錦 贈答用 食中酒 — 5230円 — グランスック
@@ -375,16 +466,16 @@
   https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F4507221%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000004%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 【2026ミラノ酒チャレンジ金賞受賞】 日本酒 純米大吟醸 杜氏渾身ノ酒 720ml 1800ml 山田錦100% ギフト プレゼント 高級 勲碧 蔵元直送 酒 お酒 敬老の日 お礼 お祝い 内祝い お父さん 誕生日 父の日 還暦祝い 退職祝 愛知 地酒 山田錦 贈答用 食中酒 — 5230円 — グランスック
   https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F1707201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000001%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
-- [reject] 【ふるさと納税】 酒 大吟醸酒 勲碧 大吟醸 山田錦 勲碧 特別純米酒 720ml 各1本 計2本 [勲碧酒造 愛知県 江南市 ko23btu470005] 720ml 1800ml 四合瓶 特産 地酒 辛口 やや辛口 晩酌 米 酒 蔵 大吟醸酒 純米 純米酒 ご当地 — 20000円 — 愛知県江南市
-  https://hb.afl.rakuten.co.jp/hgc/g00uhujn.sgrg24c8.g00uhujn.sgrg3f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff232173-konan%2F179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff232173-konan%2Fi%2F10000188%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 日本酒 純米大吟醸 斗瓶雫酒 斗瓶取り 山田錦 雫取り しずく酒 720ml 1800ml 勲碧 くんぺき 愛知 地酒 お酒 酒 高級 ギフト プレゼント 贈答 お歳暮 御年賀 お祝い 還暦祝い 記念日 桐箱入 高級 古希 喜寿 退職祝い 結婚記念日 — 7330円 — グランスック
   https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F0207201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000010%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 華やかな吟醸香とキレのある味わい｜純米大吟醸 山田錦 無濾過原酒 720ml・1800ml｜愛知 勲碧酒造 蔵元直送 食中酒 ギフトにもおすすめ — 2970円 — グランスック
   https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F1907214%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000003%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
+- [reject] 【ふるさと納税】 酒 大吟醸酒 勲碧 大吟醸 山田錦 勲碧 特別純米酒 720ml 各1本 計2本 [勲碧酒造 愛知県 江南市 ko23btu470005] 720ml 1800ml 四合瓶 特産 地酒 辛口 やや辛口 晩酌 米 酒 蔵 大吟醸酒 純米 純米酒 ご当地 — 20000円 — 愛知県江南市
+  https://hb.afl.rakuten.co.jp/hgc/g00uhujn.sgrg24c8.g00uhujn.sgrg3f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff232173-konan%2F179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff232173-konan%2Fi%2F10000188%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 - [needs_review] 日本酒 勲碧 (くんぺき) 純米大吟醸 夢吟香 桜酵母 720ml/1800ml 愛知 地酒 蔵元直送 [ 愛知県産酒米 華やかな香り 天然酵母 ] — 6230円 — グランスック
   https://hb.afl.rakuten.co.jp/hgc/g00uq4ln.sgrg2d27.g00uq4ln.sgrg339d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrandsuk%2F4907211%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrandsuk%2Fi%2F10000012%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65
 
-## API候補ゼロ (42銘柄)
+## API候補ゼロ (41銘柄)
 
 2026-08-02の再検索でも候補が1件も返らなかった銘柄です。楽天非掲載の可能性がありますが、検索語が厳密すぎる可能性もあります。
 
@@ -416,7 +507,6 @@
 - 男山 上撰 (hokkaido-otokoyama-josen-honjozo)
 - 玉川 自然仕込 本醸造(山廃) (kyoto-tamagawa-shizenshikomi-yamahai)
 - 竹鶴 生酛純米 (hiroshima-taketsuru-kimoto-junmai)
-- 十六代九郎右衛門 生もと仕込み純米 (nagano-kurouemon-kimoto-junmai)
 - 達磨正宗 二十年古酒 (gifu-darumamasamune-nijunen-koshu)
 - 出羽ノ雪 本醸造 (yamagata-dewanoyuki-honjozo)
 - 奥能登 生酛純米 (ishikawa-okunoto-kimoto-junmai)
