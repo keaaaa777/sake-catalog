@@ -106,6 +106,105 @@
       "reviewCount": 1,
       "availability": 1,
       "fetchedAt": "2026-12-20T15:04:22.807Z"
+    },
+    "kikuyoi-tokubetsu-junmai": {
+      "shopName": "酒専門店 知多繁 楽天市場店",
+      "itemName": "喜久醉 特別純米 720ml",
+      "itemPrice": 1925,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qk4sn.sgrg20c2.g00qk4sn.sgrg35f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-chitashige%2F8098810-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-chitashige%2Fi%2F10000163%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-chitashige/cabinet/kozaemon-kikuyoi/img55656132.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T15:17:18.074Z"
+    },
+    "shinomine-junmai-yamadanishiki-chokara-muroka-namazake": {
+      "shopName": "米惣よしむら 楽天市場店",
+      "itemName": "篠峯 純米 山田錦 超辛 無濾過生酒 720ml（要冷蔵）",
+      "itemPrice": 2108,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00riexn.sgrg2ad3.g00riexn.sgrg3e65/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-komesou%2Fshinomine_14665_720%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-komesou%2Fi%2F10000340%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-komesou/cabinet/shohin01/shohin_sake/chiyosyuzou/img62419858.jpg?_ex=128x128",
+      "reviewAverage": 5,
+      "reviewCount": 4,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T15:17:18.074Z"
+    },
+    "yamagatamasamune-junmai-ginjo-omachi": {
+      "shopName": "丸石酒店",
+      "itemName": "山形正宗 純米吟醸 雄町 720ml（要冷蔵）",
+      "itemPrice": 2200,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1s3n.sgrg25e7.g00q1s3n.sgrg35b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruishi%2F10007228%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaruishi%2Fi%2F10007228%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/maruishi/cabinet/imgrc0080253825.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T15:17:18.074Z"
+    },
+    "niigata-brewery-265-daiginjo-2nd": {
+      "shopName": "長岡市公式ショップ丸ごとながおか",
+      "itemName": "越の鶴 鑑評会出品酒 大吟醸 720ml",
+      "itemPrice": 6300,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ubnin.sgrg2251.g00ubnin.sgrg303b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnagaokashi%2F105801%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnagaokashi%2Fi%2F10000572%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_gold/nagaokashi/item/105801.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T15:17:18.074Z"
+    },
+    "hanaizumi-roman-junmai-ginjo": {
+      "shopName": "e−Wine",
+      "itemName": "ロ万 純米吟醸 一回火入れ 720ml",
+      "itemPrice": 1995,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00plejn.sgrg2171.g00plejn.sgrg3b6f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-wine%2Few056%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-wine%2Fi%2F10018102%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-wine/cabinet/jizake/saket/ew056.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T15:17:18.074Z"
+    },
+    "harushika-chokarakuchi-junmai": {
+      "shopName": "世界のお酒ニューヨーク",
+      "itemName": "春鹿 純米 超辛口 720ml",
+      "itemPrice": 1714,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sqrun.sgrg2af7.g00sqrun.sgrg3da0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnewyork001%2F101000720531%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnewyork001%2Fi%2F10006332%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/newyork001/cabinet/shouhin/nihonshu101_9/101000720531.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T15:17:18.074Z"
+    },
+    "kubota-manju-junmai-daiginjo": {
+      "shopName": "ビッグリカーズ",
+      "itemName": "久保田 萬寿 純米大吟醸 化粧箱付き 720ml",
+      "itemPrice": 4580,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q6bhn.sgrg24c0.g00q6bhn.sgrg3257/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-liquors%2F1495768%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fb-liquors%2Fi%2F10000231%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/b-liquors/cabinet/ykyotu/1495768_2006k.jpg?_ex=128x128",
+      "reviewAverage": 4.82,
+      "reviewCount": 17,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T22:32:03.218Z"
+    },
+    "ibaraki-brewery-247-junmai-ginjo-2nd": {
+      "shopName": "酒の倉之助",
+      "itemName": "男女川 しぼりたて 純米吟醸 無濾過瓶火入れ 箱入り 720ml",
+      "itemPrice": 2310,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ptqon.sgrg289f.g00ptqon.sgrg3827/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkuranosuke%2F1262%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkuranosuke%2Fi%2F10006860%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/kuranosuke/cabinet/62/1262_1.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T22:32:03.218Z"
+    },
+    "saitama-brewery-287-daiginjo-2nd": {
+      "shopName": "産直お取り寄せNセレクト",
+      "itemName": "帝松 超特選 鑑評会出品 大吟醸原酒 桐箱入 720ml",
+      "itemPrice": 7700,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ska5n.sgrg293e.g00ska5n.sgrg38a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponselect%2Fs05250004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponselect%2Fi%2F10010799%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/nipponselect/cabinet/item/s05/s05250004.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-20T22:32:03.218Z"
     }
   }
 }

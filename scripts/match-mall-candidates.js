@@ -19,6 +19,8 @@ const path = require('path')
 const { rakutenProductKey, carryForwardRakutenOffers, recordRakutenStockouts } = require('./lib/rakuten-offer-retention')
 
 const DATA_DIR = path.join(__dirname, '..', 'data')
+const { KUROMATSU_SLUG, isReviewedKuromatsu900 } = require('./lib/rakuten-search-policy')
+
 const CACHE_DIR = path.join(DATA_DIR, 'cache')
 const REVIEW_DIR = path.join(__dirname, '..', 'review')
 
@@ -82,7 +84,7 @@ const REVIEWED_SELECTIONS = {
 const CASE_PACK = /[×xX✕*]\s*\d*\s*ケース|(?:720|1800)\s*ml\s*(?:[×xX✕*]\s*)?(?:[2-9]|\d{2,})\s*本(?!\s*(?:まで|同梱))/i
 const RAKUTEN_ONLY_REJECT_PATTERN = /ふるさと納税|返礼品|寄附|(^|[^\d])(180|200|300|500)\s*ml/i
 
-function judge(sakeName, candidate, mall) {
+function judge(sakeName, candidate, mall, slug) {
   if (!candidate || !candidate.itemName) return 'reject'
   const name = candidate.itemName
   // 商品名では「総乃寒菊」が「寒菊」と略記される。後続の商品名まで
@@ -93,6 +95,11 @@ function judge(sakeName, candidate, mall) {
   if (REJECT_KEYWORDS.some((kw) => name.includes(kw))) return 'reject'
   if (MULTI_PACK_PATTERN.test(name)) return 'reject'
   if (mall === 'rakuten' && (RAKUTEN_ONLY_REJECT_PATTERN.test(name) || CASE_PACK.test(name.normalize('NFKC')))) return 'reject'
+  if (mall === 'rakuten' && slug === KUROMATSU_SLUG) {
+    return isReviewedKuromatsu900(candidate) && candidate.availability === 1
+      && Number.isInteger(candidate.itemPrice) && candidate.itemPrice > 0
+      ? 'adopt' : 'needs_review'
+  }
   if (!isKankikuIdentity && !sakeNameVariants.some((variant) => name.includes(variant))) return 'needs_review'
   if (!CAPACITY_PATTERN.test(name)) return 'needs_review'
   if (mall === 'rakuten') {
@@ -135,7 +142,7 @@ function main() {
     const sake = sakeBySlug.get(slug)
     if (!sake) continue
 
-    const judged = (entry.candidates || []).map((c) => ({ ...c, verdict: judge(entry.name, c, mall) }))
+    const judged = (entry.candidates || []).map((c) => ({ ...c, verdict: judge(entry.name, c, mall, slug) }))
     let adopted = judged
       .filter((c) => c.verdict === 'adopt')
       .sort((a, b) => (a.itemPrice ?? Infinity) - (b.itemPrice ?? Infinity))
