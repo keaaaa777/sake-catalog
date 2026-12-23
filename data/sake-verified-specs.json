@@ -223,5 +223,183 @@
       "type": "official-product",
       "checkedAt": "2026-12-23"
     }
+  },
+  "sogen-notonokuni-junmai": {
+    "specs": {
+      "polishing": 65,
+      "rice": "山田錦",
+      "abv": 15
+    },
+    "description": "石川県珠洲市の宗玄酒造が造る純米酒「能登乃国」。蔵元の案内では、原料米は兵庫県産特A地区の山田錦100%、精米歩合65%、アルコール度15度。上品な口当たりとなめらかな喉ごしが調和した酒とされ、冷やから熱燗まで幅広い温度で楽しめます。",
+    "source": {
+      "title": "宗玄酒造「能登乃国 純米酒」",
+      "url": "http://www.sougen-shuzou.com/saketop.html",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "kuroushi-junmai": {
+    "specs": {
+      "polishing": 60,
+      "rice": "山田錦・酒造好適米",
+      "yeast": "協会901号",
+      "smv": 5,
+      "acid": 1.5
+    },
+    "description": "和歌山県の名手酒造店が造る純米酒「黒牛」。蔵元の商品一覧では、精米歩合は麹米55%・掛米60%、使用米は山田錦と酒造好適米、アルコール分15度以上16度未満、日本酒度+5.0、酸度1.5(いずれも目標値)、酵母は協会901号。やわらかい香りで米の旨みを引き出した旨口の食中酒とされ、冷やしてからぬる燗まで楽しめます。",
+    "source": {
+      "title": "名手酒造店「商品一覧」純米酒 黒牛",
+      "url": "https://kuroushi.co.jp/products/general",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "okihomare-junmai-ginjo": {
+    "specs": {
+      "polishing": 55,
+      "rice": "山田錦",
+      "abv": 15,
+      "smv": 6,
+      "acid": 1.7
+    },
+    "description": "島根県隠岐の島町の隠岐酒造が造る純米吟醸酒。蔵元の商品ページでは、原材料は米(国産)と米麹(国産米)、使用米は山田錦、精米歩合55%、アルコール分15度、日本酒度+6、酸度1.7。日本酒度はプラス寄りで、すっきりとした辛口寄りの数値です。",
+    "source": {
+      "title": "隠岐酒造「隠岐誉 純米吟醸 720ml」",
+      "url": "https://okishuzou.com/item/126/",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "koikawa-junmai": {
+    "specs": {
+      "polishing": 60,
+      "rice": "山形県産米",
+      "abv": 15
+    },
+    "description": "山形県庄内町の鯉川酒造が造る純米酒。蔵元の商品ページでは、酒別は純米酒、精米歩合60%、アルコール度15度、原料米は山形県産米。燗酒に力を入れる蔵の定番で、手頃な価格で日々の食事に合わせやすい一本として紹介されています。",
+    "source": {
+      "title": "鯉川酒造「純米 鯉川」",
+      "url": "https://sake-koikawa.jp/item/item_009/",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "kokuryu-icchorai-junmai-ginjo": {
+    "specs": {
+      "polishing": 55,
+      "rice": "五百万石",
+      "abv": 15.5,
+      "smv": 3
+    },
+    "description": "福井県の黒龍酒造が造る定番の純米吟醸酒「いっちょらい 純吟」。蔵元の商品ページでは、福井県産五百万石を55%まで精米、日本酒度+3.0、アルコール分15.5度。米本来の旨みを引き出しつつ爽やかな飲み心地を追求した酒とされ、冷やしてから熱燗まで幅広い温度が勧められています。",
+    "source": {
+      "title": "黒龍酒造「黒龍 いっちょらい 純吟」",
+      "url": "https://www.kokuryu.co.jp/ja/brew/kokuryu/icchorai-jungin",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "hakurosuishu-junmai-ginjo-tokusen": {
+    "specs": {
+      "polishing": 60,
+      "rice": "出羽きらり・酒造好適米",
+      "abv": 15.5
+    },
+    "description": "山形県鶴岡市羽黒町の竹の露酒造場が造る「純米吟醸 特撰 白露垂珠」。蔵元のラインナップでは、原料米は羽黒産の出羽きらり(蒸米)と羽黒産酒造好適米(掛米)、精米歩合60%、アルコール度15.5度。純米酒大賞2017金賞、ワイングラスでおいしい日本酒アワード金賞の受賞歴があり、綺麗ですっきりとした酒と紹介されています。",
+    "source": {
+      "title": "竹の露酒造場「白露垂珠 ラインナップ」",
+      "url": "https://www.takenotsuyu.com/%e7%ab%b9%e3%81%ae%e9%9c%b2%e5%95%86%e5%93%81%e4%b8%80%e8%a6%a7/%e7%99%bd%e9%9c%b2%e5%9e%82%e7%8f%a0%e5%95%86%e5%93%81%e4%b8%80%e8%a6%a7/",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "iwanoi-magokoro-junmai": {
+    "name": "磐乃井 純米酒 真心 白ラベル",
+    "specs": {
+      "polishing": 65,
+      "abv": 15,
+      "smv": 2
+    },
+    "description": "岩手県一関市の磐乃井酒造が造る純米酒「真心 白ラベル」。蔵元の案内では、アルコール度15度、日本酒度+2、精米歩合65%。同じ「真心」には純米吟醸(緑ラベル)や純米大吟醸(紺・紫ラベル)もあり、この白ラベルが純米酒にあたります。普段の食事に合わせやすい数値の一本です。",
+    "source": {
+      "title": "磐乃井酒造「いわのいの酒」純米酒 真心 白ラベル",
+      "url": "https://www.iwanoi.co.jp/sakeofiwanoi",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "mifuku-junmai-daiginjo-shotenjin": {
+    "specs": {
+      "polishing": 45,
+      "rice": "山田錦"
+    },
+    "description": "滋賀県甲賀市の美冨久酒造が造る純米大吟醸「昇天神」。蔵元の案内では、創業時の銘柄「昇天」を冠した酒で、山田錦を100%使用し、45%精白の米と米麹だけで醸造。2016年のロンドンサケチャレンジでゴールドメダルを受賞し、上品な吟醸香と米の旨み、ふくらみを持つ酒と紹介されています。",
+    "source": {
+      "title": "美冨久酒造「商品」純米大吟醸 昇天神",
+      "url": "https://mifuku.co.jp/products",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "fukukomachi-junmai-ginjo": {
+    "specs": {
+      "polishing": 55,
+      "rice": "酒造好適米",
+      "abv": 15.5,
+      "smv": 2.5
+    },
+    "description": "秋田県湯沢市の木村酒造が造る純米吟醸酒「福小町」。蔵元の案内では、原料米は酒造好適米、精米歩合55%、アルコール分15.5度、日本酒度+2.5。旨味と酸味が調和した飲み飽きしない味わいとされ、花冷え(約10℃)からぬる燗(約40℃)が勧められています。",
+    "source": {
+      "title": "木村酒造「商品一覧」福小町 純米吟醸",
+      "url": "https://www.fukukomachi.com/item/index.html",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "kokken-junmai": {
+    "name": "國権 純米酒",
+    "specs": {
+      "polishing": 60,
+      "rice": "山田錦・夢の香",
+      "abv": 15.5,
+      "smv": 2,
+      "acid": 1.3
+    },
+    "description": "福島県南会津町の国権酒造が造る「純米酒 國権」。蔵元の商品ページでは、原料米は麹米が山田錦、掛米が夢の香、精米歩合60%、アルコール分15.5%、日本酒度+2.0、酸度1.3、アミノ酸度1.2。料理との相性もよい純米酒と紹介されています。",
+    "source": {
+      "title": "国権酒造「純米酒 國権」",
+      "url": "https://kokken.co.jp/%e7%b4%94%e7%b1%b3%e9%85%92-%e5%9c%8b%e6%a8%a9/",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "minanogawa-junmai-daiginjo-fuvenshibori": {
+    "specs": {
+      "polishing": 50,
+      "rice": "山田錦",
+      "abv": 16.4,
+      "smv": 4,
+      "acid": 1.4
+    },
+    "description": "茨城県つくば市の稲葉酒造が造る「男女川 純米大吟醸 槽しぼり」。蔵元の商品ページでは、原料米は麹米・掛米とも兵庫県産山田錦、精米歩合50%、アルコール度数16.4%、日本酒度+4.0、酸度1.4、アミノ酸度1.1、甘辛はやや辛口とされています。",
+    "source": {
+      "title": "稲葉酒造「男女川 純米大吟醸 槽しぼり」",
+      "url": "https://www.minanogawa.jp/products/2",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "kisho-junmai-ginjo": {
+    "specs": {
+      "polishing": 50,
+      "rice": "五百万石"
+    },
+    "description": "東京都あきる野市の野崎酒造が造る純米吟醸酒「喜正」。蔵元の案内では、原料米は五百万石、精米歩合50%、アルコール度15〜16度。すっきりとした飲み心地とともに独特のよい香りが口いっぱいに広がる酒とされ、冷やで飲むことが勧められています。",
+    "source": {
+      "title": "野崎酒造「喜正 商品案内」純米吟醸",
+      "url": "http://www.kisho-sake.jp/item2.htm",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
   }
 }
