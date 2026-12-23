@@ -22,10 +22,17 @@ function presentSpecCount(sake: Sake): number {
   ).length
 }
 
+// scripts/generate-second-products.js が一括登録時に入れた定型の紹介文。
+// 公式情報で確認して data/sake-verified-specs.json に修正を入れると紹介文が置き換わり、対象外になる。
+const TEMPLATE_DESCRIPTION_MARKER = '蔵の看板銘柄とはまた違う個性'
+
 export function getSakeIndexability(sake: Sake): IndexabilityResult {
   const reasons: string[] = []
 
   if (sake.isRealData === false) reasons.push('not-real-data')
+  // 仮の値・定型文のページは中身の薄い重複ページになるため、公式情報で確認できるまで noindex にする
+  if (sake.specsEstimated) reasons.push('placeholder-specs')
+  if (sake.description.includes(TEMPLATE_DESCRIPTION_MARKER)) reasons.push('template-description')
   if (sake.description.trim().length < (LOOSE ? 60 : 100)) reasons.push('short-description')
   if (presentSpecCount(sake) < (LOOSE ? 2 : 3)) reasons.push('insufficient-specs')
   if (!LOOSE && (!sake.sources || sake.sources.length === 0)) reasons.push('missing-sources')
