@@ -193,5 +193,35 @@
       "type": "official-product",
       "checkedAt": "2026-12-21"
     }
+  },
+  "zuiyo-sohkun": {
+    "specs": {
+      "polishing": 58,
+      "rice": "吟のさと",
+      "abv": 16,
+      "smv": 4
+    },
+    "description": "熊本県の瑞鷹が造る純米吟醸酒。蔵元の案内では、原料米は吟のさと、精米歩合58%、アルコール分16度、日本酒度+4。辛口ながら米の旨みや甘みがほんのりと乗ったなめらかな口当たりと、華やかに広がる吟醸香が持ち味で、白身魚の刺身などあっさりした料理と合わせるとよいとされています。蔵元がすすめる飲み方は、ロック・冷やして・常温です。",
+    "source": {
+      "title": "瑞鷹株式会社「純米吟醸酒 崇薫」",
+      "url": "https://www.zuiyo.co.jp/products/nihonshu/291/",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
+  },
+  "niigata-echigozakura-honjozo": {
+    "name": "越後桜 普通酒",
+    "classification": "普通酒",
+    "specs": {
+      "polishing": 75,
+      "abv": 15
+    },
+    "description": "新潟県阿賀野市の越後桜酒造が造る普通酒。蔵元の案内では、原材料は米・米こうじ・醸造アルコールで、精米歩合75%、アルコール分15度、甘辛は辛口。飲みごたえのある味わいとキレのバランスがよく料理に合わせやすい酒で、冷や・常温・燗のいずれでも楽しめるとされています。",
+    "source": {
+      "title": "越後桜酒造株式会社「普通酒 越後桜」",
+      "url": "https://echigozakura.co.jp/echigo_futuushu.html",
+      "type": "official-product",
+      "checkedAt": "2026-12-23"
+    }
   }
 }

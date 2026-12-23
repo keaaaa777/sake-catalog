@@ -8,11 +8,19 @@ import { getClassificationSlug } from '@/lib/classification'
 type SakeSpecCorrection = { name?: string; classification?: string; specs: Sake['specs']; description: string; source: ContentSource }
 const verifiedSpecs = verifiedSakeSpecs as Readonly<Record<string, SakeSpecCorrection>>
 
+const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value))
+
 export const allSakes = (sakesJson as Sake[]).map((sake): Sake => {
   if (!Object.hasOwn(verifiedSpecs, sake.slug)) return sake
   const correction = verifiedSpecs[sake.slug]
+  // 甘辛は日本酒度から機械的に算出している(scripts/apply-real-sakes.js と同じ式)ため、
+  // 修正後の日本酒度が分かるときは合わせて計算し直す
+  const smv = correction.specs.smv
+  const sweetDry = typeof smv === 'number' ? clamp(Math.round(smv / 2), -3, 3) : sake.sweetDry
   return {
     ...sake,
+    sweetDry,
+    taste: typeof smv === 'number' ? { ...sake.taste, sweetness: clamp(3 - sweetDry, 1, 5) } : sake.taste,
     name: correction.name ?? sake.name,
     classification: correction.classification ?? sake.classification,
     specs: correction.specs,
