@@ -36,8 +36,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/about`, lastModified: TRUST_PAGES_UPDATED_AT, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${SITE_URL}/editorial-policy`, lastModified: TRUST_PAGES_UPDATED_AT, changeFrequency: 'yearly', priority: 0.4 },
     ...(CONTACT_EMAIL ? [{ url: `${SITE_URL}/corrections`, lastModified: TRUST_PAGES_UPDATED_AT, changeFrequency: 'yearly' as const, priority: 0.3 }] : []),
-    { url: `${SITE_URL}/disclosure`, changeFrequency: 'yearly', priority: 0.3 },
-    { url: `${SITE_URL}/privacy`, changeFrequency: 'yearly', priority: 0.3 },
   ]
 
   const scenePages: MetadataRoute.Sitemap = SCENE_IDS.filter((scene) =>
@@ -171,28 +169,35 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
+  // Phase 1 は日本語の主要ページに絞る。英語版・診断結果・規約系・ツール系は
+  // 新ホストでクロールされる量が限られる間はsitemapから外し、Phase 2 で戻す。
+  // (2026-12-23 時点で登録 26/154、英語43件はすべて未登録。noindex にはしない)
+  const secondaryPages: MetadataRoute.Sitemap = [
+    { url: `${SITE_URL}/compare`, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${SITE_URL}/data`, changeFrequency: 'weekly', priority: 0.6 },
+    { url: `${SITE_URL}/disclosure`, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${SITE_URL}/privacy`, changeFrequency: 'yearly', priority: 0.3 },
+    ...diagnosisResultPages,
+    ...enStaticPages,
+    ...enGuidePages,
+    ...enTypePages,
+    ...enPairingPages,
+    ...enScenePages,
+    ...enDiagnosisResultPages,
+  ]
+
   const allPages: MetadataRoute.Sitemap = [
     ...staticPages,
     { url: `${SITE_URL}/area`, changeFrequency: 'weekly', priority: 0.6 },
     { url: `${SITE_URL}/type`, changeFrequency: 'weekly', priority: 0.6 },
     { url: `${SITE_URL}/classification`, changeFrequency: 'weekly', priority: 0.6 },
-    { url: `${SITE_URL}/compare`, changeFrequency: 'monthly', priority: 0.5 },
-    { url: `${SITE_URL}/data`, changeFrequency: 'weekly', priority: 0.6 },
-    ...diagnosisResultPages,
-    ...(SITEMAP_PHASE >= 2 ? [...breweryPages, ...sakePages] : []),
     ...areaPages,
     ...typePages,
     ...pairingPages,
     ...classificationPages,
     ...scenePages,
     ...guidePages,
-    ...enStaticPages,
-    ...(SITEMAP_PHASE >= 2 ? enSakePages : []),
-    ...enGuidePages,
-    ...enTypePages,
-    ...enPairingPages,
-    ...enScenePages,
-    ...enDiagnosisResultPages,
+    ...(SITEMAP_PHASE >= 2 ? [...breweryPages, ...sakePages, ...secondaryPages, ...enSakePages] : []),
   ]
 
   // Keep important hub pages first, while including every eligible Phase 1 URL.
@@ -215,10 +220,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/guide/how-to-read-sake-label',
     '/guide/atsukan-guide',
     '/guide/gift-sake-by-price',
-    '/diagnosis/result/kaori-social',
-    '/data',
-    '/compare',
-    '/disclosure',
     '/editorial-policy',
     '/pairing/yakitori',
     '/type/kaori',
@@ -227,6 +228,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/area/tokyo',
     '/area/niigata',
     '/guide/sake-shelf-life',
+    '/guide/shokuzen-shokuchu-shokugo-sake-guide',
     '/guide/how-to-choose-sake-for-beginners',
   ]
   const pagesByPath = new Map<string, MetadataRoute.Sitemap[number]>()
