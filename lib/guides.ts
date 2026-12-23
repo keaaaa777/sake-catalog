@@ -742,3 +742,46 @@ const GUIDE_BACKLINKS: Map<string, GuideArticle[]> = (() => {
 export function getGuidesLinkingTo(path: string): GuideArticle[] {
   return GUIDE_BACKLINKS.get(path) ?? []
 }
+
+// 一覧ページのテーマに合うガイドを「関連ガイド記事」に固定で加える。
+// 本文からの被リンクだけでは、生酒・精米歩合・ラベルなど基礎ガイドへの導線が
+// ほとんどなかった(2026-12-23 のURL検査でガイド23本中19本が未登録)。
+const GINJO_GUIDES = ['gift-sake-by-price', 'sake-storage-guide']
+const JUNMAI_GUIDES = ['kimoto-yamahai-guide', 'atsukan-guide']
+const HONJOZO_GUIDES = ['atsukan-guide', 'sake-shelf-life']
+const CLASSIFICATION_BASE = ['sake-rice-polishing-guide', 'how-to-read-sake-label', 'nihonshu-do-guide']
+
+const FEATURED_GUIDES: Record<string, string[]> = {
+  '/classification/junmai-daiginjo': [...CLASSIFICATION_BASE, ...GINJO_GUIDES],
+  '/classification/daiginjo': [...CLASSIFICATION_BASE, ...GINJO_GUIDES],
+  '/classification/junmai-ginjo': [...CLASSIFICATION_BASE, ...GINJO_GUIDES],
+  '/classification/ginjo': [...CLASSIFICATION_BASE, ...GINJO_GUIDES],
+  '/classification/tokubetsu-junmai': [...CLASSIFICATION_BASE, ...JUNMAI_GUIDES],
+  '/classification/junmai': [...CLASSIFICATION_BASE, ...JUNMAI_GUIDES],
+  '/classification/tokubetsu-honjozo': [...CLASSIFICATION_BASE, ...HONJOZO_GUIDES],
+  '/classification/honjozo': [...CLASSIFICATION_BASE, ...HONJOZO_GUIDES],
+  '/classification/futsushu': [...CLASSIFICATION_BASE, ...HONJOZO_GUIDES],
+  '/area': ['how-to-read-sake-label', 'nama-namacho-namazume-sake-guide', 'kimoto-yamahai-guide', 'sake-tasting-comparison-guide'],
+  '/type/kaori': ['sake-rice-polishing-guide', 'junmai-ginjo-daiginjo-guide'],
+  '/type/sou': ['nihonshu-do-guide', 'nama-namacho-namazume-sake-guide'],
+  '/type/jun': ['kimoto-yamahai-guide', 'atsukan-guide'],
+  '/type/juku': ['sake-shelf-life', 'atsukan-guide'],
+  '/pairing/sashimi': ['sashimi-sake-guide'],
+  '/pairing/yakitori': ['yakitori-sake-pairing-guide'],
+  '/pairing/cheese': ['cheese-sake-pairing-guide'],
+  '/pairing/fried': ['shokuzen-shokuchu-shokugo-sake-guide'],
+  '/pairing/other': ['shokuzen-shokuchu-shokugo-sake-guide'],
+  '/scene/daily': ['solo-drinking-sake-guide', 'sake-storage-guide', 'sake-shelf-life'],
+  '/scene/gift': ['gift-sake-by-price', 'how-to-buy-sake-online-guide'],
+  '/scene/beginner': ['beginner-sake-10', 'how-to-choose-sake-for-beginners', 'sweet-low-alcohol-sake-for-women-guide'],
+  '/scene/special': ['gift-sake-by-price', 'sake-tasting-comparison-guide'],
+}
+
+/** 固定のガイドを先頭に置き、本文からの被リンクと重複なく合わせる */
+export function withFeaturedGuides(key: string, linked: GuideArticle[]): GuideArticle[] {
+  const featured = (FEATURED_GUIDES[key] ?? []).flatMap((slug) => {
+    const article = getGuideArticleBySlug(slug)
+    return article ? [article] : []
+  })
+  return Array.from(new Map([...featured, ...linked].map((g) => [g.slug, g])).values())
+}

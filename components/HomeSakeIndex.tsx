@@ -30,9 +30,12 @@ export default function HomeSakeIndex() {
   const scenes = SCENE_IDS.filter((id) => hasIndexable(getSakesByScene(id)))
   const pairings = PAIRING_CATEGORY_IDS.filter((id) => hasIndexable(getSakesByPairing(id)))
   const classifications = CLASSIFICATION_SLUG_IDS.filter((id) => hasIndexable(getSakesByClassificationSlug(id)))
-  const latestGuides = [...GUIDE_ARTICLES]
-    .sort((a, b) => (b.updatedAt ?? b.publishedAt).localeCompare(a.updatedAt ?? a.publishedAt))
-    .slice(0, 6)
+  const sortedGuides = [...GUIDE_ARTICLES].sort((a, b) =>
+    (b.updatedAt ?? b.publishedAt).localeCompare(a.updatedAt ?? a.publishedAt)
+  )
+  const latestGuides = sortedGuides.slice(0, 6)
+  // 残りの記事もタイトルだけ並べ、トップから全ガイドへ内部リンクを張る
+  const otherGuides = sortedGuides.slice(6)
 
   return (
     <section id="sake-index" className="sake-index" aria-labelledby="sake-index-title">
@@ -147,6 +150,15 @@ export default function HomeSakeIndex() {
               </li>
             ))}
           </ul>
+          {otherGuides.length > 0 && (
+            <ul className="sake-index__guide-list">
+              {otherGuides.map((guide) => (
+                <li key={guide.slug}>
+                  <Link href={`/guide/${guide.slug}`}>{guide.title}</Link>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
 
         <div className="sake-index__cta">

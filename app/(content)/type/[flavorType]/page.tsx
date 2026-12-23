@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation'
 import { getSakesByFlavorType } from '@/lib/data'
 import { FLAVOR_TYPES, FLAVOR_TYPE_IDS } from '@/lib/flavor'
 import { FlavorType } from '@/lib/types'
-import { getGuidesLinkingTo } from '@/lib/guides'
+import { getGuidesLinkingTo, withFeaturedGuides } from '@/lib/guides'
 import SakeFavoriteCard from '@/components/SakeFavoriteCard'
 import RelatedGuides from '@/components/RelatedGuides'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
@@ -36,7 +36,7 @@ export default async function TypePage(props: { params: Promise<{ flavorType: st
   if (!flavor) notFound()
 
   const sakes = getSakesByFlavorType(flavorType)
-  const relatedGuides = getGuidesLinkingTo(`/type/${flavorType}`)
+  const relatedGuides = withFeaturedGuides(`/type/${flavorType}`, getGuidesLinkingTo(`/type/${flavorType}`))
 
   return (
     <div className="mx-auto max-w-3xl">

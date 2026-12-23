@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getSakesByClassificationSlug } from '@/lib/data'
 import { CLASSIFICATIONS, CLASSIFICATION_SLUG_IDS } from '@/lib/classification'
-import { getGuidesLinkingTo } from '@/lib/guides'
+import { getGuidesLinkingTo, withFeaturedGuides } from '@/lib/guides'
 import SakeFavoriteCard from '@/components/SakeFavoriteCard'
 import RelatedGuides from '@/components/RelatedGuides'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
@@ -34,7 +34,10 @@ export default async function ClassificationPage(props: { params: Promise<{ slug
   if (!classification) notFound()
 
   const sakes = getSakesByClassificationSlug(params.slug)
-  const relatedGuides = getGuidesLinkingTo(`/classification/${params.slug}`)
+  const relatedGuides = withFeaturedGuides(
+    `/classification/${params.slug}`,
+    getGuidesLinkingTo(`/classification/${params.slug}`)
+  )
 
   return (
     <div className="mx-auto max-w-3xl">

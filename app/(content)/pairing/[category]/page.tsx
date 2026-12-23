@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getSakesByPairing } from '@/lib/data'
 import { PAIRING_CATEGORIES, PAIRING_CATEGORY_IDS } from '@/lib/pairing'
-import { getGuidesLinkingTo } from '@/lib/guides'
+import { getGuidesLinkingTo, withFeaturedGuides } from '@/lib/guides'
 import SakeFavoriteCard from '@/components/SakeFavoriteCard'
 import RelatedGuides from '@/components/RelatedGuides'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
@@ -34,7 +34,10 @@ export default async function PairingPage(props: { params: Promise<{ category: s
   if (!category) notFound()
 
   const sakes = getSakesByPairing(params.category)
-  const relatedGuides = getGuidesLinkingTo(`/pairing/${params.category}`)
+  const relatedGuides = withFeaturedGuides(
+    `/pairing/${params.category}`,
+    getGuidesLinkingTo(`/pairing/${params.category}`)
+  )
 
   return (
     <div className="mx-auto max-w-3xl">

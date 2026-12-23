@@ -1552,6 +1552,26 @@ body.panel-opened .search-selector {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+.sake-index__guide-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 32px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line-white);
+}
+.sake-index__guide-list a {
+  display: block;
+  padding: 4px 0 4px 16px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(244, 246, 243, 0.78);
+  transition: color 0.3s;
+}
+.sake-index__guide-list a:hover,
+.sake-index__guide-list a:focus-visible {
+  color: var(--gold-foil);
+}
 .sake-index__cta {
   display: flex;
   flex-wrap: wrap;
@@ -1576,7 +1596,8 @@ body.panel-opened .search-selector {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .sake-index__grid,
-  .sake-index__guides {
+  .sake-index__guides,
+  .sake-index__guide-list {
     grid-template-columns: 1fr;
   }
   .sake-index__grid {

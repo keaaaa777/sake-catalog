@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getSakesByPrefecture } from '@/lib/data'
 import { PREFECTURE_SLUGS } from '@/lib/types'
-import { getGuidesLinkingTo } from '@/lib/guides'
+import { getGuidesLinkingTo, withFeaturedGuides } from '@/lib/guides'
 import SakeFavoriteCard from '@/components/SakeFavoriteCard'
 import RelatedGuides from '@/components/RelatedGuides'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
@@ -82,13 +82,16 @@ export default async function AreaPage(props: { params: Promise<{ prefecture: st
   // 掲載銘柄が少ない県では平均値が偏るため、件数と内訳だけを見せる
   const showAverages = profile.sakeCount >= MIN_SAMPLE
 
-  const relatedGuides = Array.from(
-    new Map(
-      sakes
-        .flatMap((s) => getGuidesLinkingTo(`/sake/${s.slug}`))
-        .map((g) => [g.slug, g])
-    ).values()
-  ).slice(0, 5)
+  const relatedGuides = withFeaturedGuides(
+    '/area',
+    Array.from(
+      new Map(
+        sakes
+          .flatMap((s) => getGuidesLinkingTo(`/sake/${s.slug}`))
+          .map((g) => [g.slug, g])
+      ).values()
+    ).slice(0, 4)
+  )
 
   return (
     <div className="mx-auto max-w-3xl">

@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getSakesByScene } from '@/lib/data'
 import { SCENES, SCENE_IDS } from '@/lib/scenes'
-import { getGuidesLinkingTo } from '@/lib/guides'
+import { getGuidesLinkingTo, withFeaturedGuides } from '@/lib/guides'
 import SakeFavoriteCard from '@/components/SakeFavoriteCard'
 import RelatedGuides from '@/components/RelatedGuides'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
@@ -34,13 +34,16 @@ export default async function ScenePage(props: { params: Promise<{ scene: string
   if (!scene) notFound()
 
   const sakes = getSakesByScene(params.scene)
-  const relatedGuides = Array.from(
-    new Map(
-      sakes
-        .flatMap((s) => getGuidesLinkingTo(`/sake/${s.slug}`))
-        .map((g) => [g.slug, g])
-    ).values()
-  ).slice(0, 5)
+  const relatedGuides = withFeaturedGuides(
+    `/scene/${params.scene}`,
+    Array.from(
+      new Map(
+        sakes
+          .flatMap((s) => getGuidesLinkingTo(`/sake/${s.slug}`))
+          .map((g) => [g.slug, g])
+      ).values()
+    ).slice(0, 4)
+  )
 
   return (
     <div className="mx-auto max-w-3xl">
