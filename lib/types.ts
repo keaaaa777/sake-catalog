@@ -36,6 +36,8 @@ export interface Sake {
     smv?: number
     acid?: number
   }
+  /** 精米歩合・度数・日本酒度・酸度を公式情報で確認できていない(仮の値だった)銘柄。甘辛・香味は特定名称からの目安。 */
+  specsEstimated?: boolean
   servingTemp: string[]
   pairings: string[]
   scenes: string[]

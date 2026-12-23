@@ -162,6 +162,11 @@ export default async function EnSakeDetailPage(props: { params: Promise<{ slug: 
               <div><dt className="text-base" style={{ color: 'var(--mist)' }}>Acidity</dt><dd className="mt-1 text-xl font-semibold" style={{ color: 'var(--paper-white)' }}>{sake.specs.acid}</dd></div>
             )}
           </dl>
+          {sake.specsEstimated && (
+            <p className="mt-5 text-base leading-relaxed" style={{ color: 'var(--mist)' }}>
+              Rice polishing ratio, ABV, SMV and acidity are not listed because we have not yet confirmed them with the brewery&apos;s official information. Please check the label or the retailer&apos;s listing before buying.
+            </p>
+          )}
         </section>
 
         <section id="purchase" className="content-card" style={{ borderColor: 'rgba(201, 176, 106, 0.4)' }}>

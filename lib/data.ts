@@ -10,8 +10,35 @@ const verifiedSpecs = verifiedSakeSpecs as Readonly<Record<string, SakeSpecCorre
 
 const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value))
 
+// 一括登録時に、蔵元情報で数値を確認できなかった銘柄へ特定名称ごとの仮の値を入れていた
+// (scripts/generate-second-products.js の CLASSIFICATION_DEFAULTS と同じ値)。
+// 4項目すべてがこの仮の値と一致する銘柄は、数値を実データとして表示・集計しない。
+const PLACEHOLDER_SPECS: Readonly<Record<string, { polishing?: number; abv: number; smv: number; acid: number }>> = {
+  純米大吟醸: { polishing: 45, abv: 16.5, smv: 3, acid: 1.3 },
+  大吟醸: { polishing: 45, abv: 16.5, smv: 4, acid: 1.2 },
+  特別純米: { polishing: 58, abv: 15.5, smv: 3, acid: 1.4 },
+  純米吟醸: { polishing: 55, abv: 15.5, smv: 3, acid: 1.3 },
+  吟醸: { polishing: 55, abv: 15.5, smv: 4, acid: 1.2 },
+  特別本醸造: { polishing: 58, abv: 15.5, smv: 4, acid: 1.3 },
+  本醸造: { polishing: 65, abv: 15.5, smv: 4, acid: 1.3 },
+  純米: { polishing: 65, abv: 15.5, smv: 3, acid: 1.4 },
+  普通酒: { abv: 15.5, smv: 3, acid: 1.3 },
+}
+
+function hasPlaceholderSpecs(sake: Sake): boolean {
+  if (!Object.hasOwn(PLACEHOLDER_SPECS, sake.classification)) return false
+  const placeholder = PLACEHOLDER_SPECS[sake.classification]
+  const { polishing, abv, smv, acid } = sake.specs
+  return polishing === placeholder.polishing && abv === placeholder.abv && smv === placeholder.smv && acid === placeholder.acid
+}
+
 export const allSakes = (sakesJson as Sake[]).map((sake): Sake => {
-  if (!Object.hasOwn(verifiedSpecs, sake.slug)) return sake
+  if (!Object.hasOwn(verifiedSpecs, sake.slug)) {
+    if (!hasPlaceholderSpecs(sake)) return sake
+    // 甘辛・香味は診断で使うため残し、画面では「特定名称からの目安」と明記する
+    const { polishing: _polishing, abv: _abv, smv: _smv, acid: _acid, ...rest } = sake.specs
+    return { ...sake, specs: rest, specsEstimated: true }
+  }
   const correction = verifiedSpecs[sake.slug]
   // 甘辛は日本酒度から機械的に算出している(scripts/apply-real-sakes.js と同じ式)ため、
   // 修正後の日本酒度が分かるときは合わせて計算し直す

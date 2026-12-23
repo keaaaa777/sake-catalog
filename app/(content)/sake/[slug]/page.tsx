@@ -234,6 +234,12 @@ export default async function SakeDetailPage(props: { params: Promise<{ slug: st
             </div>
           </div>
 
+          {sake.specsEstimated && (
+            <p className="mb-5 text-base leading-relaxed" style={{ color: 'var(--mist)' }}>
+              この銘柄は日本酒度などを公式情報でまだ確認できていないため、甘辛・淡麗濃醇・香味は特定名称({sake.classification})からの目安です。
+            </p>
+          )}
+
           <div>
             <p className="mb-3 text-base" style={{ color: 'var(--mist)' }}>香味レーダー(5段階)</p>
             <div className="space-y-3">
@@ -278,6 +284,11 @@ export default async function SakeDetailPage(props: { params: Promise<{ slug: st
               <div><dt className="text-base" style={{ color: 'var(--mist)' }}>酸度</dt><dd className="mt-1 text-xl font-semibold" style={{ color: 'var(--paper-white)' }}>{sake.specs.acid}</dd></div>
             )}
           </dl>
+          {sake.specsEstimated && (
+            <p className="mt-5 text-base leading-relaxed" style={{ color: 'var(--mist)' }}>
+              精米歩合・アルコール度・日本酒度・酸度は、蔵元の公式情報で確認できていないため掲載していません(確認中)。購入前にはラベルや販売ページの表示をご確認ください。
+            </p>
+          )}
         </section>
 
         {/* 4. おすすめの飲み方 & 5. ペアリング */}

@@ -38,6 +38,8 @@ export interface ClassificationProfile {
   smvSplit: { plus: number; zero: number; minus: number }
   /** 表示基準の上限を超える精米歩合が登録されていて、集計から除いた銘柄数 */
   excludedPolishing: number
+  /** スペックを公式情報で確認できておらず(仮の値だった)、集計に含めていない銘柄数 */
+  estimatedSpecs: number
 }
 
 const numbers = (sakes: Sake[], pick: (s: Sake) => unknown) =>
@@ -58,5 +60,6 @@ export function getClassificationProfile(sakes: Sake[], maxPolishing?: number): 
       minus: smv.filter((v) => v < 0).length,
     },
     excludedPolishing: allPolishing.length - polishing.length,
+    estimatedSpecs: sakes.filter((s) => s.specsEstimated).length,
   }
 }

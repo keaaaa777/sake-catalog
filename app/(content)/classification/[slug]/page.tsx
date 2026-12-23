@@ -148,7 +148,7 @@ export default async function ClassificationPage(props: { params: Promise<{ slug
         </section>
       )}
 
-      {profile.sakeCount > 0 && (
+      {(profile.polishing.median !== null || profile.smv.median !== null || profile.abv.median !== null) && (
         <section className="content-card mb-8">
           <div className="panel-header">
             <h2 className="panel-header__title">掲載銘柄のデータで見る{classification.label}</h2>
@@ -188,7 +188,8 @@ export default async function ClassificationPage(props: { params: Promise<{ slug
             )}
           </div>
           <p className="mt-4 text-xs leading-relaxed" style={{ color: 'var(--mist)' }}>
-            {`数値は当サイトの掲載銘柄のうち、蔵元の公式情報などで確認できたものから算出しています。${classification.label}全体の統計ではありません。`}
+            {`数値は当サイトの掲載銘柄のうち、蔵元の公式情報などをもとに登録した値から算出しています。${classification.label}全体の統計ではありません。`}
+            {profile.estimatedSpecs > 0 ? `スペックを公式情報でまだ確認できていない${profile.estimatedSpecs}銘柄は集計に含めていません。` : ''}
             {profile.excludedPolishing > 0 ? `表示基準の上限を超える精米歩合が登録されている${profile.excludedPolishing}銘柄は、確認中のため集計から除いています。` : ''}
           </p>
         </section>
