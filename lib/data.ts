@@ -5,7 +5,8 @@ import { Sake, Brewery, FlavorType, ContentSource } from '@/lib/types'
 import { getClassificationSlug } from '@/lib/classification'
 
 // Keep sourced editorial corrections separate from the automated catalog payload.
-type SakeSpecCorrection = { name?: string; classification?: string; specs: Sake['specs']; description: string; source: ContentSource }
+// specs を省略した修正は、商品を特定できないが紹介文の誤りだけを直したい場合に使う(数値は元のまま扱う)
+type SakeSpecCorrection = { name?: string; classification?: string; specs?: Sake['specs']; description: string; source: ContentSource }
 const verifiedSpecs = verifiedSakeSpecs as Readonly<Record<string, SakeSpecCorrection>>
 
 const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value))
@@ -32,14 +33,25 @@ function hasPlaceholderSpecs(sake: Sake): boolean {
   return polishing === placeholder.polishing && abv === placeholder.abv && smv === placeholder.smv && acid === placeholder.acid
 }
 
+function withoutPlaceholderSpecs(sake: Sake): Sake {
+  if (!hasPlaceholderSpecs(sake)) return sake
+  // 甘辛・香味は診断で使うため残し、画面では「特定名称からの目安」と明記する
+  const { polishing: _polishing, abv: _abv, smv: _smv, acid: _acid, ...rest } = sake.specs
+  return { ...sake, specs: rest, specsEstimated: true }
+}
+
 export const allSakes = (sakesJson as Sake[]).map((sake): Sake => {
-  if (!Object.hasOwn(verifiedSpecs, sake.slug)) {
-    if (!hasPlaceholderSpecs(sake)) return sake
-    // 甘辛・香味は診断で使うため残し、画面では「特定名称からの目安」と明記する
-    const { polishing: _polishing, abv: _abv, smv: _smv, acid: _acid, ...rest } = sake.specs
-    return { ...sake, specs: rest, specsEstimated: true }
-  }
+  if (!Object.hasOwn(verifiedSpecs, sake.slug)) return withoutPlaceholderSpecs(sake)
   const correction = verifiedSpecs[sake.slug]
+  if (!correction.specs) {
+    return {
+      ...withoutPlaceholderSpecs(sake),
+      name: correction.name ?? sake.name,
+      description: correction.description,
+      sources: [correction.source, ...(sake.sources ?? [])],
+      lastReviewedAt: correction.source.checkedAt,
+    }
+  }
   // 甘辛は日本酒度から機械的に算出している(scripts/apply-real-sakes.js と同じ式)ため、
   // 修正後の日本酒度が分かるときは合わせて計算し直す
   const smv = correction.specs.smv

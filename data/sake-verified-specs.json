@@ -555,5 +555,43 @@
       "type": "official-product",
       "checkedAt": "2026-12-24"
     }
+  },
+  "ishikawa-brewery-212-junmai-daiginjo-2nd": {
+    "specs": {
+      "polishing": 40,
+      "rice": "山田錦",
+      "abv": 16
+    },
+    "description": "石川県珠洲市の宗玄酒造が造る純米大吟醸。蔵元の案内では、原料米は兵庫県産特A地区の山田錦100%、精米歩合40%、アルコール度16度。国際イベントの乾杯酒にも選ばれた酒とされ、食中酒としても合わせやすく、冷やから常温で楽しむことが勧められています。",
+    "source": {
+      "title": "宗玄酒造「純米大吟醸」",
+      "url": "http://www.sougen-shuzou.com/saketop.html",
+      "type": "official-product",
+      "checkedAt": "2026-12-24"
+    }
+  },
+  "sansyoraku-junmai": {
+    "specs": {
+      "polishing": 65,
+      "rice": "五百万石・富山県産酒造好適米",
+      "yeast": "協会7号",
+      "abv": 15
+    },
+    "description": "富山県南砺市五箇山の三笑楽酒造が造る純米酒。蔵元の商品ページでは、原料米は地元・南砺産の五百万石と富山県産酒造好適米、精米歩合65%、使用酵母は協会7号、アルコール度数15度。麹の豊かな香りと味わい、後味を引き締める程よい酸味が持ち味で、蔵の特徴がよく表れた酒と紹介されています。",
+    "source": {
+      "title": "三笑楽酒造「三笑楽 純米酒」",
+      "url": "http://www.sansyouraku.jp/products/cn5/product04.html",
+      "type": "official-product",
+      "checkedAt": "2026-12-24"
+    }
+  },
+  "miyakanbai-junmai-daiginjo": {
+    "description": "宮城県大崎市の寒梅酒造が造る「宮寒梅」の純米大吟醸。蔵元は自社田で酒米を育てる家族経営の小さな蔵で、「一杯で旨いお酒」を目指すと紹介しています。公式のラインナップには精米歩合や原料米の異なる純米大吟醸が複数あるため、購入時はラベルや販売ページで商品名と仕様をご確認ください。",
+    "source": {
+      "title": "寒梅酒造「宮寒梅」公式サイト",
+      "url": "http://miyakanbai.com/",
+      "type": "official-brewery",
+      "checkedAt": "2026-12-24"
+    }
   }
 }
