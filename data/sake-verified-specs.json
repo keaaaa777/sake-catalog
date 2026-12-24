@@ -593,5 +593,21 @@
       "type": "official-brewery",
       "checkedAt": "2026-12-24"
     }
+  },
+  "zao-junmai-daiginjo-noboriryu": {
+    "specs": {
+      "polishing": 45,
+      "rice": "美山錦",
+      "abv": 16,
+      "smv": 3,
+      "acid": 1.4
+    },
+    "description": "宮城県白石市の蔵王酒造が造る純米大吟醸「蔵王 昇り龍」。蔵元直営のオンラインショップでは、原料米は宮城県産美山錦100%、精米歩合45%、アルコール分16度、日本酒度+3、酸度1.4。上品な果実の香りと全体を包む旨みを持つ酒とされ、ラベルには仙台四大画家の一人・菊田伊洲が描いた昇り龍を使っています。常温や冷やが勧められています。",
+    "source": {
+      "title": "蔵王酒造 online shop「純米大吟醸 蔵王昇り龍 720ml」",
+      "url": "https://zaoshuzo-shop.com/items/6192306c9dbfee59467ee589",
+      "type": "official-product",
+      "checkedAt": "2026-12-24"
+    }
   }
 }

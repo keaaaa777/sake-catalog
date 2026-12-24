@@ -4623,17 +4623,9 @@
     "description": "全国新酒鑑評会金賞蔵数日本一の福島県にある蔵元。「一歩己」を醸す。",
     "imageUrl": "🏛️",
     "isRealData": true,
-    "sources": [
-      {
-        "title": "豊国酒造合資会社 公式サイト",
-        "url": "https://aizu-toyokuni.com/",
-        "type": "official-brewery",
-        "checkedAt": "2026-09-07"
-      }
-    ],
-    "verificationStatus": "supported",
-    "lastReviewedAt": "2026-09-07",
-    "websiteUrl": "https://aizu-toyokuni.com/"
+    "sources": [],
+    "verificationStatus": "unverified",
+    "lastReviewedAt": "2026-09-07"
   },
   {
     "id": "245",
