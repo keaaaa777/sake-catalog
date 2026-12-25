@@ -609,5 +609,14 @@
       "type": "official-product",
       "checkedAt": "2026-12-24"
     }
+  },
+  "fukushima-brewery-244-junmai-daiginjo-2nd": {
+    "description": "福島県石川郡古殿町の豊国酒造が醸す「一歩己」の純米大吟醸。酒販店の案内では、通常名の純米大吟醸は麹米に山田錦、掛米に美山錦を用いる夏の限定品です。青白橡・裏葉柳は別の商品なので、購入時はラベルと販売時期をご確認ください。現在の蔵元公式仕様を確認できていない数値は掲載していません。",
+    "source": {
+      "title": "岡崎酒店「一歩己 純米大吟醸 夏限定」",
+      "url": "https://sake-sake.biz/ibuki.html",
+      "type": "retailer",
+      "checkedAt": "2026-12-25"
+    }
   }
 }

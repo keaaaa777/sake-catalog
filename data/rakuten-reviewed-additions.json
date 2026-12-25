@@ -205,6 +205,50 @@
       "reviewCount": 0,
       "availability": 1,
       "fetchedAt": "2026-12-20T22:32:03.218Z"
+    },
+    "akita-brewery-270-junmai-2nd": {
+      "shopName": "秋田空港おみやげ広場あ・えーる",
+      "itemName": "木村酒造　純米　福小町　辛口　720ml",
+      "itemPrice": 1518,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sqzrn.sgrg230c.g00sqzrn.sgrg3cdb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fomiyageakita%2F4511499020470%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fomiyageakita%2Fi%2F10000069%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/omiyageakita/cabinet/08177508/4511499020470_3.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-25T02:01:24.402Z"
+    },
+    "akita-brewery-270-junmai-daiginjo-2nd": {
+      "shopName": "逸酒創伝 楽天市場店",
+      "itemName": "日本酒 福小町 純米大吟醸 720ml ※直送のため他メーカー商品と同梱不可 クリスマス ギフト お歳暮 ご進物 お年賀 冬ギフト",
+      "itemPrice": 6768,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rde1n.sgrg2ec7.g00rde1n.sgrg329e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fissyusouden%2F19117016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fissyusouden%2Fi%2F10004928%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/issyusouden/cabinet/2021_01/08/19117016.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-25T02:01:24.405Z"
+    },
+    "eisen-tokubetsu-junmai": {
+      "shopName": "開成屋",
+      "itemName": "栄川 特別純米酒 720ml 御年賀 母の日 父の日 お中元 御歳暮 プレゼント ギフト 敬老の日",
+      "itemPrice": 1362,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s2cpn.sgrg2501.g00s2cpn.sgrg3ad0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaiseiya%2F0621021%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaiseiya%2Fi%2F10000078%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaiseiya/cabinet/04231510/imgrc0064893084.jpg?_ex=128x128",
+      "reviewAverage": 3,
+      "reviewCount": 1,
+      "availability": 1,
+      "fetchedAt": "2026-12-25T02:01:24.405Z"
+    },
+    "niigata-echigozakura-honjozo": {
+      "shopName": "お酒の専門店ファースト",
+      "itemName": "【コスパ最高！晩酌にもってこい！】　越後桜　普通酒　1800ml",
+      "itemPrice": 1148,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tdy4n.sgrg2628.g00tdy4n.sgrg3b16/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffirst19782012%2F1000253%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffirst19782012%2Fi%2F10018514%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/first19782012/cabinet/item/nihonshu/nihonshu_1/1000253.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-25T02:01:24.405Z"
     }
   }
 }

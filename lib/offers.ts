@@ -3,7 +3,7 @@ import reviewedAdditions from '@/data/rakuten-reviewed-additions.json'
 import { includeReviewedRakutenOffer } from './rakuten-reviewed-additions.js'
 import { getPublishableRakutenOffers } from './rakuten-publishable-offers.js'
 export { isExcludedOffer } from './rakuten-publishable-offers.js'
-import { matchesRakutenOfferIdentity } from './rakuten-offer-identity.js'
+import { matchesVerifiedRakutenOffer } from './rakuten-offer-identity.js'
 
 // data/cache/sake-offers.json (scripts/match-mall-candidates.js が生成) を読み込み、
 // 銘柄ごとの楽天市場オファー(価格の安い順、最大3件)を返す。
@@ -52,7 +52,7 @@ export function getOfferImageUrl(slug: string): string | null {
   const data = loadCache()
   if (!data) return null
   const reviewed = hasReviewedOfferAddition(slug) ? reviewedAdditionsBySlug[slug] : undefined
-  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewed?.fetchedAt ?? reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems).find((o) => o.imageUrl && matchesRakutenOfferIdentity(slug, o.itemName))?.imageUrl ?? null
+  return includeReviewedRakutenOffer(data.offers[slug] || [], reviewed, reviewed?.fetchedAt ?? reviewedAdditions.reviewedAt, data.fetchedAt, Date.now(), data.unavailableItems).find((o) => o.imageUrl && matchesVerifiedRakutenOffer(slug, o))?.imageUrl ?? null
 }
 
 export function getOffersFetchedAt(): string | null {
