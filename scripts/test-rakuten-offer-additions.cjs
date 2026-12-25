@@ -118,3 +118,33 @@ test('newly reviewed variants reject a separate release or donation', () => {
   assert.equal(matchesRakutenOfferIdentity('harushika-chokarakuchi-junmai', '春鹿 純米吟醸 超辛口 生原酒 720ml'), false)
   assert.equal(matchesRakutenOfferIdentity('niigata-brewery-265-daiginjo-2nd', 'ふるさと納税 越の鶴 大吟醸 鑑評会出品酒 720ml'), false)
 })
+
+test('reviewed products survive only on their verified shop keys; reject sibling and stale redirects', () => {
+  const { getPublishableRakutenOffers } = require('../lib/rakuten-publishable-offers.js')
+  const { getRakutenOfferKey, resolveRakutenOfferUrl } = require('../lib/rakuten-offer-key.js')
+  const { requiresVerifiedVariant, matchesVerifiedRakutenOffer } = require('../lib/rakuten-offer-identity.js')
+  const cache = require('../data/cache/sake-offers.json')
+  const exact = [
+    ['akita-brewery-270-junmai-2nd', '/omiyageakita/4511499020470', 1518, 720, '/issyusouden/19117003'],
+    ['akita-brewery-270-junmai-daiginjo-2nd', '/issyusouden/19117016', 6768, 720, '/akitatokusan/10007017'],
+    ['eisen-tokubetsu-junmai', '/kaiseiya/0621021', 1362, 720, '/tokyo-shusui/3329072006'],
+    ['niigata-echigozakura-honjozo', '/first19782012/1000253', 1148, 1800, '/don-online01/20230206-029yz'],
+  ]
+  for (const [slug, key, price, capacity, wrong] of exact) {
+    const reviewed = offers[slug]
+    assert(requiresVerifiedVariant(slug))
+    assert.equal(getOfferCapacityMl(reviewed.itemName), capacity)
+    assert.equal(matchesVerifiedRakutenOffer(slug, reviewed), true)
+    assert.equal(matchesVerifiedRakutenOffer(slug, { ...reviewed, affiliateUrl: 'https://item.rakuten.co.jp/unreviewed/a/' }), false)
+    assert.equal(matchesVerifiedRakutenOffer(slug, { ...reviewed, itemName: reviewed.itemName + ' ×6本' }), false)
+    const valid = getPublishableRakutenOffers(slug, cache.offers[slug] ?? [], reviewed, reviewed.fetchedAt, cache.fetchedAt, Date.parse(reviewed.fetchedAt), cache.unavailableItems)
+    assert.deepEqual(valid.map(v => [getRakutenOfferKey(v.affiliateUrl), v.itemPrice]), [[key, price]])
+    assert.equal(resolveRakutenOfferUrl(valid, wrong), undefined)
+  }
+  const f = offers['akita-brewery-270-junmai-2nd']
+  assert.equal(matchesVerifiedRakutenOffer('akita-brewery-270-junmai-2nd', {...f, itemName: '福小町 純米吟醸 辛口 720ml'}), false)
+  const d = offers['akita-brewery-270-junmai-daiginjo-2nd']
+  for (const rice of ['百田40','秋田酒こまち','改良信交20']) assert.equal(matchesVerifiedRakutenOffer('akita-brewery-270-junmai-daiginjo-2nd', {...d,itemName:'福小町 純米大吟醸 '+rice+' 720ml'}),false)
+  const e = offers['niigata-echigozakura-honjozo']
+  assert.equal(matchesVerifiedRakutenOffer('niigata-echigozakura-honjozo', {...e,itemName:'越後桜 本醸造 1800ml'}),false)
+})

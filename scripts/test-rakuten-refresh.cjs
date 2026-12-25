@@ -65,3 +65,23 @@ test('searches the official 900ml size for Kuromatsu and only adopts the reviewe
     { itemPrice: 0 }, { affiliateUrl: tracked('other') }, { affiliateUrl: url },
   ]) assert.notEqual(check(patch), 'adopt')
 })
+
+test('editorial corrections search matching products and automatically adopt only reviewed exact stock', () => {
+  const { rakutenSearchKeyword } = require('./lib/rakuten-search-policy.js')
+  const { offers } = require('../data/rakuten-reviewed-additions.json')
+  const cases = [
+    ['akita-brewery-270-junmai-2nd', '福小町 純米 辛口 720ml'],
+    ['akita-brewery-270-junmai-daiginjo-2nd', '福小町 純米大吟醸 山田錦 720ml'],
+    ['eisen-tokubetsu-junmai', '栄川 特別純米 720ml'],
+    ['niigata-echigozakura-honjozo', '越後桜 普通酒 1800ml'],
+  ]
+  for (const [slug, query] of cases) {
+    const sake = { slug, name: '古い銘柄名', classification: '本醸造' }
+    const offer = offers[slug]
+    assert.equal(rakutenSearchKeyword(sake), query)
+    assert.equal(judge(sake.name, offer, 'rakuten', slug), 'adopt')
+    for (const patch of [{ availability: 0 }, { itemPrice: 0 }, { affiliateUrl: tracked('unverified') }, {itemName: offer.itemName+' 6本セット'}]) {
+      assert.notEqual(judge(sake.name, {...offer,...patch}, 'rakuten', slug),'adopt')
+    }
+  }
+})

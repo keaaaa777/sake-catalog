@@ -19,7 +19,7 @@ const path = require('path')
 const { rakutenProductKey, carryForwardRakutenOffers, recordRakutenStockouts } = require('./lib/rakuten-offer-retention')
 
 const DATA_DIR = path.join(__dirname, '..', 'data')
-const { KUROMATSU_SLUG, isReviewedKuromatsu900 } = require('./lib/rakuten-search-policy')
+const { KUROMATSU_SLUG, isReviewedKuromatsu900, hasReviewedRakutenProducts, matchesVerifiedRakutenOffer } = require('./lib/rakuten-search-policy')
 
 const CACHE_DIR = path.join(DATA_DIR, 'cache')
 const REVIEW_DIR = path.join(__dirname, '..', 'review')
@@ -97,6 +97,12 @@ function judge(sakeName, candidate, mall, slug) {
   if (mall === 'rakuten' && (RAKUTEN_ONLY_REJECT_PATTERN.test(name) || CASE_PACK.test(name.normalize('NFKC')))) return 'reject'
   if (mall === 'rakuten' && slug === KUROMATSU_SLUG) {
     return isReviewedKuromatsu900(candidate) && candidate.availability === 1
+      && Number.isInteger(candidate.itemPrice) && candidate.itemPrice > 0
+      ? 'adopt' : 'needs_review'
+  }
+  if (mall === 'rakuten' && hasReviewedRakutenProducts(slug)) {
+    return matchesVerifiedRakutenOffer(slug, candidate) && candidate.availability === 1
+      && rakutenProductKey(candidate.affiliateUrl, true)
       && Number.isInteger(candidate.itemPrice) && candidate.itemPrice > 0
       ? 'adopt' : 'needs_review'
   }
