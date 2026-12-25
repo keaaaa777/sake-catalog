@@ -85,3 +85,12 @@ test('editorial corrections search matching products and automatically adopt onl
     }
   }
 })
+
+test('Ibuki exact new listings remain in review until confirmed, including after a successful feed', () => {
+  const { rakutenSearchKeyword } = require('./lib/rakuten-search-policy.js')
+  const slug = 'fukushima-brewery-244-junmai-daiginjo-2nd'
+  assert.equal(rakutenSearchKeyword({slug,name:'一歩己 純米大吟醸',classification:'純米大吟醸'}),'一歩己 純米大吟醸 720ml')
+  const candidates = require('../data/cache/rakuten-candidates.json').results[slug].candidates
+  for (const candidate of candidates) assert.notEqual(judge('一歩己 純米大吟醸',candidate,'rakuten',slug),'adopt')
+  assert.notEqual(judge('一歩己 純米大吟醸',{...sample,itemName:'一歩己 純米大吟醸 720ml'},'rakuten',slug),'adopt')
+})

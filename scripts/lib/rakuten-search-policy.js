@@ -3,6 +3,7 @@ const { rakutenProductKey } = require('./rakuten-offer-retention')
 
 const { hasReviewedRakutenProducts, matchesVerifiedRakutenOffer } = require('../../lib/rakuten-offer-identity.js')
 const reviewedQueries = {
+  'fukushima-brewery-244-junmai-daiginjo-2nd': '一歩己 純米大吟醸 720ml',
   'akita-brewery-270-junmai-2nd': '福小町 純米 辛口 720ml',
   'akita-brewery-270-junmai-daiginjo-2nd': '福小町 純米大吟醸 山田錦 720ml',
   'eisen-tokubetsu-junmai': '栄川 特別純米 720ml',

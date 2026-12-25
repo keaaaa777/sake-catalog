@@ -148,3 +148,26 @@ test('reviewed products survive only on their verified shop keys; reject sibling
   const e = offers['niigata-echigozakura-honjozo']
   assert.equal(matchesVerifiedRakutenOffer('niigata-echigozakura-honjozo', {...e,itemName:'越後桜 本醸造 1800ml'}),false)
 })
+
+test('Ibuki plain summer release stays separate from named seasonal editions and missing listings', () => {
+  const { getPublishableRakutenOffers } = require('../lib/rakuten-publishable-offers.js')
+  const { resolveRakutenOfferUrl } = require('../lib/rakuten-offer-key.js')
+  const { requiresVerifiedVariant, matchesRakutenOfferIdentity, matchesVerifiedRakutenOffer } = require('../lib/rakuten-offer-identity.js')
+  const { isRakutenOfferUnavailable } = require('../lib/rakuten-offer-review.js')
+  const cache = require('../data/cache/sake-offers.json')
+  const slug = 'fukushima-brewery-244-junmai-daiginjo-2nd'
+  assert.equal(requiresVerifiedVariant(slug), true)
+  assert.equal(matchesRakutenOfferIdentity(slug, '一歩己 純米大吟醸 720ml'), true)
+  for (const edition of ['青白橡','裏葉柳','あおしろつるばみ','うらはやなぎ']) {
+    assert.equal(matchesRakutenOfferIdentity(slug,'一歩己 純米大吟醸 '+edition+' 720ml'),false)
+  }
+  const valid = getPublishableRakutenOffers(slug,cache.offers[slug],undefined,reviewedAt,cache.fetchedAt,Date.parse('2026-12-25T08:25Z'),cache.unavailableItems)
+  assert.deepEqual(valid, [])
+  for (const item of cache.offers[slug]) assert.equal(matchesVerifiedRakutenOffer(slug,item),false)
+  assert.equal(isRakutenOfferUnavailable('https://item.rakuten.co.jp/mighty-liquors/sa172109/'),true)
+  for (const wrong of ['/mighty-liquors/sa172106','/mighty-liquors/sa172109']) assert.equal(resolveRakutenOfferUrl(valid,wrong),undefined)
+  const spec = require('../data/sake-verified-specs.json')[slug]
+  assert(!spec.specs)
+  assert(spec.description.includes('夏の限定品'))
+  assert.equal(spec.source.type,'retailer')
+})
