@@ -1,6 +1,6 @@
 {
-  "sourceFetchedAt": "2026-12-20T20:54:05.392Z",
-  "count": 41,
+  "sourceFetchedAt": "2026-12-27T21:40:27.268Z",
+  "count": 40,
   "sakes": [
     {
       "id": "109",
@@ -49,12 +49,6 @@
       "slug": "shichihonyari-junmai-daiginjo",
       "name": "七本鎗 純米大吟醸 山田錦",
       "classification": "純米大吟醸"
-    },
-    {
-      "id": "325",
-      "slug": "kuromatsu-kenbishi",
-      "name": "黒松剣菱",
-      "classification": "本醸造"
     },
     {
       "id": "466",
