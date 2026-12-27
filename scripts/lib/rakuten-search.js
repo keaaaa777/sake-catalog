@@ -69,7 +69,20 @@ async function searchRakutenItems(keyword, { hits = 5, sort, page } = {}) {
   }
   const body = await res.json()
 
-  return (body.Items || []).map((item) => ({
+  // 公式の formatVersion=2 は items、実運用で受け取った従来形式は Items。
+  // 不明な形式を0件として扱うと、取得できていないのにキャッシュが新しくなる。
+  const keys = ['items', 'Items'].filter((key) =>
+    body && typeof body === 'object' && Object.hasOwn(body, key))
+  if (keys.length !== 1 || !Array.isArray(body[keys[0]])) {
+    throw new Error('楽天API応答の形式が不明です（items / Items の配列が必要）')
+  }
+  const items = body[keys[0]]
+  if (items.some((item) => !item || typeof item.itemName !== 'string' ||
+    !item.itemName.trim() || typeof item.itemUrl !== 'string' || !item.itemUrl.trim())) {
+    throw new Error('楽天API応答に商品名または商品URLがない候補があります')
+  }
+
+  return items.map((item) => ({
     itemName: item.itemName,
     itemPrice: item.itemPrice,
     affiliateUrl: item.affiliateUrl,

@@ -43,8 +43,17 @@ async function main() {
   // ここで止めてワークフローを失敗扱いにする(既存のデータは変更しない)
   const entries = Object.values(results)
   const failed = entries.filter((entry) => entry.error)
+  const nonempty = entries.filter((entry) => !entry.error && entry.candidates.length > 0)
+  const candidateCount = nonempty.reduce((sum, entry) => sum + entry.candidates.length, 0)
+  console.log(`取得集計: ${nonempty.length}/${entries.length}銘柄で候補あり、候補${candidateCount}件、失敗${failed.length}件`)
   if (failed.length > entries.length / 2) {
     console.error(`取得失敗が多いため中止します: ${failed.length}/${entries.length}件 (例: ${failed[0].error})`)
+    process.exit(1)
+  }
+
+  // 全銘柄ゼロは個別の検索ゼロと異なる。誤った新鮮さを公開しない。
+  if (nonempty.length === 0) {
+    console.error('全銘柄で候補0件のため中止します。応答形式・検索条件を確認してください。')
     process.exit(1)
   }
 
