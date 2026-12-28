@@ -1,4 +1,3 @@
-const { getOfferCapacityMl } = require('../../lib/rakuten-offer-capacity.js')
 const { rakutenProductKey } = require('./rakuten-offer-retention')
 
 const { hasReviewedRakutenProducts, matchesVerifiedRakutenOffer } = require('../../lib/rakuten-offer-identity.js')
@@ -20,12 +19,10 @@ function rakutenSearchKeyword(sake) {
     : `${sake.name} ${sake.classification} 720ml`
 }
 
-// 最初は確認済みの単品1商品だけを許可。未知の店舗・セット・別仕様は目視へ。
+// 直接照合済みの単品だけを許可。未確認の店舗・セットは目視へ。
 function isReviewedKuromatsu900(candidate) {
-  const name = candidate.itemName.normalize('NFKC')
-  return /^黒松\s*剣菱\s+900\s*ml\s*(?:瓶)?$/i.test(name.trim())
-    && getOfferCapacityMl(name) === 900
-    && rakutenProductKey(candidate.affiliateUrl, true) === '/primeliquars/570'
+  return Boolean(rakutenProductKey(candidate.affiliateUrl, true)
+    && matchesVerifiedRakutenOffer(KUROMATSU_SLUG, candidate))
 }
 
 module.exports = { KUROMATSU_SLUG, rakutenSearchKeyword, isReviewedKuromatsu900, hasReviewedRakutenProducts, matchesVerifiedRakutenOffer }

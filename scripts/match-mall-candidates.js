@@ -92,14 +92,17 @@ function judge(sakeName, candidate, mall, slug) {
   const sakeNameVariants = [sakeName, sakeName.replace(/^総乃/, '')]
   const isKankikuIdentity = sakeName === '総乃寒菊 純米大吟醸 Identity 総の舞50'
     && ['寒菊', '純米大吟醸', 'Identity', '総の舞50'].every((token) => name.includes(token))
-  if (REJECT_KEYWORDS.some((kw) => name.includes(kw))) return 'reject'
-  if (MULTI_PACK_PATTERN.test(name)) return 'reject'
-  if (mall === 'rakuten' && (RAKUTEN_ONLY_REJECT_PATTERN.test(name) || CASE_PACK.test(name.normalize('NFKC')))) return 'reject'
-  if (mall === 'rakuten' && slug === KUROMATSU_SLUG) {
-    return isReviewedKuromatsu900(candidate) && candidate.availability === 1
+  // An exact reviewed single-bottle SKU may carry gift-search keywords.
+  // No other SKU or changed title can bypass these generic rejection checks.
+  if (mall === 'rakuten' && slug === KUROMATSU_SLUG && isReviewedKuromatsu900(candidate)) {
+    return candidate.availability === 1
       && Number.isInteger(candidate.itemPrice) && candidate.itemPrice > 0
       ? 'adopt' : 'needs_review'
   }
+  if (REJECT_KEYWORDS.some((kw) => name.includes(kw))) return 'reject'
+  if (MULTI_PACK_PATTERN.test(name)) return 'reject'
+  if (mall === 'rakuten' && (RAKUTEN_ONLY_REJECT_PATTERN.test(name) || CASE_PACK.test(name.normalize('NFKC')))) return 'reject'
+  if (mall === 'rakuten' && slug === KUROMATSU_SLUG) return 'needs_review'
   if (mall === 'rakuten' && hasReviewedRakutenProducts(slug)) {
     return matchesVerifiedRakutenOffer(slug, candidate) && candidate.availability === 1
       && rakutenProductKey(candidate.affiliateUrl, true)

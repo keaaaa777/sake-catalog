@@ -171,3 +171,51 @@ test('Ibuki plain summer release stays separate from named seasonal editions and
   assert(spec.description.includes('夏の限定品'))
   assert.equal(spec.source.type,'retailer')
 })
+
+test('weekly Shino-mine 50% and other named variants cannot supply the unidentified 55% record', () => {
+  const slug = 'nara-brewery-307-junmai-ginjo-2nd'
+  const { getPublishableRakutenOffers } = require('../lib/rakuten-publishable-offers.js')
+  const { resolveRakutenOfferUrl } = require('../lib/rakuten-offer-key.js')
+  const { requiresVerifiedVariant, matchesVerifiedRakutenOffer } = require('../lib/rakuten-offer-identity.js')
+  const { judge } = require('./match-mall-candidates.js')
+  const cache = require('../data/cache/sake-offers.json')
+  const feed = require('../data/cache/rakuten-candidates.json')
+  assert.equal(requiresVerifiedVariant(slug), true)
+  const saved = cache.offers[slug] ?? []
+  const wrong = {itemName:'篠峯 純米吟醸 中取り生酒 五割磨き 720ml', itemPrice:2200, availability:1, affiliateUrl:'https://hb.afl.rakuten.co.jp/hgc/example/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmizusinsaketen%2F30100126%2F'}
+  for (const candidate of [wrong, ...feed.results[slug].candidates]) {
+    assert.equal(matchesVerifiedRakutenOffer(slug, candidate), false)
+    assert.notEqual(judge('篠峯 純米吟醸', candidate, 'rakuten', slug), 'adopt')
+  }
+  const valid = getPublishableRakutenOffers(slug, saved, undefined, reviewedAt, cache.fetchedAt, Date.parse('2026-12-28T08:30Z'), cache.unavailableItems)
+  assert.deepEqual(valid, [])
+  assert.equal(resolveRakutenOfferUrl(valid, '/mizusinsaketen/30100126'), undefined)
+})
+
+test('Kuromatsu 900ml: only directly checked single bottles with exact tracked keys qualify', () => {
+  const slug = 'kuromatsu-kenbishi'
+  const { judge } = require('./match-mall-candidates.js')
+  const { getPublishableRakutenOffers } = require('../lib/rakuten-publishable-offers.js')
+  const { getRakutenOfferKey } = require('../lib/rakuten-offer-key.js')
+  const { matchesVerifiedRakutenOffer } = require('../lib/rakuten-offer-identity.js')
+  const candidates = require('../data/cache/rakuten-candidates.json').results[slug].candidates
+  const reviewed = offers[slug]
+  assert.equal(reviewed.itemPrice, 1397)
+  const key = '/sake-shindobad/kuromatsu-kenbishi90'
+  assert.equal(getRakutenOfferKey(reviewed.affiliateUrl), key)
+  const actual = {...reviewed, itemName:'【ギフト対応可】 黒松剣菱 900ml 剣菱酒造 兵庫県 日本酒 お酒 ギフト プレゼント 飲み比べ 内祝い 誕生日 男性 女性 お歳暮 お年賀 冬ギフト'}
+  assert.equal(judge('黒松剣菱', actual, 'rakuten', slug), 'adopt')
+  for (const candidate of candidates.filter(c => getRakutenOfferKey(c.affiliateUrl) !== key)) {
+    if (getRakutenOfferKey(candidate.affiliateUrl) !== '/primeliquars/570') {
+      assert.notEqual(judge('黒松剣菱', candidate, 'rakuten', slug), 'adopt')
+    }
+  }
+  for (const suffix of ['2本','3本','6本','12本','ふるさと納税','極上','720ml','セット']) {
+    const bad = {...reviewed,itemName: reviewed.itemName + ' ' + suffix}
+    assert.equal(matchesVerifiedRakutenOffer(slug, bad), false)
+    assert.notEqual(judge('黒松剣菱', bad, 'rakuten', slug), 'adopt')
+  }
+  assert.notEqual(judge('黒松剣菱', {...actual,availability:0}, 'rakuten',slug),'adopt')
+  const valid = getPublishableRakutenOffers(slug, [], reviewed, reviewed.fetchedAt, '2026-12-27T21:40Z', Date.parse('2026-12-28T09:00Z'))
+  assert.deepEqual(valid, [reviewed])
+})
