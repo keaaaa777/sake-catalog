@@ -6,7 +6,8 @@ import { getClassificationSlug } from '@/lib/classification'
 
 // Keep sourced editorial corrections separate from the automated catalog payload.
 // specs を省略した修正は、商品を特定できないが紹介文の誤りだけを直したい場合に使う(数値は元のまま扱う)
-type SakeSpecCorrection = { name?: string; classification?: string; specs?: Sake['specs']; description: string; source: ContentSource }
+type SakeProfileCorrection = Partial<Pick<Sake, 'sweetDry' | 'lightRich' | 'flavorType' | 'servingTemp' | 'pairings' | 'scenes'>> & { taste?: Partial<Sake['taste']> }
+type SakeSpecCorrection = { name?: string; classification?: string; specs?: Sake['specs']; description: string; source: ContentSource; additionalSources?: ContentSource[]; profile?: SakeProfileCorrection }
 const verifiedSpecs = verifiedSakeSpecs as Readonly<Record<string, SakeSpecCorrection>>
 
 const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value))
@@ -43,28 +44,26 @@ function withoutPlaceholderSpecs(sake: Sake): Sake {
 export const allSakes = (sakesJson as Sake[]).map((sake): Sake => {
   if (!Object.hasOwn(verifiedSpecs, sake.slug)) return withoutPlaceholderSpecs(sake)
   const correction = verifiedSpecs[sake.slug]
-  if (!correction.specs) {
-    return {
-      ...withoutPlaceholderSpecs(sake),
-      name: correction.name ?? sake.name,
-      description: correction.description,
-      sources: [correction.source, ...(sake.sources ?? [])],
-      lastReviewedAt: correction.source.checkedAt,
-    }
-  }
-  // 甘辛は日本酒度から機械的に算出している(scripts/apply-real-sakes.js と同じ式)ため、
-  // 修正後の日本酒度が分かるときは合わせて計算し直す
-  const smv = correction.specs.smv
-  const sweetDry = typeof smv === 'number' ? clamp(Math.round(smv / 2), -3, 3) : sake.sweetDry
+  const base = correction.specs ? sake : withoutPlaceholderSpecs(sake)
+  // 甘辛は日本酒度から機械的に算出する。定性的な根拠に基づく編集上の
+  // 目安がある場合はその値を優先し、実測された数値とは区別する。
+  const smv = correction.specs?.smv
+  const computedSweetDry = typeof smv === 'number' ? clamp(Math.round(smv / 2), -3, 3) : base.sweetDry
+  const sweetDry = correction.profile?.sweetDry ?? computedSweetDry
+  const taste = typeof smv === 'number'
+    ? { ...base.taste, sweetness: clamp(3 - sweetDry, 1, 5) }
+    : base.taste
   return {
-    ...sake,
+    ...base,
+    ...correction.profile,
     sweetDry,
-    taste: typeof smv === 'number' ? { ...sake.taste, sweetness: clamp(3 - sweetDry, 1, 5) } : sake.taste,
-    name: correction.name ?? sake.name,
-    classification: correction.classification ?? sake.classification,
-    specs: correction.specs,
+    taste: { ...taste, ...correction.profile?.taste },
+    ...(correction.profile ? { flavorProfileEstimated: true } : {}),
+    name: correction.name ?? base.name,
+    classification: correction.classification ?? base.classification,
+    specs: correction.specs ?? base.specs,
     description: correction.description,
-    sources: [correction.source, ...(sake.sources ?? [])],
+    sources: [correction.source, ...(correction.additionalSources ?? []), ...(base.sources ?? [])],
     lastReviewedAt: correction.source.checkedAt,
   }
 })

@@ -1,4 +1,81 @@
 {
+  "michikake-junmai-genshu": {
+    "specs": {
+      "polishing": 70,
+      "rice": "福岡県産夢一献",
+      "abv": 16,
+      "smv": 3,
+      "acid": 2.7
+    },
+    "description": "福岡県久留米市の若竹屋酒造場が手がける純米原酒です。モトックスの商品資料（720ml・品番002312）では福岡県産夢一献を使用し、精米歩合70%、アルコール度数16度、日本酒度+3、酸度2.7。黄桃を思わせる香りと果実感、乳酸の旨みを酸が引き締める酒質で、まず5〜12℃に冷やして楽しむのがおすすめです。製造年度によって数値が変わる場合があります。",
+    "source": {
+      "title": "モトックス「Michikake 純米原酒 720ml」",
+      "url": "https://www.mottox.co.jp/catalog/craft-sake/002312",
+      "type": "official-product",
+      "checkedAt": "2026-12-29"
+    },
+    "profile": {
+      "servingTemp": [
+        "雪冷え",
+        "花冷え",
+        "常温",
+        "ぬる燗"
+      ]
+    }
+  },
+  "niigata-second-265": {
+    "specs": {
+      "polishing": 60,
+      "rice": "新潟県産五百万石",
+      "abv": 16
+    },
+    "description": "新潟県上越市三和区の丸山酒造場による冬季限定の特別本醸造。新潟県産の五百万石を使用し、冬に仕込んだ酒を約10か月熟成させます。蔵元の商品案内では精米歩合60%、アルコール度数16度。甘みと深い旨みのある濃醇な味わいで、冷酒からぬる燗まで楽しめます。アジ・サバなどの青魚や中華料理と合わせるのがおすすめです。",
+    "source": {
+      "title": "丸山酒造場「雪中梅 特別本醸造 720ml」",
+      "url": "https://maruyama-shuzojo.ocnk.net/product/17",
+      "type": "official-product",
+      "checkedAt": "2026-12-29"
+    },
+    "additionalSources": [
+      {
+        "title": "新潟県酒造組合「株式会社丸山酒造場」",
+        "url": "https://www.niigata-sake.or.jp/kuramoto/maruyama",
+        "type": "public-record",
+        "checkedAt": "2026-12-29"
+      }
+    ],
+    "profile": {
+      "sweetDry": -2,
+      "lightRich": 3,
+      "taste": {
+        "sweetness": 4,
+        "umami": 5,
+        "sharpness": 3
+      },
+      "servingTemp": [
+        "花冷え",
+        "涼冷え",
+        "常温",
+        "ぬる燗"
+      ],
+      "pairings": [
+        "other"
+      ],
+      "scenes": [
+        "special",
+        "gift"
+      ]
+    }
+  },
+  "sacchubai-futsushu": {
+    "description": "新潟県上越市三和区の丸山酒造場が造る普通酒。新潟県酒造組合の案内では、こしいぶきと五百万石を用い、井戸水で仕込むやわらかな口当たりの淡麗旨口の酒です。冷酒・常温・ぬる燗で味わいの変化を楽しめます。",
+    "source": {
+      "title": "新潟県酒造組合「株式会社丸山酒造場」",
+      "url": "https://www.niigata-sake.or.jp/kuramoto/maruyama",
+      "type": "public-record",
+      "checkedAt": "2026-12-29"
+    }
+  },
   "nogomi-junmai-ginjo": {
     "specs": {
       "polishing": 50,

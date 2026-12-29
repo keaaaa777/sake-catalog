@@ -240,6 +240,12 @@ export default async function SakeDetailPage(props: { params: Promise<{ slug: st
             </p>
           )}
 
+          {sake.flavorProfileEstimated && (
+            <p className="mb-5 text-base leading-relaxed" style={{ color: 'var(--mist)' }}>
+              甘辛や香味のスコアは、出典の説明などをもとにした当サイトの目安であり、蔵元の実測値ではありません。
+            </p>
+          )}
+
           <div>
             <p className="mb-3 text-base" style={{ color: 'var(--mist)' }}>香味レーダー(5段階)</p>
             <div className="space-y-3">

@@ -3448,11 +3448,17 @@
     "slug": "niigata-brewery-178",
     "name": "丸山酒造場",
     "prefecture": "新潟県",
-    "description": "新潟県上越市柿崎区の蔵元。淡麗ながら滋味あふれる味わいで知られる「雪中梅」の造り手として、地元をはじめ全国に根強いファンを持つ。",
+    "description": "新潟県上越市三和区の蔵元。淡麗ながら滋味あふれる味わいで知られる「雪中梅」の造り手として、地元をはじめ全国に根強いファンを持つ。",
     "imageUrl": "🏛️",
     "isRealData": true,
     "websiteUrl": "https://maruyama-shuzojo.jp",
     "sources": [
+      {
+        "title": "新潟県酒造組合「株式会社丸山酒造場」",
+        "url": "https://www.niigata-sake.or.jp/kuramoto/maruyama",
+        "type": "public-record",
+        "checkedAt": "2026-12-29"
+      },
       {
         "title": "丸山酒造場(雪中梅)",
         "url": "https://maruyama-shuzojo.jp",
@@ -3461,7 +3467,7 @@
       }
     ],
     "verificationStatus": "supported",
-    "lastReviewedAt": "2026-09-04"
+    "lastReviewedAt": "2026-12-29"
   },
   {
     "id": "179",
