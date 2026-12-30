@@ -38,6 +38,8 @@ export interface Sake {
   }
   /** 精米歩合・度数・日本酒度・酸度を公式情報で確認できていない(仮の値だった)銘柄。甘辛・香味は特定名称からの目安。 */
   specsEstimated?: boolean
+  /** 出典の定性的な説明をもとにしたサイト独自の香味目安。実測スコアではない。 */
+  flavorProfileEstimated?: boolean
   servingTemp: string[]
   pairings: string[]
   scenes: string[]
