@@ -1,6 +1,6 @@
 # 新ホストのサイトマップ公開手順
 
-公開先: `https://sake-catalog-japan.vercel.app`
+公開先: `https://sake-catalog-japan.sake-select.workers.dev`
 
 ## 初期公開
 
@@ -12,16 +12,20 @@ Cloudflare（workers.dev）移行後のURL検査では、154件中の登録は26
 
 Search Consoleの「URL検査」で多数のURLを個別に登録せず、`/sitemap.xml` を送信します。個別のインデックス登録リクエストは、修正・公開した重要ページの確認に限ります。
 
+### 2026-12-30 改訂
+
+ユーザーが利用している銘柄検索ページ（/search）をPhase 1に追加。絞り込みパラメータ付きURLは掲載せず、既存の正規URLのみ対象。ガイドの新規公開も既存のPhase 1ルールに従います。詳細ページ・英語版を一括掲載する変更は行いません。
+
 ## 公開後の確認
 
-- `https://sake-catalog-japan.vercel.app/robots.txt` が `/sitemap.xml` を案内し、サイト全体を誤ってブロックしていないことを確認します。
-- `https://sake-catalog-japan.vercel.app/sitemap.xml` を開き、全URLが新ホストで、404・noindex・別URLをcanonicalに指定したページが含まれていないことを確認します。
+- `https://sake-catalog-japan.sake-select.workers.dev/robots.txt` が `/sitemap.xml` を案内し、サイト全体を誤ってブロックしていないことを確認します。
+- `https://sake-catalog-japan.sake-select.workers.dev/sitemap.xml` を開き、全URLが新ホストで、404・noindex・別URLをcanonicalに指定したページが含まれていないことを確認します。
 - サイトマップ送信後、Search Console のページ登録レポートとクロール状況を見ます。サイトマップは発見の手がかりであり、クロールや登録を保証するものではありません。
 - 詳細ページのソース・内容・重複性・内部リンクを確認した後、必要であれば `SITEMAP_PHASE=2` に進めます。URL数を10、20、30と機械的に増やす必要はありません。
 
-## Vercel Production 環境変数
+## Cloudflare Workers Builds 本番環境変数
 
-- `NEXT_PUBLIC_SITE_URL=https://sake-catalog-japan.vercel.app`
+- `NEXT_PUBLIC_SITE_URL=https://sake-catalog-japan.sake-select.workers.dev`
 - `SITEMAP_PHASE=1`
 
-`NEXT_PUBLIC_SITE_URL` は canonical、構造化データ、サイトマップ、robots.txt のURL生成に使います。Vercelで値を変更した場合はProductionへ反映して再デプロイします。
+`NEXT_PUBLIC_SITE_URL` は canonical、構造化データ、サイトマップ、robots.txt のURL生成に使います。Workers Buildsの本番ビルド変数とWranglerの本番設定を確認し、変更後は公開URLで再検証します。

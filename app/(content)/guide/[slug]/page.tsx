@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { GUIDE_SLUGS, getGuideArticleBySlug, parseGuideBody } from '@/lib/guides'
+import { GUIDE_SLUGS, getGuideArticleBySlug, getRelatedGuideArticles, parseGuideBody } from '@/lib/guides'
 import { getEnGuideArticleBySlug } from '@/lib/i18n/en-content'
 import { isProductionEnvironment } from '@/lib/is-production-environment'
 import GuideSakeCards from '@/components/GuideSakeCards'
+import SakeVolumeCalculator from '@/components/SakeVolumeCalculator'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://sake-catalog-japan.sake-select.workers.dev'
 
@@ -38,13 +39,7 @@ export default async function GuideArticlePage(props: { params: Promise<{ slug: 
   const author = article.author ?? '雫 SAKE SELECT編集部'
   const updatedAt = article.updatedAt ?? article.publishedAt
   const production = isProductionEnvironment()
-  const relatedArticles = GUIDE_SLUGS
-    .filter((slug) => slug !== article.slug)
-    .slice(0, 3)
-    .flatMap((slug) => {
-      const related = getGuideArticleBySlug(slug)
-      return related ? [related] : []
-    })
+  const relatedArticles = getRelatedGuideArticles(article.slug)
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -96,6 +91,8 @@ export default async function GuideArticlePage(props: { params: Promise<{ slug: 
           {article.reviewedBy && <div className="flex gap-2"><dt>確認</dt><dd>{article.reviewedBy}</dd></div>}
         </dl>
       </header>
+
+      {article.slug === 'sake-volume-guide' && <SakeVolumeCalculator />}
 
       <section className="content-card">
         {parseGuideBody(article.bodyHtml).map((part, i) =>
