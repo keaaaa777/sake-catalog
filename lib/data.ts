@@ -38,7 +38,7 @@ function withoutPlaceholderSpecs(sake: Sake): Sake {
   if (!hasPlaceholderSpecs(sake)) return sake
   // 甘辛・香味は診断で使うため残し、画面では「特定名称からの目安」と明記する
   const { polishing: _polishing, abv: _abv, smv: _smv, acid: _acid, ...rest } = sake.specs
-  return { ...sake, specs: rest, specsEstimated: true }
+  return { ...sake, specs: rest, specsEstimated: true, tasteClassificationEstimated: true }
 }
 
 export const allSakes = (sakesJson as Sake[]).map((sake): Sake => {
@@ -57,6 +57,8 @@ export const allSakes = (sakesJson as Sake[]).map((sake): Sake => {
     ...base,
     ...correction.profile,
     sweetDry,
+    // スペックの一部が確認できても、甘辛の根拠が得られなければ仮の甘辛は残る。
+    tasteClassificationEstimated: hasPlaceholderSpecs(sake) && typeof smv !== 'number' && correction.profile?.sweetDry === undefined,
     taste: { ...taste, ...correction.profile?.taste },
     ...(correction.profile ? { flavorProfileEstimated: true } : {}),
     name: correction.name ?? base.name,
