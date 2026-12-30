@@ -171,15 +171,36 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
   },
   {
     slug: 'sashimi-sake-guide',
-    title: '刺身に合う日本酒の選び方',
-    description: '刺身と日本酒を合わせるときのポイントを、香りの強さ・脂の乗り方の観点から解説します。',
+    title: '刺身に合う日本酒の選び方｜白身・赤身・サーモン別の相性早見表',
+    description: 'タイ・ヒラメ・マグロ・ブリ・サーモンなど、刺身の種類や脂、醤油・薬味に合わせた日本酒の選び方を表で解説。甘口・辛口や温度で迷ったときの目安も紹介します。',
     publishedAt: '2026-01-18',
+    updatedAt: '2026-12-30',
+    references: [
+      { title: '日本酒造組合中央会「日本酒の味と香り」', url: 'https://japansake.or.jp/sake/enjoy-sake/flavor-and-aroma-of-sake/' },
+      { title: '日本酒造組合中央会「GI青森」', url: 'https://japansake.or.jp/sake/sake-gi/gi%E9%9D%92%E6%A3%AE/' },
+      { title: '日本酒造組合中央会「GI静岡」', url: 'https://japansake.or.jp/sake/sake-gi/gi%E9%9D%99%E5%B2%A1/' },
+    ],
     bodyHtml: `
-      <p>刺身は日本酒との相性が特に語られる料理のひとつです。魚の種類や脂の乗り方によって、合わせる日本酒のタイプも変えると、より一体感のある食事になります。</p>
+      <p><strong>刺身には、魚の脂の量と香りの強さに合わせて日本酒を選ぶ</strong>のがおすすめです。白身魚や貝には軽やかですっきりした酒、脂の乗った魚には旨みや酸味のある酒から試すと選びやすくなります。甘口・辛口だけで決める必要はありません。</p>
+      <h2>刺身の種類別・日本酒の相性早見表</h2>
+      <table>
+        <thead><tr><th>魚介・料理</th><th>日本酒を選ぶ目安</th><th>味の合わせ方</th></tr></thead>
+        <tbody>
+          <tr><td>タイ・ヒラメ・ホタテ</td><td>軽快で香りが穏やかな<a href="/type/sou">爽酒</a></td><td>魚介の甘み・繊細な旨みを残す</td></tr>
+          <tr><td>マグロ赤身・カツオ</td><td>淡麗で後味のよい酒、穏やかな純米酒</td><td>醤油や薬味の香りを邪魔しない</td></tr>
+          <tr><td>ブリ・トロ・サーモン</td><td>酸味や旨みのある<a href="/type/jun">醇酒</a></td><td>脂に負けず味わいをまとめる</td></tr>
+          <tr><td>イカ・タコ</td><td>軽やかで穏やかな香りの酒</td><td>噛むほど出る甘み・旨みを引き立てる</td></tr>
+        </tbody>
+      </table>
+      <p class="guide-note">上の表は編集部による選び方の目安です。日本酒造組合中央会では軽快なタイプの酒と刺身の相性を紹介しており、地域の例としてもGI青森のヒラメ・ホタテ、GI静岡のカツオ・マグロが挙げられています。魚の部位、調味料、好みによって変わります。</p>
       <h2>白身魚・淡白な魚には、すっきり系を</h2>
       <p>タイやヒラメなど、淡白な白身魚には、香りが強すぎない<a href="/type/sou">爽酒タイプ</a>や、軽やかな<a href="/type/kaori">薫酒タイプ</a>がよく合います。魚本来の繊細な旨みを、日本酒の香りで消してしまわないバランスが大切です。</p>
       <h2>脂の乗った魚には、コクのあるタイプを</h2>
       <p>マグロのトロやブリなど脂の乗った魚には、ある程度コクや旨みのある<a href="/type/jun">醇酒タイプ</a>を合わせると、脂の重さに負けずに味わいがまとまります。酸味がしっかりした純米酒も好相性です。</p>
+      <h2>醤油・塩・薬味でも選び方を変える</h2>
+      <p>塩や柑橘で食べる淡白な刺身には軽い口当たり、醤油をしっかり使う刺身や漬けには米の旨みも感じる酒が候補です。盛り合わせならどれか一種類だけに合わせるより、香りが強すぎず後味がすっきりしたタイプから選ぶと合わせやすくなります。</p>
+      <h2>冷酒と燗酒、どちらが合う？</h2>
+      <p>まずは酒の表示に合った温度で試しましょう。すっきりした酒なら冷やして、旨みのある純米酒なら常温やぬる燗も候補です。刺身なら必ず冷酒という決まりはありません。詳しくは<a href="/guide/atsukan-guide">日本酒の温度帯ガイド</a>を参考にしてください。</p>
       <h2>おすすめの組み合わせ例</h2>
       <p>たとえば<a href="/sake/otokoyama-junmai-daiginjo">男山 純米大吟醸</a>のような華やかな香りの大吟醸は、あっさりとした白身魚の刺身との相性が良いとされています。一方、<a href="/sake/tengumai-yamahai-junmai">天狗舞 山廃仕込純米酒</a>のようにコクのある純米酒は、脂の乗った魚や、醤油ダレのしっかりした漬け刺身などとも好相性です。</p>
       <p>刺身以外にも合う料理から日本酒を探したい場合は、<a href="/pairing/sashimi">刺身・寿司に合う日本酒一覧</a>のページもあわせてご覧ください。焼き物やおつまみに合わせたい場合は、<a href="/pairing/yakitori">焼き鳥・肉料理</a>や<a href="/pairing/cheese">チーズ・おつまみ</a>のページも参考になります。コース全体で日本酒を楽しみたい方は、<a href="/guide/shokuzen-shokuchu-shokugo-sake-guide">食前酒・食中酒・食後酒としての日本酒の選び方</a>も参考にしてください。</p>
@@ -660,6 +681,43 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
       <p>料理別では<a href="/pairing/sashimi">刺身に合う日本酒</a>や<a href="/pairing/yakitori">焼き鳥に合う日本酒</a>も参考にしてください。贈り物なら、<a href="/guide/gift-sake-by-price">予算別の日本酒ギフトガイド</a>で、箱や包装、送料も含めて選べます。</p>
     `,
   },
+  {
+    slug: 'sake-volume-guide',
+    title: '日本酒1合は何ml？四合瓶・一升瓶の容量早見表と換算ツール',
+    description: '日本酒の1合は180ml、四合瓶は720ml、一升瓶は1,800ml。容量の換算表、瓶の違い、合・ml・升と単価を計算できる無料ツールを紹介します。',
+    publishedAt: '2026-12-30',
+    references: [
+      { title: '農林水産省「基礎から学ぶ！日本酒のすべて」', url: 'https://www.maff.go.jp/j/pr/aff/2502/spe1_01.html' },
+      { title: '農林水産省「日本酒を世界に！戦略的取り組みに迫る」', url: 'https://www.maff.go.jp/j/pr/aff/2502/spe1_04.html' },
+      { title: '日本酒造組合中央会「How to Read Sake Bottle Labels」', url: 'https://japansake.or.jp/sake/en/basic/how-to-read-sake-bottle-labels/' },
+    ],
+    bodyHtml: `
+      <p><strong>日本酒1合は180mlです。</strong>四合瓶は720ml、一升瓶は1,800ml（1.8L）で、容量は四合瓶の2.5倍。注文時やラベルの容量表示がわからないときは、次の早見表を使ってください。</p>
+      <h2>日本酒の容量早見表</h2>
+      <table>
+        <thead><tr><th>容量</th><th>合に換算</th><th>呼び方・目安</th></tr></thead>
+        <tbody>
+          <tr><td>90ml</td><td>0.5合</td><td>半合</td></tr>
+          <tr><td>180ml</td><td>1合</td><td>一合</td></tr>
+          <tr><td>300ml</td><td>約1.67合</td><td>小容量瓶など</td></tr>
+          <tr><td>360ml</td><td>2合</td><td>二合</td></tr>
+          <tr><td>720ml</td><td>4合</td><td>四合瓶</td></tr>
+          <tr><td>900ml</td><td>5合</td><td>五合</td></tr>
+          <tr><td>1,800ml</td><td>10合</td><td>一升瓶</td></tr>
+        </tbody>
+      </table>
+      <p>合数からmlへ換算するときは「合数×180」、mlから合へ換算するときは「ml÷180」です。1升は10合にあたります。市販の日本酒の内容量表示に合わせた換算です。</p>
+      <h2>四合瓶と一升瓶はどう違う？</h2>
+      <p>四合瓶と一升瓶は容量の呼び方で、日本酒の種類や品質を表すものではありません。同じ銘柄でも720mlと1,800mlの両方が販売されることがありますが、製品によっては300mlや900mlなど別の容量だけが販売されることもあります。ラベルの内容量を確認しましょう。</p>
+      <p>冷蔵庫の収納場所や開栓後の保存も考えると、容量選びがしやすくなります。保管は<a href="/guide/sake-storage-guide">日本酒の保存方法</a>、ラベルのほかの項目は<a href="/guide/how-to-read-sake-label">日本酒ラベルの見方</a>で解説しています。</p>
+      <h2>容量が違う商品の単価を比べる方法</h2>
+      <p>たとえば、720mlが1,800円、1,800mlが3,600円という仮の例を比べると、1合あたりは前者450円、後者360円です。計算式は「金額÷容量（ml）×180」。送料や包装費も比較に含めたい場合は、両方の金額に同じ条件で加えてください。この例は計算方法の説明で、実際の商品価格ではありません。</p>
+      <h2>徳利やグラスの大きさは一定ではない</h2>
+      <p>小さな徳利が必ず180ml入るわけではありません。酒器によって満水容量が異なるので、正確に測る場合は目盛り付きの計量カップを使います。飲食店でも「一合」の表記とグラスの大きさは区別して考えましょう。</p>
+      <p class="guide-note">容量の換算は飲酒を勧めるものではありません。飲酒は20歳以上。無理なく楽しむため、量や体調にも気を配りましょう。</p>
+    `,
+  },
+
 ]
 
 export function getGuideArticleBySlug(slug: string): GuideArticle | undefined {
@@ -667,6 +725,26 @@ export function getGuideArticleBySlug(slug: string): GuideArticle | undefined {
 }
 
 export const GUIDE_SLUGS = GUIDE_ARTICLES.map((a) => a.slug)
+
+/** 閲覧中の記事と本文上の関係・編集上のテーマが近い記事を優先。 */
+export function getRelatedGuideArticles(slug: string, limit = 3): GuideArticle[] {
+  const article = getGuideArticleBySlug(slug)
+  if (!article || limit <= 0) return []
+  const editorial: Record<string, string[]> = {
+    'sake-volume-guide': ['how-to-read-sake-label', 'sake-storage-guide', 'sake-shelf-life'],
+    'sake-storage-guide': ['sake-volume-guide', 'sake-shelf-life', 'nama-namacho-namazume-sake-guide'],
+    'how-to-read-sake-label': ['sake-volume-guide', 'nihonshu-do-guide', 'junmai-ginjo-daiginjo-guide'],
+    'sashimi-sake-guide': ['shokuzen-shokuchu-shokugo-sake-guide', 'yakitori-sake-pairing-guide', 'cheese-sake-pairing-guide'],
+    'shokuzen-shokuchu-shokugo-sake-guide': ['sashimi-sake-guide', 'cheese-sake-pairing-guide', 'atsukan-guide'],
+    'how-to-buy-sake-online-guide': ['sake-volume-guide', 'gift-sake-by-price', 'how-to-read-sake-label'],
+  }
+  const outbound = [...article.bodyHtml.matchAll(/href="\/guide\/([a-z0-9-]+)"/g)].map(match => match[1])
+  const inbound = GUIDE_ARTICLES.filter(a => a.bodyHtml.includes(`href="/guide/${slug}"`)).map(a => a.slug)
+  const candidates = [...new Set([...(editorial[slug] ?? []), ...outbound, ...inbound, ...GUIDE_SLUGS])]
+  return candidates.filter(id => id !== slug)
+    .flatMap(id => { const candidate = getGuideArticleBySlug(id); return candidate ? [candidate] : [] })
+    .slice(0, limit)
+}
 
 // ガイド記事の本文が内部リンクしているパス(/sake/xxx, /type/xxx 等)ごとに、
 // そのパスへ言及しているガイド記事を逆引きできるようにする。

@@ -50,6 +50,11 @@ export default function HomeSakeIndex() {
           </p>
         </header>
 
+        <div className="sake-index__cta mb-8">
+          <Link href="/search" className="content-mall-btn">銘柄名・酒蔵名から日本酒を検索する</Link>
+          <Link href="/guide/sake-volume-guide" className="content-back-link">日本酒の一合・ml換算ツール →</Link>
+        </div>
+
         <div className="sake-index__block">
           <div className="sake-index__head">
             <h3 className="sake-index__heading">地域から探す</h3>

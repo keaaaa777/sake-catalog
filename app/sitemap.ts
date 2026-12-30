@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   )
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, changeFrequency: 'daily', priority: 1 },
+    { url: `${SITE_URL}/search`, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${SITE_URL}/diagnosis`, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${SITE_URL}/ranking`, lastModified: TRUST_PAGES_UPDATED_AT, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${SITE_URL}/guide`, changeFrequency: 'weekly', priority: 0.6 },
@@ -204,6 +205,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const priorityPaths = [
     '/',
     '/diagnosis',
+    '/search',
     '/ranking',
     '/guide',
     '/guide/nihonshu-do-guide',
