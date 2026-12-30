@@ -618,5 +618,86 @@
       "type": "retailer",
       "checkedAt": "2026-12-25"
     }
+  },
+  "suminoe-tokubetsu-honjozo-honkara": {
+    "specs": {
+      "polishing": 60,
+      "abv": 15,
+      "smv": 6,
+      "acid": 1.5
+    },
+    "description": "宮城県石巻市の墨廼江酒造による特別本醸造「本辛」です。爽やかな香りと米の旨みを兼ね備えた辛口酒で、冷酒から燗まで食事と合わせて楽しめます。確認した販売店の商品資料では精米歩合60%、アルコール分15度、日本酒度+6、酸度1.5です。製造年度により数値が変わる場合があります。",
+    "source": {
+      "title": "地酒ワタナベ「墨廼江 特別本醸造 本辛 1800ml」",
+      "url": "https://item.rakuten.co.jp/jizake-watanabe/10003106/",
+      "type": "retailer",
+      "checkedAt": "2026-12-30"
+    }
+  },
+  "tatsuriki-tokubetsu-junmai-yamadanishiki-kimoto": {
+    "specs": {
+      "polishing": 65,
+      "rice": "山田錦",
+      "abv": 16
+    },
+    "description": "兵庫県姫路市の本田商店が山田錦を使い、乳酸菌を自然に育てる生酛造りで仕込む特別純米酒です。蔵元の案内では精米歩合65%、アルコール度数16度。冷やしても燗にしても楽しめ、特に燗にするとふくらみのある旨みを感じられます。",
+    "source": {
+      "title": "本田商店「特別純米生酛仕込み」",
+      "url": "https://www.taturiki.com/product.html",
+      "type": "official-product",
+      "checkedAt": "2026-12-30"
+    }
+  },
+  "ugonotsuki-karakuchi-junmai": {
+    "specs": {
+      "rice": "八反錦",
+      "abv": 16,
+      "smv": 5,
+      "acid": 1.8
+    },
+    "description": "広島県呉市の相原酒造が醸す定番の辛口純米酒です。確認した販売店の商品資料では八反錦を麹米60%・掛米65%まで磨き、アルコール分16度、日本酒度+5、酸度1.8。米の旨みと酸のバランスを楽しめ、冷酒からぬる燗まで食事に合わせやすい酒です。",
+    "source": {
+      "title": "FELICITY「雨後の月 辛口純米 1800ml」",
+      "url": "https://www.miraido-onlineshop.com/item/0106akw-ugo-k-b/",
+      "type": "retailer",
+      "checkedAt": "2026-12-30"
+    }
+  },
+  "saga-second-205": {
+    "specs": {
+      "polishing": 60,
+      "rice": "佐賀県産 佐賀の華",
+      "abv": 15
+    },
+    "description": "佐賀県の天山酒造が造る定番の特別純米酒。蔵元の商品案内では、佐賀の華を精米歩合60%まで磨き、アルコール度数15度。米の旨みと酸のバランスが特徴で、常温や40〜45℃の燗酒で煮魚やおでんと楽しむのがおすすめです。",
+    "source": {
+      "title": "天山酒造「天山 特別純米酒」",
+      "url": "https://tenzan.co.jp/product/tenzan-tokubetujyunmaisyu/",
+      "type": "official-product",
+      "checkedAt": "2026-12-30"
+    }
+  },
+  "shirataki-junmai": {
+    "specs": {
+      "polishing": 70,
+      "rice": "新潟県産米",
+      "smv": 2
+    },
+    "description": "新潟県湯沢町の白瀧酒造が、蔵名を冠して造る純米酒です。新潟県産米を70%まで精米し、蔵元の商品案内では日本酒度+2、アルコール分15度以上16度未満。米の旨みと穏やかな香りを楽しめ、冷酒から燗まで幅広い温度帯に向きます。",
+    "source": {
+      "title": "白瀧酒造「白瀧 純米」",
+      "url": "https://www.jozen.co.jp/top/items/item.asp?id=10852&o=10851",
+      "type": "official-product",
+      "checkedAt": "2026-12-30"
+    }
+  },
+  "niigata-second-4": {
+    "description": "白瀧酒造では「上善如水」「湊屋藤助」「宣機の一本」など複数の純米大吟醸を造っています。この登録名に対応する個別商品は確認中のため、他の商品を同一品として案内しません。",
+    "source": {
+      "title": "白瀧酒造 オフィシャルショップ 商品情報",
+      "url": "https://www.jozen.co.jp/top/items/",
+      "type": "official-brewery",
+      "checkedAt": "2026-12-30"
+    }
   }
 }

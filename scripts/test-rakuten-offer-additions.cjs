@@ -219,3 +219,55 @@ test('Kuromatsu 900ml: only directly checked single bottles with exact tracked k
   const valid = getPublishableRakutenOffers(slug, [], reviewed, reviewed.fetchedAt, '2026-12-27T21:40Z', Date.parse('2026-12-28T09:00Z'))
   assert.deepEqual(valid, [reviewed])
 })
+
+test('Dec30 verified exact single-bottle links preserve price, key and corrected display identity', () => {
+  const { getPublishableRakutenOffers } = require('../lib/rakuten-publishable-offers.js')
+  const { getRakutenOfferKey, resolveRakutenOfferUrl } = require('../lib/rakuten-offer-key.js')
+  const { matchesVerifiedRakutenOffer } = require('../lib/rakuten-offer-identity.js')
+  const { judge } = require('./match-mall-candidates.js')
+  const cases = [
+    ['hojun-tokubetsu-junmai-karakuchi','/tlsinfo/802377',3190,1800],
+    ['suminoe-tokubetsu-honjozo-honkara','/jizake-watanabe/10003106',2420,1800],
+    ['tatsuriki-tokubetsu-junmai-yamadanishiki-kimoto','/syuraku-shop/40458',3630,1800],
+    ['ugonotsuki-karakuchi-junmai','/manroku/0106akw-ugo-k-b',2970,1800],
+    ['kokuryu-icchorai-junmai-ginjo','/b-liquors/a-02212',1550,720],
+  ]
+  for (const [slug,key,price,capacity] of cases) {
+    const offer=offers[slug]
+    assert.equal(getRakutenOfferKey(offer.affiliateUrl),key)
+    assert.equal(offer.itemPrice,price)
+    assert.equal(getOfferCapacityMl(offer.itemName),capacity)
+    assert.equal(matchesVerifiedRakutenOffer(slug,offer),true)
+    assert.equal(judge('確認用',offer,'rakuten',slug),'adopt')
+    assert.notEqual(judge('確認用',{...offer,availability:0},'rakuten',slug),'adopt')
+    assert.equal(matchesVerifiedRakutenOffer(slug,{...offer,itemName:offer.itemName+' 6本セット'}),false)
+    const valid=getPublishableRakutenOffers(slug, [], offer,offer.fetchedAt,'2026-12-27T21:40:00Z',Date.parse(offer.fetchedAt)+1000)
+    assert.equal(resolveRakutenOfferUrl(valid,key),offer.affiliateUrl)
+  }
+  const slug='hojun-tokubetsu-junmai-karakuchi', offer=offers[slug]
+  const seller={...offer,itemName:'豊潤 芳醇辛口 特別純米 1800ml 【日本酒】【関東甲信越地方　長野県】'}
+  const result=getPublishableRakutenOffers(slug,[seller],undefined,offer.fetchedAt,offer.fetchedAt,Date.parse(offer.fetchedAt)+1000)
+  assert.equal(result[0].itemName,offer.itemName)
+  assert.equal(matchesVerifiedRakutenOffer(slug,{...seller,itemName:seller.itemName+' 生原酒'}),false)
+})
+
+test('Dec30 no substitute: exact White pure sake, generic White daiginjo, unavailable Tenzan and Maru remain search-only', () => {
+  const { requiresVerifiedVariant, matchesVerifiedRakutenOffer } = require('../lib/rakuten-offer-identity.js')
+  const { rakutenSearchKeyword } = require('./lib/rakuten-search-policy.js')
+  const { isRakutenOfferUnavailable } = require('../lib/rakuten-offer-review.js')
+  const raw=require('../data/sakes.json')
+  for (const slug of ['shirataki-junmai','niigata-second-4','saga-second-205','hyogo-hakutsuru-maru']) {
+    assert.equal(requiresVerifiedVariant(slug),true)
+    assert.equal(matchesVerifiedRakutenOffer(slug,{itemName:'白瀧酒造 湊屋藤助 純米大吟醸 1800ml',affiliateUrl:'https://item.rakuten.co.jp/jozen/421413/'}),false)
+  }
+  for(const [slug,query] of [['hyogo-hakutsuru-maru','白鶴 サケパック まる 2L'],['saga-second-205','天山 特別純米酒 720ml'],['hojun-tokubetsu-junmai-karakuchi','豊潤 芳醇辛口 特別純米 1800ml'],['kokuryu-icchorai-junmai-ginjo','黒龍 いっちょらい 純吟 720ml']]) {
+    assert.equal(rakutenSearchKeyword(raw.find(s=>s.slug===slug)),query)
+  }
+  assert.equal(isRakutenOfferUnavailable('https://item.rakuten.co.jp/sakayainoue/4582214470108/'),true)
+  assert.equal(isRakutenOfferUnavailable('https://item.rakuten.co.jp/jizake-watanabe/1012008/'),true)
+  const specs=require('../data/sake-verified-specs.json')
+  assert.equal(specs['saga-second-205'].specs.polishing,60)
+  assert.equal(specs['shirataki-junmai'].specs.polishing,70)
+  assert.equal(specs['tatsuriki-tokubetsu-junmai-yamadanishiki-kimoto'].specs.polishing,65)
+  assert.equal(specs['ugonotsuki-karakuchi-junmai'].specs.polishing,undefined)
+})

@@ -260,6 +260,61 @@
       "reviewCount": 0,
       "availability": 1,
       "fetchedAt": "2026-12-28T08:33:35.889Z"
+    },
+    "hojun-tokubetsu-junmai-karakuchi": {
+      "shopName": "酒の及川",
+      "itemName": "豊潤 芳醇辛口 特別純米 1800ml 小松酒造場 1本",
+      "itemPrice": 3190,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qhhtn.sgrg2f26.g00qhhtn.sgrg38e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftlsinfo%2F802377%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftlsinfo%2Fi%2F10002522%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/tlsinfo/cabinet/imgrc0083174315.gif?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-30T05:21:15.389Z"
+    },
+    "suminoe-tokubetsu-honjozo-honkara": {
+      "shopName": "地酒ワタナベ",
+      "itemName": "墨廼江 特別本醸造 本辛 1800ml 1本",
+      "itemPrice": 2420,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1bun.sgrg2ee4.g00q1bun.sgrg3147/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjizake-watanabe%2F10003106%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjizake-watanabe%2Fi%2F10003106%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": null,
+      "reviewAverage": null,
+      "reviewCount": null,
+      "availability": 1,
+      "fetchedAt": "2026-12-30T05:21:15.389Z"
+    },
+    "tatsuriki-tokubetsu-junmai-yamadanishiki-kimoto": {
+      "shopName": "酒楽SHOP",
+      "itemName": "龍力 特別純米 山田錦 生酛仕込み 1800ml 1本",
+      "itemPrice": 3630,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rki5n.sgrg2708.g00rki5n.sgrg344a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsyuraku-shop%2F40458%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsyuraku-shop%2Fi%2F10000044%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": null,
+      "reviewAverage": null,
+      "reviewCount": null,
+      "availability": 1,
+      "fetchedAt": "2026-12-30T05:21:15.389Z"
+    },
+    "ugonotsuki-karakuchi-junmai": {
+      "shopName": "FELICITY 地酒",
+      "itemName": "雨後の月 辛口純米 1800ml 1本",
+      "itemPrice": 2970,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rey1n.sgrg271d.g00rey1n.sgrg3ed5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmanroku%2F0106akw-ugo-k-b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmanroku%2Fi%2F10001081%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": null,
+      "reviewAverage": null,
+      "reviewCount": null,
+      "availability": 1,
+      "fetchedAt": "2026-12-30T05:21:15.389Z"
+    },
+    "kokuryu-icchorai-junmai-ginjo": {
+      "shopName": "ビッグリカーズ",
+      "itemName": "黒龍 いっちょらい 純吟（純米吟醸）720ml 1本 要冷蔵",
+      "itemPrice": 1550,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q6bhn.sgrg24c0.g00q6bhn.sgrg3257/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-liquors%2Fa-02212%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fb-liquors%2Fi%2F10004370%2F&rafcid=wsc_i_is_e1b9dec1-c522-41ba-9bd1-a4d539fddf65",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/b-liquors/cabinet/ykyotu/ykyotu/a02212_2512k.jpg?_ex=128x128",
+      "reviewAverage": 0,
+      "reviewCount": 0,
+      "availability": 1,
+      "fetchedAt": "2026-12-30T05:21:15.389Z"
     }
   }
 }
