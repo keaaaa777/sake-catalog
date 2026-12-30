@@ -8,6 +8,7 @@ import { PAIRING_CATEGORIES } from '@/lib/pairing'
 import type { FlavorType, HomeSakeSummary } from '@/lib/types'
 import FavoriteButton from '@/components/FavoriteButton'
 import { trackSearchResultClick, trackSearchSubmit } from '@/lib/gtag'
+import { isTasteUnconfirmed, splitSearchTaste } from '@/lib/searchTaste'
 
 const PAGE_SIZE = 30
 const SELECT_CLASS = 'w-full rounded-lg border border-gold/25 bg-[#030914]/80 px-3 py-2.5 text-sm text-washi focus:border-gold focus:outline-none'
@@ -40,13 +41,14 @@ export default function SearchClient({ production }: { production: boolean }) {
     const page = Number(searchParams.get('page'))
     return Number.isInteger(page) && page > 1 ? Math.min(page, 1000) * PAGE_SIZE : PAGE_SIZE
   })
+  const [unconfirmedVisibleCount, setUnconfirmedVisibleCount] = useState(PAGE_SIZE)
   const skipFilterReset = useRef(true)
 
   const loadSakes = async () => {
     setLoading(true)
     setLoadError(false)
     try {
-      const response = await fetch('/api/sakes/search-index')
+      const response = await fetch('/api/sakes/search-index?v=2')
       if (!response.ok) throw new Error(`Failed to load sake index: ${response.status}`)
       setSakes(await response.json() as HomeSakeSummary[])
     } catch {
@@ -87,7 +89,10 @@ export default function SearchClient({ production }: { production: boolean }) {
       || nextValues.temperature !== current.temperature
       || nextValues.pairing !== current.pairing
       || nextValues.sort !== current.sort
-    if (filtersChanged) skipFilterReset.current = true
+    if (filtersChanged) {
+      skipFilterReset.current = true
+      setUnconfirmedVisibleCount(PAGE_SIZE)
+    }
     setQuery(nextValues.query)
     setFlavor(nextValues.flavor)
     setPrefecture(nextValues.prefecture)
@@ -107,6 +112,7 @@ export default function SearchClient({ production }: { production: boolean }) {
       return
     }
     setVisibleCount(PAGE_SIZE)
+    setUnconfirmedVisibleCount(PAGE_SIZE)
   }, [classification, flavor, pairing, prefecture, price, query, sort, taste, temperature])
 
   useEffect(() => {
@@ -136,16 +142,13 @@ export default function SearchClient({ production }: { production: boolean }) {
     [sakes]
   )
 
-  const filtered = useMemo(() => {
+  const { matches: filtered, unconfirmed, activeTaste } = useMemo(() => {
     const normalizedQuery = normalize(query.trim())
     const results = sakes.filter((sake) => {
       if (normalizedQuery && !sake.searchText.includes(normalizedQuery)) return false
       if (flavor && sake.flavorType !== flavor) return false
       if (prefecture && sake.prefecture !== prefecture) return false
       if (classification && sake.classification !== classification) return false
-      if (taste === 'dry' && sake.sweetDry < 2) return false
-      if (taste === 'balanced' && Math.abs(sake.sweetDry) > 1) return false
-      if (taste === 'sweet' && sake.sweetDry > -2) return false
       if (price && sake.priceRange !== Number(price)) return false
       if (temperature === 'cold' && !sake.servingTemp.some((item) => /雪冷え|花冷え|涼冷え/.test(item))) return false
       if (temperature === 'room' && !sake.servingTemp.includes('常温')) return false
@@ -153,14 +156,7 @@ export default function SearchClient({ production }: { production: boolean }) {
       if (pairing && !sake.pairings.includes(pairing)) return false
       return true
     })
-    return results.sort((a, b) => {
-      if (sort === 'name') return a.name.localeCompare(b.name, 'ja')
-      if (sort === 'dry') return b.sweetDry - a.sweetDry
-      if (sort === 'sweet') return a.sweetDry - b.sweetDry
-      if (sort === 'light') return a.lightRich - b.lightRich
-      if (sort === 'rich') return b.lightRich - a.lightRich
-      return 0
-    })
+    return splitSearchTaste(results, taste, sort)
   }, [classification, flavor, pairing, prefecture, price, query, sakes, sort, taste, temperature])
 
   useEffect(() => {
@@ -173,6 +169,7 @@ export default function SearchClient({ production }: { production: boolean }) {
   }, [query, filtered.length])
 
   const visible = filtered.slice(0, visibleCount)
+  const tasteSort = sort === 'dry' || sort === 'sweet'
   const hasFilters = Boolean(query || flavor || prefecture || classification || taste || price || temperature || pairing || sort !== 'recommended')
   const resetFilters = () => {
     setQuery('')
@@ -236,38 +233,70 @@ export default function SearchClient({ production }: { production: boolean }) {
         <div className="py-12 text-center text-sm text-washi/50" role="status">銘柄データを読み込んでいます...</div>
       ) : loadError ? (
         <div className="py-12 text-center text-sm text-washi/60"><p>銘柄データを読み込めませんでした</p><button type="button" onClick={() => void loadSakes()} className="mt-3 text-gold hover:underline">再読み込み</button></div>
-      ) : filtered.length === 0 ? (
+      ) : filtered.length === 0 && unconfirmed.length === 0 ? (
         <div className="py-12 text-center text-sm text-washi/50"><p>条件に合う銘柄がありません</p><button type="button" onClick={resetFilters} className="mt-3 text-gold hover:underline">条件を解除する</button></div>
       ) : (
         <>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-            {visible.map((sake) => (
-              <div key={sake.id} className="relative">
-                <Link
-                  href={`/sake/${sake.slug}`}
-                  className="content-mini-card pr-14"
-                  onClick={() => {
-                    if (production) trackSearchResultClick({ sake_id: sake.id, has_priced_offer: sake.hasPricedOffer ? 1 : 0 })
-                  }}
-                >
-                  <span className="h-10 w-10 shrink-0 rounded-lg border border-gold/20 bg-cover bg-center" style={{ backgroundImage: `url(${JSON.stringify(sake.backgroundImageUrl)})` }} aria-hidden="true" />
-                  <div className="min-w-0">
-                    <div className="content-mini-card__name">{sake.name}</div>
-                    <div className="content-mini-card__meta">{sake.prefecture} / {sake.classification} / {FLAVOR_TYPES[sake.flavorType].label}</div>
-                    {sake.hasPricedOffer && <span className="mt-1 block text-xs font-medium text-gold">購入先・価格を見る →</span>}
-                  </div>
-                </Link>
-                <span className="absolute right-3 top-1/2 -translate-y-1/2"><FavoriteButton slug={sake.slug} name={sake.name} compact /></span>
-              </div>
-            ))}
-          </div>
+          {(activeTaste || tasteSort) && (
+            <p className="mb-4 text-xs leading-relaxed text-washi/70">
+              甘辛は掲載データからの目安で、実際の感じ方には個人差があります。特定名称からの仮の甘辛や確認状況が不明な銘柄は、甘辛の一致・順位を確定できないため区別しています。
+            </p>
+          )}
+          {filtered.length === 0 ? (
+            <p className="py-6 text-center text-sm text-washi/70">甘辛の条件に合う銘柄がありません。下の未確認銘柄もご覧いただけます。</p>
+          ) : (
+            <ResultCards items={visible} production={production} markTaste={activeTaste || tasteSort} />
+          )}
           <div className="mt-7 text-center">
             <p className="mb-3 text-xs text-washi/50">{visible.length}件を表示中（全{filtered.length}件）</p>
             {visible.length < filtered.length && <button type="button" onClick={() => setVisibleCount((count) => count + PAGE_SIZE)} className="rounded-full border border-gold/40 px-7 py-2.5 text-sm text-gold transition hover:bg-gold/10">次の30件を表示</button>}
           </div>
+          {activeTaste && unconfirmed.length > 0 && (
+            <details className="mt-8 rounded-lg border border-gold/20 p-4">
+              <summary className="cursor-pointer text-sm font-medium text-washi">
+                甘辛未確認・特定名称からの目安（{unconfirmed.length}銘柄）
+              </summary>
+              <p className="my-4 text-xs leading-relaxed text-washi/70">甘辛では絞り込んでいません。キーワード・産地など、ほかの検索条件に合う銘柄です。</p>
+              <ResultCards items={unconfirmed.slice(0, unconfirmedVisibleCount)} production={production} markTaste />
+              {unconfirmedVisibleCount < unconfirmed.length && (
+                <button type="button" onClick={() => setUnconfirmedVisibleCount(count => count + PAGE_SIZE)} className="mt-4 rounded-full border border-gold/40 px-6 py-2 text-sm text-gold">未確認銘柄をさらに30件表示</button>
+              )}
+            </details>
+          )}
         </>
       )}
     </section>
+  )
+}
+
+function ResultCards({ items, production, markTaste }: { items: HomeSakeSummary[]; production: boolean; markTaste: boolean }) {
+  return (
+    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+      {items.map((sake) => (
+        <div key={sake.id} className="relative">
+          <Link
+            href={`/sake/${sake.slug}`}
+            className="content-mini-card pr-14"
+            onClick={() => {
+              if (production) trackSearchResultClick({ sake_id: sake.id, has_priced_offer: sake.hasPricedOffer ? 1 : 0 })
+            }}
+          >
+            <span className="h-10 w-10 shrink-0 rounded-lg border border-gold/20 bg-cover bg-center" style={{ backgroundImage: `url(${JSON.stringify(sake.backgroundImageUrl)})` }} aria-hidden="true" />
+            <div className="min-w-0">
+              <div className="content-mini-card__name">{sake.name}</div>
+              <div className="content-mini-card__meta">{sake.prefecture} / {sake.classification} / {FLAVOR_TYPES[sake.flavorType].label}</div>
+              {markTaste && isTasteUnconfirmed(sake) && (
+                <span className="mt-1 block text-xs text-washi/70">
+                  {sake.tasteClassificationEstimated === true ? '甘辛：特定名称からの目安' : '甘辛：確認状況不明'}
+                </span>
+              )}
+              {sake.hasPricedOffer && <span className="mt-1 block text-xs font-medium text-gold">購入先・価格を見る →</span>}
+            </div>
+          </Link>
+          <span className="absolute right-3 top-1/2 -translate-y-1/2"><FavoriteButton slug={sake.slug} name={sake.name} compact /></span>
+        </div>
+      ))}
+    </div>
   )
 }
 

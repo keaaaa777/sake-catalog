@@ -38,6 +38,8 @@ export interface Sake {
   }
   /** 精米歩合・度数・日本酒度・酸度を公式情報で確認できていない(仮の値だった)銘柄。甘辛・香味は特定名称からの目安。 */
   specsEstimated?: boolean
+  /** 甘辛スコアが特定名称の仮値に由来し、商品固有の根拠でまだ置き換わっていない。 */
+  tasteClassificationEstimated?: boolean
   /** 出典の定性的な説明をもとにしたサイト独自の香味目安。実測スコアではない。 */
   flavorProfileEstimated?: boolean
   servingTemp: string[]
@@ -86,6 +88,8 @@ export interface HomeSakeSummary {
   hasPricedOffer: boolean
   flavorType: FlavorType
   sweetDry: number
+  /** 古いキャッシュでは欠落するため、検索では未確認として扱う。 */
+  tasteClassificationEstimated?: boolean
   lightRich: number
   priceRange: number
   servingTemp: string[]

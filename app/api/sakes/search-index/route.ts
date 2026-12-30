@@ -25,6 +25,7 @@ export function GET() {
     ),
     flavorType: sake.flavorType,
     sweetDry: sake.sweetDry,
+    tasteClassificationEstimated: sake.tasteClassificationEstimated === true,
     lightRich: sake.lightRich,
     priceRange: sake.priceRange,
     servingTemp: sake.servingTemp,

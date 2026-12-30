@@ -240,6 +240,12 @@ export default async function SakeDetailPage(props: { params: Promise<{ slug: st
             </p>
           )}
 
+          {sake.tasteClassificationEstimated && !sake.specsEstimated && (
+            <p className="mb-5 text-base leading-relaxed" style={{ color: 'var(--mist)' }}>
+              一部の商品の仕様は確認していますが、甘辛は商品固有の根拠をまだ確認できていないため特定名称からの目安です。
+            </p>
+          )}
+
           {sake.flavorProfileEstimated && (
             <p className="mb-5 text-base leading-relaxed" style={{ color: 'var(--mist)' }}>
               甘辛や香味のスコアは、出典の説明などをもとにした当サイトの目安であり、蔵元の実測値ではありません。
