@@ -7,3 +7,10 @@ export const PAIRING_CATEGORIES: Record<string, { label: string }> = {
 }
 
 export const PAIRING_CATEGORY_IDS = Object.keys(PAIRING_CATEGORIES)
+
+export function getPairingSearchTerms(ids: readonly string[]): string[] {
+  return ids.flatMap((id) => {
+    const label = PAIRING_CATEGORIES[id]?.label
+    return label ? [id, label] : [id]
+  })
+}

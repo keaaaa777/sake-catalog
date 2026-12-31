@@ -4,6 +4,7 @@ declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void
     dataLayer?: unknown[]
+    __sakeLegacySearchQuery?: string
   }
 }
 
@@ -57,6 +58,14 @@ export function trackCompareAdd(params: { sake_slug: string; compare_count: numb
   trackEvent('compare_add', params)
 }
 
-export function trackSearchSubmit(params: { query: string; result_count: number }) {
-  trackEvent('search_submit', params)
+// A settled keyword result, not a form submission. Do not forward arbitrary
+// strings or pass through extra properties, even from a mistyped caller.
+export function trackSearchResults(resultCount: number, unconfirmedCount: number) {
+  if (!Number.isInteger(resultCount) || resultCount < 0 || resultCount > 10000
+    || !Number.isInteger(unconfirmedCount) || unconfirmedCount < 0 || unconfirmedCount > 10000) return
+  trackEvent('search_results_settled', {
+    result_count: resultCount,
+    unconfirmed_count: unconfirmedCount,
+    no_result: Number(resultCount === 0 && unconfirmedCount === 0),
+  })
 }
