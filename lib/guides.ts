@@ -12,6 +12,47 @@ export interface GuideArticle {
 
 export const GUIDE_ARTICLES: GuideArticle[] = [
   {
+    slug: 'new-year-osechi-sake-guide',
+    title: 'お正月・おせち料理に合う日本酒の選び方｜料理別の相性早見表',
+    description: '数の子、黒豆、紅白なます、煮しめ、刺身、雑煮など、おせち・お正月料理に合わせる日本酒を味わい別に解説。家にある一本での楽しみ方や、手土産選びの目安も紹介。',
+    publishedAt: '2027-01-01',
+    references: [
+      { title: '農林水産省「おせち料理のいわれ」', url: 'https://www.maff.go.jp/chushi/syokuiku/katudou/attach/pdf/26_jireishuu-26.pdf' },
+      { title: '日本酒造組合中央会「日本酒の味と香り」', url: 'https://japansake.or.jp/sake/enjoy-sake/flavor-and-aroma-of-sake/' },
+      { title: '日本酒造組合中央会「Sake Food Pairings」', url: 'https://japansake.or.jp/sake/en/basic/sake-food-pairing/' },
+      { title: '日本酒造組合中央会「Enjoy Warm Sake」', url: 'https://japansake.or.jp/sake/en/topic/quick-guides/enjoy-warm-sake-how-to-heat-sake-at-home/' },
+    ],
+    bodyHtml: `
+      <p><strong>おせち料理に合わせる一本に迷ったら、香りが穏やかで旨みと後味のバランスがよい日本酒</strong>を目安にすると選びやすくなります。おせちは甘いもの、塩気のあるもの、だしの効いたものが同じ食卓に並ぶので、料理ごとの味付けも大切です。お酒を新しく買わなくても、手元にある銘柄の味と温度を工夫できます。</p>
+      <h2>おせち・正月料理と日本酒の相性早見表</h2>
+      <table>
+        <thead><tr><th>料理</th><th>味わいの目安</th><th>合わせ方</th></tr></thead>
+        <tbody>
+          <tr><td>数の子・紅白かまぼこ</td><td><a href="/type/sou">爽酒（軽快系）</a></td><td>だしや塩気、魚介の繊細な旨みを残す</td></tr>
+          <tr><td>紅白なます</td><td>穏やかな甘み・酸味のある酒</td><td>酢の酸味をやわらかく受け止める</td></tr>
+          <tr><td>黒豆・栗きんとん・伊達巻</td><td>やわらかな甘み、コクのある酒</td><td>甘い味と香りの調和を意識する</td></tr>
+          <tr><td>煮しめ・昆布巻き・ぶりの照り焼き</td><td><a href="/type/jun">醇酒（旨み系）</a></td><td>だし・醤油・みりんの味に寄り添う</td></tr>
+          <tr><td>タイ・マグロ・刺身</td><td>白身は軽快、脂のある魚は旨み系</td><td>魚の種類や薬味で選ぶ</td></tr>
+          <tr><td>雑煮</td><td>香りが穏やかな旨み系</td><td>すまし汁・味噌仕立てなど、だしに合わせる</td></tr>
+        </tbody>
+      </table>
+      <p class="guide-note">表は一般的な相性の考え方を、編集部がお正月料理に当てはめた選び方の目安です。各料理と個別銘柄の実食試験結果ではありません。地域・家庭の味付け、好みにより相性は変わります。</p>
+      <h2>食卓に合わせて銘柄を絞り込む</h2>
+      <ul>
+        <li><strong>刺身やかまぼこが中心:</strong> <a href="/search?pairing=sashimi&amp;flavor=sou">刺身・寿司の候補からすっきり系を探す</a>。料理タグは刺身・寿司全般の目安で、魚種ごとの相性は<a href="/guide/sashimi-sake-guide">刺身の早見表</a>も参考にしてください。</li>
+        <li><strong>煮物や雑煮が中心:</strong> <a href="/search?flavor=jun&amp;temp=warm">旨み系かつ燗向きの候補を探す</a>。製品ごとのラベルにある温度の目安を優先してください。</li>
+        <li><strong>香りを楽しみたい:</strong> <a href="/search?flavor=kaori&amp;temp=cold">華やかな香り・冷酒向きの候補を探す</a>。料理の香りを邪魔しないかも考えましょう。</li>
+      </ul>
+      <p>検索結果の香味や温度は掲載情報による目安で、個別料理への適合を保証しません。銘柄ページで根拠や仕様を確かめてください。</p>
+      <h2>家にある一本なら、温度にも注目</h2>
+      <p>華やかな香りの吟醸酒や生酒は、銘柄の推奨温度に合わせて冷やすと香りを感じやすくなります。旨みのある酒なら、常温やぬる燗も一つの選択肢です。温度による印象の変化は<a href="/guide/atsukan-guide">日本酒の温度帯ガイド</a>へ。温める場合も、製品の表示を優先してください。</p>
+      <h2>年始の手土産として選ぶなら</h2>
+      <p>相手の好みがわかる場合は味わいを優先しましょう。わからない場合は小容量、保存方法が明確な商品、持ち運びやすい箱入りなどを検討すると選びやすくなります。価格・容量・送料や発送日を確認してください。予算は<a href="/guide/gift-sake-by-price">贈答用の日本酒の選び方</a>、容量は<a href="/guide/sake-volume-guide">容量・単価換算ツール</a>で比べられます。</p>
+      <p>飲酒は20歳以上。飲まない方も食事を楽しめるよう、水やお茶などの選択肢を用意しましょう。</p>
+    `,
+  },
+
+  {
     slug: 'nihonshu-do-guide',
     title: '日本酒の甘口・辛口とは?日本酒度と酸度の読み方を解説',
     description: '日本酒度のプラス・マイナスが甘口・辛口とどう関係するのか、酸度やアルコール度数、温度との関係も含めて解説。ラベルの数値から好みの一本を選ぶコツを紹介します。',
@@ -174,7 +215,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     title: '刺身に合う日本酒の選び方｜白身・赤身・サーモン別の相性早見表',
     description: 'タイ・ヒラメ・マグロ・ブリ・サーモンなど、刺身の種類や脂、醤油・薬味に合わせた日本酒の選び方を表で解説。甘口・辛口や温度で迷ったときの目安も紹介します。',
     publishedAt: '2026-01-18',
-    updatedAt: '2026-12-30',
+    updatedAt: '2027-01-01',
     references: [
       { title: '日本酒造組合中央会「日本酒の味と香り」', url: 'https://japansake.or.jp/sake/enjoy-sake/flavor-and-aroma-of-sake/' },
       { title: '日本酒造組合中央会「GI青森」', url: 'https://japansake.or.jp/sake/sake-gi/gi%E9%9D%92%E6%A3%AE/' },
@@ -193,6 +234,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
         </tbody>
       </table>
       <p class="guide-note">上の表は編集部による選び方の目安です。日本酒造組合中央会では軽快なタイプの酒と刺身の相性を紹介しており、地域の例としてもGI青森のヒラメ・ホタテ、GI静岡のカツオ・マグロが挙げられています。魚の部位、調味料、好みによって変わります。</p>
+      <p>正月の食卓で刺身以外の料理も合わせて考えたいときは、<a href="/guide/new-year-osechi-sake-guide">おせち料理と日本酒の相性早見表</a>も参考にしてください。</p>
       <h2>白身魚・淡白な魚には、すっきり系を</h2>
       <p>タイやヒラメなど、淡白な白身魚には、香りが強すぎない<a href="/type/sou">爽酒タイプ</a>や、軽やかな<a href="/type/kaori">薫酒タイプ</a>がよく合います。魚本来の繊細な旨みを、日本酒の香りで消してしまわないバランスが大切です。</p>
       <h2>脂の乗った魚には、コクのあるタイプを</h2>
@@ -731,6 +773,7 @@ export function getRelatedGuideArticles(slug: string, limit = 3): GuideArticle[]
   const article = getGuideArticleBySlug(slug)
   if (!article || limit <= 0) return []
   const editorial: Record<string, string[]> = {
+    'new-year-osechi-sake-guide': ['sashimi-sake-guide', 'atsukan-guide', 'gift-sake-by-price'],
     'sake-volume-guide': ['how-to-read-sake-label', 'sake-storage-guide', 'sake-shelf-life'],
     'sake-storage-guide': ['sake-volume-guide', 'sake-shelf-life', 'nama-namacho-namazume-sake-guide'],
     'how-to-read-sake-label': ['sake-volume-guide', 'nihonshu-do-guide', 'junmai-ginjo-daiginjo-guide'],

@@ -1618,3 +1618,9 @@ body.panel-opened .search-selector {
     animation: none;
   }
 }
+
+/* Keep the seasonal link in the index on short desktop viewports where
+   a fifth control would crowd the fixed-height home stage. */
+@media (min-width: 901px) and (max-height: 740px) {
+  .new-year-feature { display: none; }
+}

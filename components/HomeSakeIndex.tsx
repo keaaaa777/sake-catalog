@@ -5,6 +5,7 @@ import { SCENES, SCENE_IDS } from '@/lib/scenes'
 import { PAIRING_CATEGORIES, PAIRING_CATEGORY_IDS } from '@/lib/pairing'
 import { CLASSIFICATIONS, CLASSIFICATION_SLUG_IDS } from '@/lib/classification'
 import { GUIDE_ARTICLES } from '@/lib/guides'
+import { NEW_YEAR_GUIDE_PATH } from '@/lib/seasonalFeature'
 import { getOverviewStats } from '@/lib/siteStats'
 import {
   getSakesByPrefecture,
@@ -51,6 +52,7 @@ export default function HomeSakeIndex() {
         </header>
 
         <div className="sake-index__cta mb-8">
+          <Link href={NEW_YEAR_GUIDE_PATH} className="content-back-link">季節のガイド：お正月・おせち料理に合う日本酒 →</Link>
           <Link href="/search" className="content-mall-btn">銘柄名・酒蔵名から日本酒を検索する</Link>
           <Link href="/guide/sake-volume-guide" className="content-back-link">日本酒の一合・ml換算ツール →</Link>
         </div>

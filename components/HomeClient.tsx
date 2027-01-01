@@ -11,10 +11,13 @@ import WaterBackground from '@/components/WaterBackground'
 import SiteFooter from '@/components/SiteFooter'
 import AgeGate from '@/components/AgeGate'
 import { useFavorites } from '@/lib/useFavorites'
+import { isNewYearFeaturePeriod, NEW_YEAR_GUIDE_PATH } from '@/lib/seasonalFeature'
 
 export default function HomeClient({ children }: { children?: ReactNode }) {
   const router = useRouter()
   const [step, setStep] = useState('home')
+  const [showNewYearFeature, setShowNewYearFeature] = useState(false)
+  useEffect(() => { setShowNewYearFeature(isNewYearFeaturePeriod(new Date())) }, [])
   const [activePanel, setActivePanel] = useState<string | null>(null)
   const [isTransitioning, setIsTransitioning] = useState(false)
 
@@ -31,7 +34,7 @@ export default function HomeClient({ children }: { children?: ReactNode }) {
     setIsLoadingSakes(true)
     setSakesLoadError(false)
     try {
-      const response = await fetch('/api/sakes/search-index')
+      const response = await fetch('/api/sakes/search-index?v=3')
       if (!response.ok) throw new Error(`Failed to load sake index: ${response.status}`)
       setSakes(await response.json() as HomeSakeSummary[])
     } catch {
@@ -162,6 +165,17 @@ export default function HomeClient({ children }: { children?: ReactNode }) {
         {/* 「どうやって探すか」の選択エリア */}
         <section className="search-selector">
           <h2 className="search-selector__title">酒の探し方を選ぶ</h2>
+
+          {showNewYearFeature && (
+            <Link href={NEW_YEAR_GUIDE_PATH} className="new-year-feature flex items-center justify-between gap-3 rounded-lg border border-gold/60 bg-[#30251b]/80 px-4 py-3 text-left hover:border-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold">
+              <span>
+                <span className="block text-[10px] tracking-[0.2em] text-gold">季節の特集 · NEW YEAR</span>
+                <span className="mt-1 block text-base font-medium text-washi">お正月・おせちと日本酒</span>
+                <span className="mt-1 block text-xs text-washi/70">料理別の相性早見表</span>
+              </span>
+              <span aria-hidden="true" className="shrink-0 text-gold">→</span>
+            </Link>
+          )}
 
           <Link
             href="/area"
