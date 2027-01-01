@@ -2,7 +2,8 @@
 
 | GA4 event | What it measures |
 | --- | --- |
-| `search_submit` | A search form submission. Not all result visits are preceded by a form submission (for example, a shared search URL). |
+| `search_results_settled` | A loaded keyword result after 600ms of settled input/filters. Counts only primary and unconfirmed results, and whether both are empty; no raw keyword. Not a form submission. |
+| `search_submit` | Historical typing-pause event; not comparable to the new event and no longer emitted. |
 | `search_result_click` | A click from a result card to a sake detail page. `has_priced_offer` flags a card with a known price and a Rakuten affiliate link. |
 | `affiliate_click` | A click on a purchase link to the Rakuten affiliate host, from a detail page or guide. It is **not** an order. |
 | `marketplace_untracked_click` | A click on a marketplace link without a recognized affiliate destination, such as plain Rakuten search. |

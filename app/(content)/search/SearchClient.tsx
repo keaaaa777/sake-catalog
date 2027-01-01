@@ -7,8 +7,9 @@ import { FLAVOR_TYPES } from '@/lib/flavor'
 import { PAIRING_CATEGORIES } from '@/lib/pairing'
 import type { FlavorType, HomeSakeSummary } from '@/lib/types'
 import FavoriteButton from '@/components/FavoriteButton'
-import { trackSearchResultClick, trackSearchSubmit } from '@/lib/gtag'
+import { trackSearchResultClick, trackSearchResults } from '@/lib/gtag'
 import { isTasteUnconfirmed, splitSearchTaste } from '@/lib/searchTaste'
+import { SEARCH_TEXT_PARAMETERS } from '@/lib/searchPrivacy'
 
 const PAGE_SIZE = 30
 const SELECT_CLASS = 'w-full rounded-lg border border-gold/25 bg-[#030914]/80 px-3 py-2.5 text-sm text-washi focus:border-gold focus:outline-none'
@@ -25,7 +26,7 @@ export default function SearchClient({ production }: { production: boolean }) {
   const [sakes, setSakes] = useState<HomeSakeSummary[]>([])
   const [loading, setLoading] = useState(true)
   const [loadError, setLoadError] = useState(false)
-  const [query, setQuery] = useState(() => searchParams.get('q') || '')
+  const [query, setQuery] = useState('')
   const [flavor, setFlavor] = useState(() => searchParams.get('flavor') || '')
   const [prefecture, setPrefecture] = useState(() => searchParams.get('pref') || '')
   const [classification, setClassification] = useState(() => searchParams.get('class') || '')
@@ -34,7 +35,7 @@ export default function SearchClient({ production }: { production: boolean }) {
   const [temperature, setTemperature] = useState(() => searchParams.get('temp') || '')
   const [pairing, setPairing] = useState(() => searchParams.get('pairing') || '')
   const [sort, setSort] = useState<SortId>(() => (searchParams.get('sort') as SortId) || 'recommended')
-  const currentFilters = { query, flavor, prefecture, classification, taste, price, temperature, pairing, sort }
+  const currentFilters = { flavor, prefecture, classification, taste, price, temperature, pairing, sort }
   const currentFiltersRef = useRef(currentFilters)
   currentFiltersRef.current = currentFilters
   const [visibleCount, setVisibleCount] = useState(() => {
@@ -43,12 +44,13 @@ export default function SearchClient({ production }: { production: boolean }) {
   })
   const [unconfirmedVisibleCount, setUnconfirmedVisibleCount] = useState(PAGE_SIZE)
   const skipFilterReset = useRef(true)
+  const lastTrackedResults = useRef('')
 
   const loadSakes = async () => {
     setLoading(true)
     setLoadError(false)
     try {
-      const response = await fetch('/api/sakes/search-index?v=2')
+      const response = await fetch('/api/sakes/search-index?v=3')
       if (!response.ok) throw new Error(`Failed to load sake index: ${response.status}`)
       setSakes(await response.json() as HomeSakeSummary[])
     } catch {
@@ -59,6 +61,9 @@ export default function SearchClient({ production }: { production: boolean }) {
   }
 
   useEffect(() => {
+    const legacyQuery = window.__sakeLegacySearchQuery || new URLSearchParams(window.location.search).get('q')
+    delete window.__sakeLegacySearchQuery
+    if (legacyQuery) setQuery(legacyQuery)
     void loadSakes()
   }, [])
 
@@ -69,7 +74,6 @@ export default function SearchClient({ production }: { production: boolean }) {
     const params = new URLSearchParams(serializedSearchParams)
     const requestedSort = params.get('sort') as SortId | null
     const nextValues = {
-      query: params.get('q') || '',
       flavor: params.get('flavor') || '',
       prefecture: params.get('pref') || '',
       classification: params.get('class') || '',
@@ -80,8 +84,7 @@ export default function SearchClient({ production }: { production: boolean }) {
       sort: requestedSort && ['recommended', 'name', 'dry', 'sweet', 'light', 'rich'].includes(requestedSort) ? requestedSort : 'recommended',
     }
     const current = currentFiltersRef.current
-    const filtersChanged = nextValues.query !== current.query
-      || nextValues.flavor !== current.flavor
+    const filtersChanged = nextValues.flavor !== current.flavor
       || nextValues.prefecture !== current.prefecture
       || nextValues.classification !== current.classification
       || nextValues.taste !== current.taste
@@ -93,7 +96,6 @@ export default function SearchClient({ production }: { production: boolean }) {
       skipFilterReset.current = true
       setUnconfirmedVisibleCount(PAGE_SIZE)
     }
-    setQuery(nextValues.query)
     setFlavor(nextValues.flavor)
     setPrefecture(nextValues.prefecture)
     setClassification(nextValues.classification)
@@ -117,8 +119,9 @@ export default function SearchClient({ production }: { production: boolean }) {
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      const params = new URLSearchParams()
-      if (query) params.set('q', query)
+      // Keep campaign parameters and shareable filters, but not private input.
+      const params = new URLSearchParams(window.location.search)
+      for (const key of [...SEARCH_TEXT_PARAMETERS, 'flavor', 'pref', 'class', 'taste', 'price', 'temp', 'pairing', 'sort', 'page']) params.delete(key)
       if (flavor) params.set('flavor', flavor)
       if (prefecture) params.set('pref', prefecture)
       if (classification) params.set('class', classification)
@@ -128,10 +131,11 @@ export default function SearchClient({ production }: { production: boolean }) {
       if (pairing) params.set('pairing', pairing)
       if (sort !== 'recommended') params.set('sort', sort)
       if (visibleCount > PAGE_SIZE) params.set('page', String(Math.ceil(visibleCount / PAGE_SIZE)))
-      router.replace(params.size > 0 ? `${pathname}?${params}` : pathname, { scroll: false })
+      const next = params.size > 0 ? `${pathname}?${params}` : pathname
+      if (next !== window.location.pathname + window.location.search) router.replace(next, { scroll: false })
     }, 250)
     return () => window.clearTimeout(timer)
-  }, [classification, flavor, pairing, pathname, prefecture, price, query, router, sort, taste, temperature, visibleCount])
+  }, [classification, flavor, pairing, pathname, prefecture, price, router, sort, taste, temperature, visibleCount])
 
   const prefectures = useMemo(
     () => [...new Set(sakes.map((sake) => sake.prefecture))].sort((a, b) => a.localeCompare(b, 'ja')),
@@ -160,13 +164,22 @@ export default function SearchClient({ production }: { production: boolean }) {
   }, [classification, flavor, pairing, prefecture, price, query, sakes, sort, taste, temperature])
 
   useEffect(() => {
-    const trimmed = query.trim()
-    if (!trimmed) return
+    const trimmed = normalize(query.trim())
+    if (!trimmed) {
+      lastTrackedResults.current = ''
+      return
+    }
+    if (loading || loadError) return
+    // A filter change is a new search state even when the count is the same.
+    // The key stays local; only bounded result counts leave the component.
+    const key = JSON.stringify([trimmed, classification, flavor, pairing, prefecture, price, taste, temperature])
+    if (key === lastTrackedResults.current) return
     const timer = window.setTimeout(() => {
-      trackSearchSubmit({ query: trimmed, result_count: filtered.length })
+      lastTrackedResults.current = key
+      trackSearchResults(filtered.length, unconfirmed.length)
     }, 600)
     return () => window.clearTimeout(timer)
-  }, [query, filtered.length])
+  }, [query, classification, flavor, pairing, prefecture, price, taste, temperature, loading, loadError, filtered.length, unconfirmed.length])
 
   const visible = filtered.slice(0, visibleCount)
   const tasteSort = sort === 'dry' || sort === 'sweet'
@@ -194,6 +207,7 @@ export default function SearchClient({ production }: { production: boolean }) {
         <label className="block">
           <span className="mb-2 block text-sm text-washi/70">キーワード</span>
           <input type="search" placeholder="銘柄名、酒蔵、都道府県、使用米、料理など" value={query} onChange={(event) => setQuery(event.target.value)} className="w-full rounded-lg border border-gold/30 bg-[#030914]/80 px-4 py-3 text-sm text-washi placeholder-washi/30 focus:border-gold focus:outline-none" />
+          <span className="mt-1 block text-xs text-washi/50">入力したキーワードは共有URLやアクセス解析には含めません。</span>
         </label>
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">

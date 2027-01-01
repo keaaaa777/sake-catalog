@@ -3,6 +3,7 @@ import Script from 'next/script'
 import { Shippori_Mincho_B1, Cormorant_Garamond, Zen_Kaku_Gothic_New } from 'next/font/google'
 import './globals.css'
 import { GA_MEASUREMENT_ID } from '@/lib/gtag'
+import { analyticsReferrerExpression, legacySearchBootstrap } from '@/lib/searchPrivacy'
 
 // 実際にCSSで使われているウェイトのみを読み込む(未使用ウェイトはフォント
 // 転送量とレンダリングブロックするCSSサイズを直接増やすため)。
@@ -89,6 +90,7 @@ export default function RootLayout({
     <html lang="ja">
       <body className={`${shippori.variable} ${cormorant.variable} ${zenKaku.variable} font-body bg-[#030914]`}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }} />
+        <script dangerouslySetInnerHTML={{ __html: legacySearchBootstrap }} />
         {GA_MEASUREMENT_ID && (
           <>
             <Script
@@ -100,7 +102,7 @@ export default function RootLayout({
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){dataLayer.push(arguments);}
                 gtag('js', new Date());
-                gtag('config', '${GA_MEASUREMENT_ID}');
+                gtag('config', '${GA_MEASUREMENT_ID}', { page_referrer: ${analyticsReferrerExpression} });
               `}
             </Script>
           </>

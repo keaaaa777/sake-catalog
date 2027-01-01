@@ -1,6 +1,7 @@
 import { getAllBreweries, getAllSakes } from '@/lib/data'
 import { isRakutenAffiliateUrl } from '@/lib/affiliate'
 import { getOffersForSake } from '@/lib/offers'
+import { getPairingSearchTerms } from '@/lib/pairing'
 import { FLAVOR_TYPES } from '@/lib/flavor'
 import { getSakeBackground } from '@/lib/sake-backgrounds'
 import type { HomeSakeSummary } from '@/lib/types'
@@ -39,7 +40,7 @@ export function GET() {
       FLAVOR_TYPES[sake.flavorType].label,
       FLAVOR_TYPES[sake.flavorType].kana,
       sake.specs.rice,
-      ...sake.pairings,
+      ...getPairingSearchTerms(sake.pairings),
     ].filter(Boolean).join(' ')),
   }))
 

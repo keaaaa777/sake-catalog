@@ -176,7 +176,7 @@ export default async function ClassificationPage(props: { params: Promise<{ slug
               <p>
                 {`精米歩合が分かる${profile.polishing.sampleSize}銘柄では、${profile.polishing.min}%から${profile.polishing.max}%までの幅があります。`}
                 {guide?.maxPolishing && profile.polishing.median !== null && profile.polishing.median < guide.maxPolishing
-                  ? `表示基準の上限は${guide.maxPolishing}%以下で、掲載銘柄の半数以上は条件よりさらに磨いた米を使っています。`
+                  ? `表示基準の上限は${guide.maxPolishing}%以下で、精米歩合を確認できた${profile.polishing.sampleSize}銘柄のうち半数以上は条件よりさらに磨いた米を使っています。`
                   : ''}
               </p>
             )}
