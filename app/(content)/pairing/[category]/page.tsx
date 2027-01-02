@@ -8,6 +8,7 @@ import SakeFavoriteCard from '@/components/SakeFavoriteCard'
 import RelatedGuides from '@/components/RelatedGuides'
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd'
 import { isIndexableSake } from '@/lib/indexability'
+import { getPairingQuickStart } from '@/lib/pairingQuickStart'
 
 export const revalidate = 86400
 
@@ -20,9 +21,10 @@ export async function generateMetadata(props: { params: Promise<{ category: stri
   const category = PAIRING_CATEGORIES[params.category]
   if (!category) return {}
   const indexable = getSakesByPairing(params.category).some(isIndexableSake)
+  const quickStart = getPairingQuickStart(params.category)
   return {
-    title: `${category.label}に合う日本酒|雫 SAKE SELECT`,
-    description: `${category.label}と好相性の日本酒を一覧で紹介。今夜の料理に合う一杯を探せます。`,
+    title: `${quickStart?.title ?? `${category.label}に合う日本酒`}|雫 SAKE SELECT`,
+    description: quickStart?.description ?? `${category.label}と好相性の日本酒を一覧で紹介。今夜の料理に合う一杯を探せます。`,
     robots: indexable ? undefined : { index: false, follow: true },
     alternates: { canonical: `/pairing/${params.category}` },
   }
@@ -34,6 +36,7 @@ export default async function PairingPage(props: { params: Promise<{ category: s
   if (!category) notFound()
 
   const sakes = getSakesByPairing(params.category)
+  const quickStart = getPairingQuickStart(params.category)
   const relatedGuides = withFeaturedGuides(
     `/pairing/${params.category}`,
     getGuidesLinkingTo(`/pairing/${params.category}`)
@@ -52,6 +55,31 @@ export default async function PairingPage(props: { params: Promise<{ category: s
         <p className="content-eyebrow mb-2">FOOD PAIRING</p>
         <h1 className="content-title text-3xl md:text-4xl">{category.label}に合う日本酒</h1>
       </header>
+
+      {quickStart && (
+        <section className="content-card mb-8" aria-labelledby="pairing-quick-start">
+          <div className="panel-header">
+            <h2 id="pairing-quick-start" className="panel-header__title">料理と日本酒の選び方</h2>
+            <span className="panel-header__sub">QUICK GUIDE</span>
+          </div>
+          <p className="text-sm leading-relaxed text-washi/80">{quickStart.advice}</p>
+          <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <Link href={quickStart.guideHref} className="content-mini-card">
+              <div>
+                <div className="content-mini-card__name">{quickStart.guideLabel}</div>
+                <div className="content-mini-card__meta">料理に合わせるコツを知る →</div>
+              </div>
+            </Link>
+            <Link href={quickStart.searchHref} className="content-mini-card">
+              <div>
+                <div className="content-mini-card__name">{quickStart.searchLabel}</div>
+                <div className="content-mini-card__meta">{sakes.length}銘柄の候補を甘辛・価格帯・産地で絞る →</div>
+              </div>
+            </Link>
+          </div>
+          <p className="mt-4 text-xs leading-relaxed text-washi/60">掲載候補は料理カテゴリの情報による目安です。個別の魚種・部位や味付けと全銘柄の相性を確認したものではありません。</p>
+        </section>
+      )}
 
       <section className="content-card">
         <div className="panel-header">
