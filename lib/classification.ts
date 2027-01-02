@@ -29,12 +29,12 @@ export const CLASSIFICATIONS: Record<string, ClassificationInfo> = {
   'junmai-daiginjo': {
     label: '純米大吟醸',
     eng: 'Junmai Daiginjo',
-    desc: '米・米麹・水のみで造られ、精米歩合50%以下まで磨いた酒。香り高く雑味の少ない、特定名称の中で最も贅沢な区分です。',
+    desc: '精米歩合50%以下の白米と米麹を使い、醸造アルコールを加えず吟醸造りで造る酒。華やかな香りのものが多く、大吟醸とは原料の条件が異なります。',
   },
   daiginjo: {
     label: '大吟醸',
     eng: 'Daiginjo',
-    desc: '精米歩合50%以下まで磨き、少量の醸造アルコールを加えた酒。華やかな吟醸香と軽やかな飲み口が特徴です。',
+    desc: '精米歩合50%以下の白米と米麹を使い、醸造アルコールを加えて吟醸造りで造る酒。香りや飲み口は銘柄ごとに異なります。',
   },
   'junmai-ginjo': {
     label: '純米吟醸',
