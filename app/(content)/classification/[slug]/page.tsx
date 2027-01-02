@@ -40,6 +40,8 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
 function pageHeading(slug: string, label: string): string {
   const guide = CLASSIFICATION_GUIDES[slug]
   if (!guide) return `${label}の日本酒一覧`
+  if (slug === "junmai-daiginjo") return "純米大吟醸酒とは？大吟醸との違い・精米歩合・銘柄一覧"
+  if (slug === "daiginjo") return "大吟醸酒とは？純米大吟醸との違い・精米歩合・銘柄一覧"
   return guide.rule
     ? `${guide.formalName}とは?精米歩合・特徴と銘柄一覧`
     : `${guide.formalName}とは?特定名称との違いと銘柄一覧`
@@ -65,6 +67,7 @@ export default async function ClassificationPage(props: { params: Promise<{ slug
   const guide = CLASSIFICATION_GUIDES[params.slug]
   const profile = getClassificationProfile(sakes, guide?.maxPolishing)
   const heading = pageHeading(params.slug, classification.label)
+  const comparisonPilot = params.slug === "junmai-daiginjo" || params.slug === "daiginjo"
   const faqJsonLd = guide && guide.faqs.length > 0
     ? {
         '@context': 'https://schema.org',
@@ -104,12 +107,21 @@ export default async function ClassificationPage(props: { params: Promise<{ slug
         <p className="mt-4 max-w-xl text-base leading-relaxed" style={{ color: 'var(--mist)' }}>{classification.desc}</p>
       </header>
 
+      {comparisonPilot && guide && (
+        <nav aria-label="このページの内容" className="mb-8 flex flex-wrap gap-2">
+          <a href="#classification-definition" className="content-back-link">定義・違い</a>
+          <a href="#classification-list" className="content-back-link">{sakes.length}銘柄の一覧</a>
+          <a href="#classification-faq" className="content-back-link">よくある質問</a>
+          <Link href={`/search?class=${encodeURIComponent(classification.label)}`} className="content-back-link">甘辛・価格で絞り込む</Link>
+        </nav>
+      )}
+
       {faqJsonLd && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       )}
 
       {guide && (
-        <section className="content-card mb-8">
+        <section id="classification-definition" className="content-card mb-8 scroll-mt-24">
           <div className="panel-header">
             <h2 className="panel-header__title">{guide.formalName}とは</h2>
             <span className="panel-header__sub">DEFINITION</span>
@@ -195,7 +207,7 @@ export default async function ClassificationPage(props: { params: Promise<{ slug
         </section>
       )}
 
-      <section className="content-card">
+      <section id="classification-list" className="content-card scroll-mt-24">
         <div className="panel-header">
           <h2 className="panel-header__title">銘柄一覧</h2>
           <span className="panel-header__sub">{sakes.length} SAKE</span>
@@ -212,7 +224,7 @@ export default async function ClassificationPage(props: { params: Promise<{ slug
       </section>
 
       {guide && guide.faqs.length > 0 && (
-        <section className="content-card mt-8">
+        <section id="classification-faq" className="content-card mt-8 scroll-mt-24">
           <div className="panel-header">
             <h2 className="panel-header__title">よくある質問</h2>
             <span className="panel-header__sub">FAQ</span>
